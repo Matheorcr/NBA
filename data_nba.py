@@ -64,7 +64,7 @@ def main():
     df_all = pd.concat(all_games, ignore_index=True)
     df_all = df_all.sort_values("date")
 
-    output_path = "Desktop/M2 S1/ws/projet/NBA_games_raw.csv"
+    output_path = "Desktop/M2 S1/ws/projet/nba_games_raw.csv"
     df_all.to_csv(output_path, index=False)
 
     print(df_all["season"].value_counts())
@@ -73,3 +73,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+    
