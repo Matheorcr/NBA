@@ -1,0 +1,1274 @@
+season,date,home_team,away_team,home_pts,away_pts,box_link,home_star_missing,away_star_missing,checked
+2024,2023-10-24,Denver Nuggets,Los Angeles Lakers,119,107,/boxscores/202310240DEN.html,0,0,1
+2024,2023-10-24,Golden State Warriors,Phoenix Suns,104,108,/boxscores/202310240GSW.html,1,1,1
+2024,2023-10-25,Orlando Magic,Houston Rockets,116,86,/boxscores/202310250ORL.html,0,0,1
+2024,2023-10-25,New York Knicks,Boston Celtics,104,108,/boxscores/202310250NYK.html,1,1,1
+2024,2023-10-25,Indiana Pacers,Washington Wizards,143,120,/boxscores/202310250IND.html,0,0,1
+2024,2023-10-25,Charlotte Hornets,Atlanta Hawks,116,110,/boxscores/202310250CHO.html,0,0,1
+2024,2023-10-25,Miami Heat,Detroit Pistons,103,102,/boxscores/202310250MIA.html,0,0,1
+2024,2023-10-25,Toronto Raptors,Minnesota Timberwolves,97,94,/boxscores/202310250TOR.html,1,1,1
+2024,2023-10-25,Brooklyn Nets,Cleveland Cavaliers,113,114,/boxscores/202310250BRK.html,0,0,1
+2024,2023-10-25,Memphis Grizzlies,New Orleans Pelicans,104,111,/boxscores/202310250MEM.html,1,0,1
+2024,2023-10-25,Chicago Bulls,Oklahoma City Thunder,104,124,/boxscores/202310250CHI.html,1,1,1
+2024,2023-10-25,Utah Jazz,Sacramento Kings,114,130,/boxscores/202310250UTA.html,1,1,1
+2024,2023-10-25,San Antonio Spurs,Dallas Mavericks,119,126,/boxscores/202310250SAS.html,0,0,1
+2024,2023-10-25,Los Angeles Clippers,Portland Trail Blazers,123,111,/boxscores/202310250LAC.html,0,0,1
+2024,2023-10-26,Milwaukee Bucks,Philadelphia 76ers,118,117,/boxscores/202310260MIL.html,0,0,1
+2024,2023-10-26,Los Angeles Lakers,Phoenix Suns,100,95,/boxscores/202310260LAL.html,0,1,1
+2024,2023-10-27,Memphis Grizzlies,Denver Nuggets,104,108,/boxscores/202310270MEM.html,1,0,1
+2024,2023-10-27,Charlotte Hornets,Detroit Pistons,99,111,/boxscores/202310270CHO.html,1,1,1
+2024,2023-10-27,Atlanta Hawks,New York Knicks,120,126,/boxscores/202310270ATL.html,1,1,1
+2024,2023-10-27,Cleveland Cavaliers,Oklahoma City Thunder,105,108,/boxscores/202310270CLE.html,0,0,1
+2024,2023-10-27,Boston Celtics,Miami Heat,119,111,/boxscores/202310270BOS.html,1,1,1
+2024,2023-10-27,Chicago Bulls,Toronto Raptors,104,103,/boxscores/202310270CHI.html,1,1,1
+2024,2023-10-27,San Antonio Spurs,Houston Rockets,126,122,/boxscores/202310270SAS.html,0,0,1
+2024,2023-10-27,Dallas Mavericks,Brooklyn Nets,125,120,/boxscores/202310270DAL.html,1,1,1
+2024,2023-10-27,Utah Jazz,Los Angeles Clippers,120,118,/boxscores/202310270UTA.html,1,1,1
+2024,2023-10-27,Portland Trail Blazers,Orlando Magic,97,102,/boxscores/202310270POR.html,1,0,1
+2024,2023-10-27,Sacramento Kings,Golden State Warriors,114,122,/boxscores/202310270SAC.html,0,0,1
+2024,2023-10-28,Detroit Pistons,Chicago Bulls,118,102,/boxscores/202310280DET.html,0,0,1
+2024,2023-10-28,Washington Wizards,Memphis Grizzlies,113,106,/boxscores/202310280WAS.html,1,1,1
+2024,2023-10-28,New Orleans Pelicans,New York Knicks,96,87,/boxscores/202310280NOP.html,1,1,1
+2024,2023-10-28,Cleveland Cavaliers,Indiana Pacers,113,125,/boxscores/202310280CLE.html,1,1,1
+2024,2023-10-28,Toronto Raptors,Philadelphia 76ers,107,114,/boxscores/202310280TOR.html,1,1,1
+2024,2023-10-28,Minnesota Timberwolves,Miami Heat,106,90,/boxscores/202310280MIN.html,1,1,1
+2024,2023-10-28,Phoenix Suns,Utah Jazz,126,104,/boxscores/202310280PHO.html,1,1,1
+2024,2023-10-29,Oklahoma City Thunder,Denver Nuggets,95,128,/boxscores/202310290OKC.html,0,0,1
+2024,2023-10-29,Houston Rockets,Golden State Warriors,95,106,/boxscores/202310290HOU.html,0,0,1
+2024,2023-10-29,Milwaukee Bucks,Atlanta Hawks,110,127,/boxscores/202310290MIL.html,0,0,1
+2024,2023-10-29,Philadelphia 76ers,Portland Trail Blazers,126,98,/boxscores/202310290PHI.html,1,1,1
+2024,2023-10-29,Los Angeles Clippers,San Antonio Spurs,123,83,/boxscores/202310290LAC.html,1,1,1
+2024,2023-10-29,Sacramento Kings,Los Angeles Lakers,132,127,/boxscores/202310290SAC.html,0,0,1
+2024,2023-10-30,Indiana Pacers,Chicago Bulls,105,112,/boxscores/202310300IND.html,0,0,1
+2024,2023-10-30,Washington Wizards,Boston Celtics,107,126,/boxscores/202310300WAS.html,0,0,1
+2024,2023-10-30,Charlotte Hornets,Brooklyn Nets,121,133,/boxscores/202310300CHO.html,0,0,1
+2024,2023-10-30,Toronto Raptors,Portland Trail Blazers,91,99,/boxscores/202310300TOR.html,0,1,1
+2024,2023-10-30,Atlanta Hawks,Minnesota Timberwolves,127,113,/boxscores/202310300ATL.html,0,0,1
+2024,2023-10-30,Memphis Grizzlies,Dallas Mavericks,110,125,/boxscores/202310300MEM.html,1,0,1
+2024,2023-10-30,Milwaukee Bucks,Miami Heat,122,114,/boxscores/202310300MIL.html,1,1,1
+2024,2023-10-30,New Orleans Pelicans,Golden State Warriors,102,130,/boxscores/202310300NOP.html,0,0,1
+2024,2023-10-30,Oklahoma City Thunder,Detroit Pistons,124,112,/boxscores/202310300OKC.html,1,1,1
+2024,2023-10-30,Denver Nuggets,Utah Jazz,110,102,/boxscores/202310300DEN.html,0,0,1
+2024,2023-10-30,Los Angeles Lakers,Orlando Magic,106,103,/boxscores/202310300LAL.html,0,0,1
+2024,2023-10-31,Cleveland Cavaliers,New York Knicks,91,109,/boxscores/202310310CLE.html,0,0,1
+2024,2023-10-31,Phoenix Suns,San Antonio Spurs,114,115,/boxscores/202310310PHO.html,1,0,1
+2024,2023-10-31,Los Angeles Clippers,Orlando Magic,118,102,/boxscores/202310310LAC.html,0,0,1
+2024,2023-11-01,Detroit Pistons,Portland Trail Blazers,101,110,/boxscores/202311010DET.html,1,1,1
+2024,2023-11-01,Toronto Raptors,Milwaukee Bucks,130,111,/boxscores/202311010TOR.html,1,1,1
+2024,2023-11-01,Atlanta Hawks,Washington Wizards,130,121,/boxscores/202311010ATL.html,0,0,1
+2024,2023-11-01,Boston Celtics,Indiana Pacers,155,104,/boxscores/202311010BOS.html,0,1,1
+2024,2023-11-01,Miami Heat,Brooklyn Nets,105,109,/boxscores/202311010MIA.html,0,0,1
+2024,2023-11-01,New York Knicks,Cleveland Cavaliers,89,95,/boxscores/202311010NYK.html,1,1,1
+2024,2023-11-01,Oklahoma City Thunder,New Orleans Pelicans,106,110,/boxscores/202311010OKC.html,1,1,1
+2024,2023-11-01,Houston Rockets,Charlotte Hornets,128,119,/boxscores/202311010HOU.html,1,1,1
+2024,2023-11-01,Minnesota Timberwolves,Denver Nuggets,110,89,/boxscores/202311010MIN.html,1,1,1
+2024,2023-11-01,Dallas Mavericks,Chicago Bulls,114,105,/boxscores/202311010DAL.html,0,0,1
+2024,2023-11-01,Utah Jazz,Memphis Grizzlies,133,109,/boxscores/202311010UTA.html,1,1,1
+2024,2023-11-01,Golden State Warriors,Sacramento Kings,102,101,/boxscores/202311010GSW.html,1,1,1
+2024,2023-11-01,Los Angeles Lakers,Los Angeles Clippers,130,125,/boxscores/202311010LAL.html,0,0,1
+2024,2023-11-02,Philadelphia 76ers,Toronto Raptors,114,99,/boxscores/202311020PHI.html,0,0,1
+2024,2023-11-02,New Orleans Pelicans,Detroit Pistons,125,116,/boxscores/202311020NOP.html,1,0,1
+2024,2023-11-02,Utah Jazz,Orlando Magic,113,115,/boxscores/202311020UTA.html,0,0,1
+2024,2023-11-02,Phoenix Suns,San Antonio Spurs,121,132,/boxscores/202311020PHO.html,1,1,1
+2024,2023-11-03,Indiana Pacers,Cleveland Cavaliers,121,116,/boxscores/202311030IND.html,0,0,1
+2024,2023-11-03,Milwaukee Bucks,New York Knicks,110,105,/boxscores/202311030MIL.html,0,0,1
+2024,2023-11-03,Chicago Bulls,Brooklyn Nets,107,109,/boxscores/202311030CHI.html,0,0,1
+2024,2023-11-03,Miami Heat,Washington Wizards,121,114,/boxscores/202311030MIA.html,0,0,1
+2024,2023-11-03,Oklahoma City Thunder,Golden State Warriors,139,141,/boxscores/202311030OKC.html,1,0,1
+2024,2023-11-03,Denver Nuggets,Dallas Mavericks,125,114,/boxscores/202311030DEN.html,1,1,1
+2024,2023-11-03,Portland Trail Blazers,Memphis Grizzlies,115,113,/boxscores/202311030POR.html,1,1,1
+2024,2023-11-04,Philadelphia 76ers,Phoenix Suns,112,100,/boxscores/202311040PHI.html,0,1,1
+2024,2023-11-04,Indiana Pacers,Charlotte Hornets,124,125,/boxscores/202311040IND.html,0,0,1
+2024,2023-11-04,New Orleans Pelicans,Atlanta Hawks,105,123,/boxscores/202311040NOP.html,1,1,1
+2024,2023-11-04,Orlando Magic,Los Angeles Lakers,120,101,/boxscores/202311040ORL.html,1,1,1
+2024,2023-11-04,Brooklyn Nets,Boston Celtics,114,124,/boxscores/202311040BRK.html,0,0,1
+2024,2023-11-04,Houston Rockets,Sacramento Kings,107,89,/boxscores/202311040HOU.html,0,1,1
+2024,2023-11-04,Minnesota Timberwolves,Utah Jazz,123,95,/boxscores/202311040MIN.html,0,0,1
+2024,2023-11-04,Denver Nuggets,Chicago Bulls,123,101,/boxscores/202311040DEN.html,1,1,1
+2024,2023-11-05,Detroit Pistons,Phoenix Suns,106,120,/boxscores/202311050DET.html,1,1,1
+2024,2023-11-05,San Antonio Spurs,Toronto Raptors,116,123,/boxscores/202311050SAS.html,0,0,1
+2024,2023-11-05,Cleveland Cavaliers,Golden State Warriors,115,104,/boxscores/202311050CLE.html,1,1,1
+2024,2023-11-05,Dallas Mavericks,Charlotte Hornets,124,118,/boxscores/202311050DAL.html,0,0,1
+2024,2023-11-05,Portland Trail Blazers,Memphis Grizzlies,100,112,/boxscores/202311050POR.html,1,1,1
+2024,2023-11-06,Detroit Pistons,Golden State Warriors,109,120,/boxscores/202311060DET.html,0,0,1
+2024,2023-11-06,Indiana Pacers,San Antonio Spurs,152,111,/boxscores/202311060IND.html,0,0,1
+2024,2023-11-06,Orlando Magic,Dallas Mavericks,102,117,/boxscores/202311060ORL.html,1,1,1
+2024,2023-11-06,Philadelphia 76ers,Washington Wizards,146,128,/boxscores/202311060PHI.html,0,0,1
+2024,2023-11-06,Brooklyn Nets,Milwaukee Bucks,125,129,/boxscores/202311060BRK.html,1,1,1
+2024,2023-11-06,Miami Heat,Los Angeles Lakers,108,107,/boxscores/202311060MIA.html,0,0,1
+2024,2023-11-06,New York Knicks,Los Angeles Clippers,111,97,/boxscores/202311060NYK.html,0,0,1
+2024,2023-11-06,Chicago Bulls,Utah Jazz,130,113,/boxscores/202311060CHI.html,0,0,1
+2024,2023-11-06,Houston Rockets,Sacramento Kings,122,97,/boxscores/202311060HOU.html,0,1,1
+2024,2023-11-06,Minnesota Timberwolves,Boston Celtics,114,109,/boxscores/202311060MIN.html,0,0,1
+2024,2023-11-06,Oklahoma City Thunder,Atlanta Hawks,126,117,/boxscores/202311060OKC.html,0,0,1
+2024,2023-11-06,Denver Nuggets,New Orleans Pelicans,134,116,/boxscores/202311060DEN.html,0,0,1
+2024,2023-11-08,Charlotte Hornets,Washington Wizards,116,132,/boxscores/202311080CHO.html,0,0,1
+2024,2023-11-08,Indiana Pacers,Utah Jazz,134,118,/boxscores/202311080IND.html,1,1,1
+2024,2023-11-08,Philadelphia 76ers,Boston Celtics,106,103,/boxscores/202311080PHI.html,1,1,1
+2024,2023-11-08,Brooklyn Nets,Los Angeles Clippers,100,93,/boxscores/202311080BRK.html,0,0,1
+2024,2023-11-08,New York Knicks,San Antonio Spurs,126,105,/boxscores/202311080NYK.html,0,0,1
+2024,2023-11-08,Chicago Bulls,Phoenix Suns,115,116,/boxscores/202311080CHI.html,1,1,1
+2024,2023-11-08,Houston Rockets,Los Angeles Lakers,128,94,/boxscores/202311080HOU.html,0,0,1
+2024,2023-11-08,Memphis Grizzlies,Miami Heat,102,108,/boxscores/202311080MEM.html,1,1,1
+2024,2023-11-08,Milwaukee Bucks,Detroit Pistons,120,118,/boxscores/202311080MIL.html,1,1,1
+2024,2023-11-08,Minnesota Timberwolves,New Orleans Pelicans,122,101,/boxscores/202311080MIN.html,1,1,1
+2024,2023-11-08,Oklahoma City Thunder,Cleveland Cavaliers,128,120,/boxscores/202311080OKC.html,1,1,1
+2024,2023-11-08,Dallas Mavericks,Toronto Raptors,116,127,/boxscores/202311080DAL.html,0,0,1
+2024,2023-11-08,Denver Nuggets,Golden State Warriors,108,105,/boxscores/202311080DEN.html,0,0,1
+2024,2023-11-08,Sacramento Kings,Portland Trail Blazers,121,118,/boxscores/202311080SAC.html,1,1,1
+2024,2023-11-09,Indiana Pacers,Milwaukee Bucks,126,124,/boxscores/202311090IND.html,0,0,1
+2024,2023-11-09,Orlando Magic,Atlanta Hawks,119,120,/boxscores/202311090ORL.html,1,1,1
+2024,2023-11-10,Detroit Pistons,Philadelphia 76ers,106,114,/boxscores/202311100DET.html,1,1,1
+2024,2023-11-10,Washington Wizards,Charlotte Hornets,117,124,/boxscores/202311100WAS.html,0,0,1
+2024,2023-11-10,Boston Celtics,Brooklyn Nets,121,107,/boxscores/202311100BOS.html,0,0,1
+2024,2023-11-10,Houston Rockets,New Orleans Pelicans,104,101,/boxscores/202311100HOU.html,0,0,1
+2024,2023-11-10,Memphis Grizzlies,Utah Jazz,121,127,/boxscores/202311100MEM.html,1,0,1
+2024,2023-11-10,San Antonio Spurs,Minnesota Timberwolves,110,117,/boxscores/202311100SAS.html,1,1,1
+2024,2023-11-10,Dallas Mavericks,Los Angeles Clippers,144,126,/boxscores/202311100DAL.html,0,0,1
+2024,2023-11-10,Phoenix Suns,Los Angeles Lakers,119,122,/boxscores/202311100PHO.html,1,0,1
+2024,2023-11-10,Sacramento Kings,Oklahoma City Thunder,105,98,/boxscores/202311100SAC.html,1,1,1
+2024,2023-11-11,Orlando Magic,Milwaukee Bucks,112,97,/boxscores/202311110ORL.html,0,0,1
+2024,2023-11-11,Boston Celtics,Toronto Raptors,117,94,/boxscores/202311110BOS.html,1,1,1
+2024,2023-11-11,Atlanta Hawks,Miami Heat,109,117,/boxscores/202311110ATL.html,0,1,1
+2024,2023-11-11,Golden State Warriors,Cleveland Cavaliers,110,118,/boxscores/202311110GSW.html,1,1,1
+2024,2023-11-12,New York Knicks,Charlotte Hornets,129,107,/boxscores/202311120NYK.html,1,1,1
+2024,2023-11-12,Brooklyn Nets,Washington Wizards,102,94,/boxscores/202311120BRK.html,1,1,1
+2024,2023-11-12,Los Angeles Clippers,Memphis Grizzlies,101,105,/boxscores/202311120LAC.html,0,1,1
+2024,2023-11-12,Philadelphia 76ers,Indiana Pacers,137,126,/boxscores/202311120PHI.html,1,1,1
+2024,2023-11-12,Chicago Bulls,Detroit Pistons,119,108,/boxscores/202311120CHI.html,0,0,1
+2024,2023-11-12,Houston Rockets,Denver Nuggets,107,104,/boxscores/202311120HOU.html,0,0,1
+2024,2023-11-12,New Orleans Pelicans,Dallas Mavericks,124,136,/boxscores/202311120NOP.html,0,0,1
+2024,2023-11-12,San Antonio Spurs,Miami Heat,113,118,/boxscores/202311120SAS.html,1,1,1
+2024,2023-11-12,Phoenix Suns,Oklahoma City Thunder,99,111,/boxscores/202311120PHO.html,1,0,1
+2024,2023-11-12,Golden State Warriors,Minnesota Timberwolves,110,116,/boxscores/202311120GSW.html,0,0,1
+2024,2023-11-12,Los Angeles Lakers,Portland Trail Blazers,116,110,/boxscores/202311120LAL.html,1,1,1
+2024,2023-11-13,Boston Celtics,New York Knicks,114,98,/boxscores/202311130BOS.html,1,1,1
+2024,2023-11-13,Toronto Raptors,Washington Wizards,111,107,/boxscores/202311130TOR.html,1,1,1
+2024,2023-11-13,Milwaukee Bucks,Chicago Bulls,118,109,/boxscores/202311130MIL.html,0,0,1
+2024,2023-11-13,Sacramento Kings,Cleveland Cavaliers,132,120,/boxscores/202311130SAC.html,0,0,1
+2024,2023-11-14,Charlotte Hornets,Miami Heat,105,111,/boxscores/202311140CHO.html,1,1,1
+2024,2023-11-14,Detroit Pistons,Atlanta Hawks,120,126,/boxscores/202311140DET.html,0,1,1
+2024,2023-11-14,Philadelphia 76ers,Indiana Pacers,126,132,/boxscores/202311140PHI.html,1,1,1
+2024,2023-11-14,Brooklyn Nets,Orlando Magic,124,104,/boxscores/202311140BRK.html,1,1,1
+2024,2023-11-14,Oklahoma City Thunder,San Antonio Spurs,123,87,/boxscores/202311140OKC.html,0,0,1
+2024,2023-11-14,New Orleans Pelicans,Dallas Mavericks,131,110,/boxscores/202311140NOP.html,1,1,1
+2024,2023-11-14,Utah Jazz,Portland Trail Blazers,115,99,/boxscores/202311140UTA.html,1,1,1
+2024,2023-11-14,Denver Nuggets,Los Angeles Clippers,111,108,/boxscores/202311140DEN.html,0,0,1
+2024,2023-11-14,Golden State Warriors,Minnesota Timberwolves,101,104,/boxscores/202311140GSW.html,1,0,1
+2024,2023-11-14,Los Angeles Lakers,Memphis Grizzlies,134,107,/boxscores/202311140LAL.html,0,1,1
+2024,2023-11-15,Washington Wizards,Dallas Mavericks,117,130,/boxscores/202311150WAS.html,0,0,1
+2024,2023-11-15,Atlanta Hawks,New York Knicks,114,116,/boxscores/202311150ATL.html,0,0,1
+2024,2023-11-15,Philadelphia 76ers,Boston Celtics,107,117,/boxscores/202311150PHI.html,0,0,1
+2024,2023-11-15,Toronto Raptors,Milwaukee Bucks,112,128,/boxscores/202311150TOR.html,0,1,1
+2024,2023-11-15,Chicago Bulls,Orlando Magic,94,96,/boxscores/202311150CHI.html,1,1,1
+2024,2023-11-15,Phoenix Suns,Minnesota Timberwolves,133,115,/boxscores/202311150PHO.html,0,0,1
+2024,2023-11-15,Los Angeles Lakers,Sacramento Kings,110,125,/boxscores/202311150LAL.html,1,1,1
+2024,2023-11-15,Portland Trail Blazers,Cleveland Cavaliers,95,109,/boxscores/202311150POR.html,1,1,1
+2024,2023-11-16,Miami Heat,Brooklyn Nets,122,115,/boxscores/202311160MIA.html,0,0,1
+2024,2023-11-16,Golden State Warriors,Oklahoma City Thunder,109,128,/boxscores/202311160GSW.html,1,0,1
+2024,2023-11-17,Charlotte Hornets,Milwaukee Bucks,99,130,/boxscores/202311170CHO.html,0,0,1
+2024,2023-11-17,Washington Wizards,New York Knicks,99,120,/boxscores/202311170WAS.html,0,0,1
+2024,2023-11-17,Atlanta Hawks,Philadelphia 76ers,116,126,/boxscores/202311170ATL.html,0,0,1
+2024,2023-11-17,Cleveland Cavaliers,Detroit Pistons,108,100,/boxscores/202311170CLE.html,1,1,1
+2024,2023-11-17,San Antonio Spurs,Sacramento Kings,120,129,/boxscores/202311170SAS.html,0,0,1
+2024,2023-11-17,Toronto Raptors,Boston Celtics,105,108,/boxscores/202311170TOR.html,1,1,1
+2024,2023-11-17,Chicago Bulls,Orlando Magic,97,103,/boxscores/202311170CHI.html,0,0,1
+2024,2023-11-17,New Orleans Pelicans,Denver Nuggets,115,110,/boxscores/202311170NOP.html,0,0,1
+2024,2023-11-17,Portland Trail Blazers,Los Angeles Lakers,95,107,/boxscores/202311170POR.html,1,1,1
+2024,2023-11-17,Utah Jazz,Phoenix Suns,128,131,/boxscores/202311170UTA.html,1,1,1
+2024,2023-11-17,Los Angeles Clippers,Houston Rockets,106,100,/boxscores/202311170LAC.html,1,1,1
+2024,2023-11-18,Charlotte Hornets,New York Knicks,108,122,/boxscores/202311180CHO.html,1,1,1
+2024,2023-11-18,New Orleans Pelicans,Minnesota Timberwolves,120,121,/boxscores/202311180NOP.html,1,1,1
+2024,2023-11-18,Chicago Bulls,Miami Heat,102,97,/boxscores/202311180CHI.html,1,1,1
+2024,2023-11-18,Milwaukee Bucks,Dallas Mavericks,132,125,/boxscores/202311180MIL.html,0,0,1
+2024,2023-11-18,San Antonio Spurs,Memphis Grizzlies,108,120,/boxscores/202311180SAS.html,0,1,1
+2024,2023-11-18,Golden State Warriors,Oklahoma City Thunder,123,130,/boxscores/202311180GSW.html,1,1,1
+2024,2023-11-19,Brooklyn Nets,Philadelphia 76ers,99,121,/boxscores/202311190BRK.html,1,1,1
+2024,2023-11-19,Toronto Raptors,Detroit Pistons,142,113,/boxscores/202311190TOR.html,0,0,1
+2024,2023-11-19,Indiana Pacers,Orlando Magic,116,128,/boxscores/202311190IND.html,0,0,1
+2024,2023-11-19,Cleveland Cavaliers,Denver Nuggets,121,109,/boxscores/202311190CLE.html,1,0,1
+2024,2023-11-19,Dallas Mavericks,Sacramento Kings,113,129,/boxscores/202311190DAL.html,0,0,1
+2024,2023-11-19,Memphis Grizzlies,Boston Celtics,100,102,/boxscores/202311190MEM.html,1,0,1
+2024,2023-11-19,Utah Jazz,Phoenix Suns,137,140,/boxscores/202311190UTA.html,0,0,1
+2024,2023-11-19,Portland Trail Blazers,Oklahoma City Thunder,91,134,/boxscores/202311190POR.html,1,1,1
+2024,2023-11-19,Los Angeles Lakers,Houston Rockets,105,104,/boxscores/202311190LAL.html,0,0,1
+2024,2023-11-20,Charlotte Hornets,Boston Celtics,121,118,/boxscores/202311200CHO.html,0,0,1
+2024,2023-11-20,Detroit Pistons,Denver Nuggets,103,107,/boxscores/202311200DET.html,0,0,1
+2024,2023-11-20,Washington Wizards,Milwaukee Bucks,129,142,/boxscores/202311200WAS.html,0,0,1
+2024,2023-11-20,Chicago Bulls,Miami Heat,100,118,/boxscores/202311200CHI.html,0,0,1
+2024,2023-11-20,Minnesota Timberwolves,New York Knicks,117,100,/boxscores/202311200MIN.html,0,0,1
+2024,2023-11-20,New Orleans Pelicans,Sacramento Kings,129,93,/boxscores/202311200NOP.html,0,0,1
+2024,2023-11-20,San Antonio Spurs,Los Angeles Clippers,99,124,/boxscores/202311200SAS.html,1,1,1
+2024,2023-11-20,Golden State Warriors,Houston Rockets,121,116,/boxscores/202311200GSW.html,1,1,1
+2024,2023-11-21,Orlando Magic,Toronto Raptors,126,107,/boxscores/202311210ORL.html,0,0,1
+2024,2023-11-21,Atlanta Hawks,Indiana Pacers,152,157,/boxscores/202311210ATL.html,0,0,1
+2024,2023-11-21,Philadelphia 76ers,Cleveland Cavaliers,119,122,/boxscores/202311210PHI.html,1,1,1
+2024,2023-11-21,Phoenix Suns,Portland Trail Blazers,120,107,/boxscores/202311210PHO.html,0,1,1
+2024,2023-11-21,Los Angeles Lakers,Utah Jazz,131,99,/boxscores/202311210LAL.html,1,1,1
+2024,2023-11-22,Charlotte Hornets,Washington Wizards,117,114,/boxscores/202311220CHO.html,0,0,1
+2024,2023-11-22,Orlando Magic,Denver Nuggets,124,119,/boxscores/202311220ORL.html,0,0,1
+2024,2023-11-22,Atlanta Hawks,Brooklyn Nets,147,145,/boxscores/202311220ATL.html,1,1,1
+2024,2023-11-22,Boston Celtics,Milwaukee Bucks,119,116,/boxscores/202311220BOS.html,0,0,1
+2024,2023-11-22,Cleveland Cavaliers,Miami Heat,96,129,/boxscores/202311220CLE.html,1,0,1
+2024,2023-11-22,Indiana Pacers,Toronto Raptors,131,132,/boxscores/202311220IND.html,0,0,1
+2024,2023-11-22,Houston Rockets,Memphis Grizzlies,111,91,/boxscores/202311220HOU.html,1,1,1
+2024,2023-11-22,Minnesota Timberwolves,Philadelphia 76ers,112,99,/boxscores/202311220MIN.html,1,1,1
+2024,2023-11-22,New Orleans Pelicans,Sacramento Kings,117,112,/boxscores/202311220NOP.html,1,1,1
+2024,2023-11-22,Oklahoma City Thunder,Chicago Bulls,116,102,/boxscores/202311220OKC.html,0,0,1
+2024,2023-11-22,San Antonio Spurs,Los Angeles Clippers,102,109,/boxscores/202311220SAS.html,1,1,1
+2024,2023-11-22,Phoenix Suns,Golden State Warriors,123,115,/boxscores/202311220PHO.html,1,1,1
+2024,2023-11-22,Portland Trail Blazers,Utah Jazz,121,105,/boxscores/202311220POR.html,1,1,1
+2024,2023-11-22,Los Angeles Lakers,Dallas Mavericks,101,104,/boxscores/202311220LAL.html,0,0,1
+2024,2023-11-24,Orlando Magic,Boston Celtics,113,96,/boxscores/202311240ORL.html,1,1,1
+2024,2023-11-24,Memphis Grizzlies,Phoenix Suns,89,110,/boxscores/202311240MEM.html,1,0,1
+2024,2023-11-24,New York Knicks,Miami Heat,100,98,/boxscores/202311240NYK.html,1,1,1
+2024,2023-11-24,Toronto Raptors,Chicago Bulls,121,108,/boxscores/202311240TOR.html,1,1,1
+2024,2023-11-24,Houston Rockets,Denver Nuggets,105,86,/boxscores/202311240HOU.html,1,1,1
+2024,2023-11-24,Indiana Pacers,Detroit Pistons,136,113,/boxscores/202311240IND.html,1,1,1
+2024,2023-11-24,Milwaukee Bucks,Washington Wizards,131,128,/boxscores/202311240MIL.html,0,0,1
+2024,2023-11-24,Minnesota Timberwolves,Sacramento Kings,111,124,/boxscores/202311240MIN.html,0,0,1
+2024,2023-11-24,Golden State Warriors,San Antonio Spurs,118,112,/boxscores/202311240GSW.html,1,1,1
+2024,2023-11-24,Los Angeles Clippers,New Orleans Pelicans,106,116,/boxscores/202311240LAC.html,0,0,1
+2024,2023-11-25,Oklahoma City Thunder,Philadelphia 76ers,123,127,/boxscores/202311250OKC.html,0,0,1
+2024,2023-11-25,Brooklyn Nets,Miami Heat,112,97,/boxscores/202311250BRK.html,1,1,1
+2024,2023-11-25,Washington Wizards,Atlanta Hawks,108,136,/boxscores/202311250WAS.html,0,0,1
+2024,2023-11-25,Cleveland Cavaliers,Los Angeles Lakers,115,121,/boxscores/202311250CLE.html,1,1,1
+2024,2023-11-25,Utah Jazz,New Orleans Pelicans,105,100,/boxscores/202311250UTA.html,1,1,1
+2024,2023-11-25,Los Angeles Clippers,Dallas Mavericks,107,88,/boxscores/202311250LAC.html,1,1,1
+2024,2023-11-26,Milwaukee Bucks,Portland Trail Blazers,108,102,/boxscores/202311260MIL.html,1,1,1
+2024,2023-11-26,Boston Celtics,Atlanta Hawks,113,103,/boxscores/202311260BOS.html,0,0,1
+2024,2023-11-26,Memphis Grizzlies,Minnesota Timberwolves,97,119,/boxscores/202311260MEM.html,1,0,1
+2024,2023-11-26,New York Knicks,Phoenix Suns,113,116,/boxscores/202311260NYK.html,0,0,1
+2024,2023-11-26,Orlando Magic,Charlotte Hornets,130,117,/boxscores/202311260ORL.html,0,0,1
+2024,2023-11-26,Brooklyn Nets,Chicago Bulls,118,109,/boxscores/202311260BRK.html,0,0,1
+2024,2023-11-26,Cleveland Cavaliers,Toronto Raptors,105,102,/boxscores/202311260CLE.html,0,0,1
+2024,2023-11-26,Denver Nuggets,San Antonio Spurs,132,120,/boxscores/202311260DEN.html,0,0,1
+2024,2023-11-27,Detroit Pistons,Washington Wizards,107,126,/boxscores/202311270DET.html,0,0,1
+2024,2023-11-27,Indiana Pacers,Portland Trail Blazers,110,114,/boxscores/202311270IND.html,1,1,1
+2024,2023-11-27,Philadelphia 76ers,Los Angeles Lakers,138,94,/boxscores/202311270PHI.html,1,1,1
+2024,2023-11-27,Utah Jazz,New Orleans Pelicans,114,112,/boxscores/202311270UTA.html,1,0,1
+2024,2023-11-27,Los Angeles Clippers,Denver Nuggets,104,113,/boxscores/202311270LAC.html,1,1,1
+2024,2023-11-28,Boston Celtics,Chicago Bulls,124,97,/boxscores/202311280BOS.html,1,1,1
+2024,2023-11-28,Brooklyn Nets,Toronto Raptors,115,103,/boxscores/202311280BRK.html,1,1,1
+2024,2023-11-28,Cleveland Cavaliers,Atlanta Hawks,128,105,/boxscores/202311280CLE.html,0,0,1
+2024,2023-11-28,Miami Heat,Milwaukee Bucks,124,131,/boxscores/202311280MIA.html,1,0,1
+2024,2023-11-28,New York Knicks,Charlotte Hornets,115,91,/boxscores/202311280NYK.html,1,1,1
+2024,2023-11-28,Minnesota Timberwolves,Oklahoma City Thunder,106,103,/boxscores/202311280MIN.html,1,1,1
+2024,2023-11-28,Dallas Mavericks,Houston Rockets,121,115,/boxscores/202311280DAL.html,1,1,1
+2024,2023-11-28,Sacramento Kings,Golden State Warriors,124,123,/boxscores/202311280SAC.html,0,0,1
+2024,2023-11-29,Detroit Pistons,Los Angeles Lakers,107,133,/boxscores/202311290DET.html,1,1,1
+2024,2023-11-29,Orlando Magic,Washington Wizards,139,120,/boxscores/202311290ORL.html,0,0,1
+2024,2023-11-29,Toronto Raptors,Phoenix Suns,112,105,/boxscores/202311290TOR.html,0,0,1
+2024,2023-11-29,Memphis Grizzlies,Utah Jazz,105,91,/boxscores/202311290MEM.html,1,1,1
+2024,2023-11-29,New Orleans Pelicans,Philadelphia 76ers,124,114,/boxscores/202311290NOP.html,1,1,1
+2024,2023-11-29,Denver Nuggets,Houston Rockets,134,124,/boxscores/202311290DEN.html,1,1,1
+2024,2023-11-29,Sacramento Kings,Los Angeles Clippers,117,131,/boxscores/202311290SAC.html,0,0,1
+2024,2023-11-30,Cleveland Cavaliers,Portland Trail Blazers,95,103,/boxscores/202311300CLE.html,0,1,1
+2024,2023-11-30,Brooklyn Nets,Charlotte Hornets,128,129,/boxscores/202311300BRK.html,0,1,1
+2024,2023-11-30,Miami Heat,Indiana Pacers,142,132,/boxscores/202311300MIA.html,1,1,1
+2024,2023-11-30,New York Knicks,Detroit Pistons,118,112,/boxscores/202311300NYK.html,0,0,1
+2024,2023-11-30,Chicago Bulls,Milwaukee Bucks,120,113,/boxscores/202311300CHI.html,1,0,1
+2024,2023-11-30,Minnesota Timberwolves,Utah Jazz,101,90,/boxscores/202311300MIN.html,1,1,1
+2024,2023-11-30,Oklahoma City Thunder,Los Angeles Lakers,133,110,/boxscores/202311300OKC.html,1,1,1
+2024,2023-11-30,San Antonio Spurs,Atlanta Hawks,135,137,/boxscores/202311300SAS.html,1,1,1
+2024,2023-11-30,Golden State Warriors,Los Angeles Clippers,120,114,/boxscores/202311300GSW.html,0,0,1
+2024,2023-12-01,Orlando Magic,Washington Wizards,130,125,/boxscores/202312010ORL.html,0,0,1
+2024,2023-12-01,Boston Celtics,Philadelphia 76ers,125,119,/boxscores/202312010BOS.html,1,1,1
+2024,2023-12-01,Dallas Mavericks,Memphis Grizzlies,94,108,/boxscores/202312010DAL.html,1,1,1
+2024,2023-12-01,Toronto Raptors,New York Knicks,106,119,/boxscores/202312010TOR.html,0,0,1
+2024,2023-12-01,New Orleans Pelicans,San Antonio Spurs,121,106,/boxscores/202312010NOP.html,0,1,1
+2024,2023-12-01,Phoenix Suns,Denver Nuggets,111,119,/boxscores/202312010PHO.html,1,0,1
+2024,2023-12-02,Los Angeles Clippers,Golden State Warriors,113,112,/boxscores/202312020LAC.html,0,0,1
+2024,2023-12-02,Charlotte Hornets,Minnesota Timberwolves,117,123,/boxscores/202312020CHO.html,1,1,1
+2024,2023-12-02,Brooklyn Nets,Orlando Magic,129,101,/boxscores/202312020BRK.html,0,0,1
+2024,2023-12-02,Detroit Pistons,Cleveland Cavaliers,101,110,/boxscores/202312020DET.html,0,0,1
+2024,2023-12-02,Chicago Bulls,New Orleans Pelicans,124,118,/boxscores/202312020CHI.html,0,0,1
+2024,2023-12-02,Miami Heat,Indiana Pacers,129,144,/boxscores/202312020MIA.html,1,1,1
+2024,2023-12-02,Milwaukee Bucks,Atlanta Hawks,132,121,/boxscores/202312020MIL.html,1,1,1
+2024,2023-12-02,Dallas Mavericks,Oklahoma City Thunder,120,126,/boxscores/202312020DAL.html,0,0,1
+2024,2023-12-02,Phoenix Suns,Memphis Grizzlies,116,109,/boxscores/202312020PHO.html,1,1,1
+2024,2023-12-02,Utah Jazz,Portland Trail Blazers,118,113,/boxscores/202312020UTA.html,1,1,1
+2024,2023-12-02,Sacramento Kings,Denver Nuggets,123,117,/boxscores/202312020SAC.html,0,0,1
+2024,2023-12-02,Los Angeles Lakers,Houston Rockets,107,97,/boxscores/202312020LAL.html,1,1,1
+2024,2023-12-04,Indiana Pacers,Boston Celtics,122,112,/boxscores/202312040IND.html,0,0,1
+2024,2023-12-04,Sacramento Kings,New Orleans Pelicans,117,127,/boxscores/202312040SAC.html,1,1,1
+2024,2023-12-05,Milwaukee Bucks,New York Knicks,146,122,/boxscores/202312050MIL.html,0,0,1
+2024,2023-12-05,Los Angeles Lakers,Phoenix Suns,106,103,/boxscores/202312050LAL.html,1,1,1
+2024,2023-12-06,Cleveland Cavaliers,Orlando Magic,121,111,/boxscores/202312060CLE.html,0,0,1
+2024,2023-12-06,Detroit Pistons,Memphis Grizzlies,102,116,/boxscores/202312060DET.html,0,1,1
+2024,2023-12-06,Washington Wizards,Philadelphia 76ers,126,131,/boxscores/202312060WAS.html,0,0,1
+2024,2023-12-06,Atlanta Hawks,Brooklyn Nets,113,114,/boxscores/202312060ATL.html,0,0,1
+2024,2023-12-06,Minnesota Timberwolves,San Antonio Spurs,102,94,/boxscores/202312060MIN.html,0,0,1
+2024,2023-12-06,Toronto Raptors,Miami Heat,103,112,/boxscores/202312060TOR.html,0,0,1
+2024,2023-12-06,Chicago Bulls,Charlotte Hornets,111,100,/boxscores/202312060CHI.html,0,1,1
+2024,2023-12-06,Houston Rockets,Oklahoma City Thunder,110,101,/boxscores/202312060HOU.html,0,0,1
+2024,2023-12-06,Dallas Mavericks,Utah Jazz,147,97,/boxscores/202312060DAL.html,0,1,1
+2024,2023-12-06,Golden State Warriors,Portland Trail Blazers,110,106,/boxscores/202312060GSW.html,0,0,1
+2024,2023-12-06,Los Angeles Clippers,Denver Nuggets,111,102,/boxscores/202312060LAC.html,0,0,1
+2024,2023-12-07,Milwaukee Bucks,Indiana Pacers,119,128,/boxscores/202312070MIL.html,0,0,1
+2024,2023-12-07,Los Angeles Lakers,New Orleans Pelicans,133,89,/boxscores/202312070LAL.html,0,0,1
+2024,2023-12-08,Charlotte Hornets,Toronto Raptors,119,116,/boxscores/202312080CHO.html,1,1,1
+2024,2023-12-08,Orlando Magic,Detroit Pistons,123,91,/boxscores/202312080ORL.html,0,0,1
+2024,2023-12-08,Philadelphia 76ers,Atlanta Hawks,125,114,/boxscores/202312080PHI.html,1,1,1
+2024,2023-12-08,Boston Celtics,New York Knicks,133,123,/boxscores/202312080BOS.html,0,0,1
+2024,2023-12-08,Brooklyn Nets,Washington Wizards,124,97,/boxscores/202312080BRK.html,0,0,1
+2024,2023-12-08,Memphis Grizzlies,Minnesota Timberwolves,103,127,/boxscores/202312080MEM.html,1,0,1
+2024,2023-12-08,Miami Heat,Cleveland Cavaliers,99,111,/boxscores/202312080MIA.html,0,0,1
+2024,2023-12-08,Oklahoma City Thunder,Golden State Warriors,138,136,/boxscores/202312080OKC.html,1,1,1
+2024,2023-12-08,San Antonio Spurs,Chicago Bulls,112,121,/boxscores/202312080SAS.html,1,1,1
+2024,2023-12-08,Denver Nuggets,Houston Rockets,106,114,/boxscores/202312080DEN.html,0,0,1
+2024,2023-12-08,Phoenix Suns,Sacramento Kings,106,114,/boxscores/202312080PHO.html,0,0,1
+2024,2023-12-08,Portland Trail Blazers,Dallas Mavericks,112,125,/boxscores/202312080POR.html,0,0,1
+2024,2023-12-08,Utah Jazz,Los Angeles Clippers,103,117,/boxscores/202312080UTA.html,1,1,1
+2024,2023-12-09,Los Angeles Lakers,Indiana Pacers,123,109,/boxscores/202312090LAL.html,0,0,1
+2024,2023-12-11,Charlotte Hornets,Miami Heat,114,116,/boxscores/202312110CHO.html,1,0,1
+2024,2023-12-11,Detroit Pistons,Indiana Pacers,123,131,/boxscores/202312110DET.html,1,1,1
+2024,2023-12-11,Orlando Magic,Cleveland Cavaliers,104,94,/boxscores/202312110ORL.html,0,0,1
+2024,2023-12-11,Philadelphia 76ers,Washington Wizards,146,101,/boxscores/202312110PHI.html,0,0,1
+2024,2023-12-11,Atlanta Hawks,Denver Nuggets,122,129,/boxscores/202312110ATL.html,0,0,1
+2024,2023-12-11,New York Knicks,Toronto Raptors,136,130,/boxscores/202312110NYK.html,0,0,1
+2024,2023-12-11,Houston Rockets,San Antonio Spurs,93,82,/boxscores/202312110HOU.html,0,0,1
+2024,2023-12-11,Memphis Grizzlies,Dallas Mavericks,113,120,/boxscores/202312110MEM.html,1,0,1
+2024,2023-12-11,Milwaukee Bucks,Chicago Bulls,133,129,/boxscores/202312110MIL.html,0,0,1
+2024,2023-12-11,New Orleans Pelicans,Minnesota Timberwolves,121,107,/boxscores/202312110NOP.html,1,1,1
+2024,2023-12-11,Oklahoma City Thunder,Utah Jazz,134,120,/boxscores/202312110OKC.html,0,1,1
+2024,2023-12-11,Sacramento Kings,Brooklyn Nets,131,118,/boxscores/202312110SAC.html,0,0,1
+2024,2023-12-11,Los Angeles Clippers,Portland Trail Blazers,132,127,/boxscores/202312110LAC.html,1,1,1
+2024,2023-12-12,Boston Celtics,Cleveland Cavaliers,120,113,/boxscores/202312120BOS.html,1,1,1
+2024,2023-12-12,Dallas Mavericks,Los Angeles Lakers,127,125,/boxscores/202312120DAL.html,0,0,1
+2024,2023-12-12,Chicago Bulls,Denver Nuggets,106,114,/boxscores/202312120CHI.html,1,1,1
+2024,2023-12-12,Phoenix Suns,Golden State Warriors,119,116,/boxscores/202312120PHO.html,0,0,1
+2024,2023-12-12,Los Angeles Clippers,Sacramento Kings,119,99,/boxscores/202312120LAC.html,1,1,1
+2024,2023-12-13,Detroit Pistons,Philadelphia 76ers,111,129,/boxscores/202312130DET.html,1,1,1
+2024,2023-12-13,Washington Wizards,New Orleans Pelicans,122,142,/boxscores/202312130WAS.html,1,1,1
+2024,2023-12-13,Miami Heat,Charlotte Hornets,115,104,/boxscores/202312130MIA.html,0,1,1
+2024,2023-12-13,Toronto Raptors,Atlanta Hawks,135,128,/boxscores/202312130TOR.html,1,1,1
+2024,2023-12-13,Houston Rockets,Memphis Grizzlies,117,104,/boxscores/202312130HOU.html,0,1,1
+2024,2023-12-13,Milwaukee Bucks,Indiana Pacers,140,126,/boxscores/202312130MIL.html,0,0,1
+2024,2023-12-13,San Antonio Spurs,Los Angeles Lakers,119,122,/boxscores/202312130SAS.html,1,1,1
+2024,2023-12-13,Phoenix Suns,Brooklyn Nets,112,116,/boxscores/202312130PHO.html,1,1,1
+2024,2023-12-13,Utah Jazz,New York Knicks,117,113,/boxscores/202312130UTA.html,1,1,1
+2024,2023-12-14,Boston Celtics,Cleveland Cavaliers,116,107,/boxscores/202312140BOS.html,0,0,1
+2024,2023-12-14,Miami Heat,Chicago Bulls,116,124,/boxscores/202312140MIA.html,1,1,1
+2024,2023-12-14,Dallas Mavericks,Minnesota Timberwolves,101,119,/boxscores/202312140DAL.html,1,1,1
+2024,2023-12-14,Denver Nuggets,Brooklyn Nets,124,101,/boxscores/202312140DEN.html,0,0,1
+2024,2023-12-14,Portland Trail Blazers,Utah Jazz,114,122,/boxscores/202312140POR.html,0,1,1
+2024,2023-12-14,Sacramento Kings,Oklahoma City Thunder,128,123,/boxscores/202312140SAC.html,1,1,1
+2024,2023-12-14,Los Angeles Clippers,Golden State Warriors,121,113,/boxscores/202312140LAC.html,0,0,1
+2024,2023-12-15,Charlotte Hornets,New Orleans Pelicans,107,112,/boxscores/202312150CHO.html,1,0,1
+2024,2023-12-15,Philadelphia 76ers,Detroit Pistons,124,92,/boxscores/202312150PHI.html,1,1,1
+2024,2023-12-15,Washington Wizards,Indiana Pacers,137,123,/boxscores/202312150WAS.html,0,0,1
+2024,2023-12-15,Boston Celtics,Orlando Magic,128,111,/boxscores/202312150BOS.html,0,0,1
+2024,2023-12-15,San Antonio Spurs,Los Angeles Lakers,129,115,/boxscores/202312150SAS.html,1,1,1
+2024,2023-12-15,Toronto Raptors,Atlanta Hawks,104,125,/boxscores/202312150TOR.html,1,1,1
+2024,2023-12-15,Memphis Grizzlies,Houston Rockets,96,103,/boxscores/202312150MEM.html,1,0,1
+2024,2023-12-15,Phoenix Suns,New York Knicks,122,139,/boxscores/202312150PHO.html,0,0,1
+2024,2023-12-16,Milwaukee Bucks,Detroit Pistons,146,114,/boxscores/202312160MIL.html,0,0,1
+2024,2023-12-16,Charlotte Hornets,Philadelphia 76ers,82,135,/boxscores/202312160CHO.html,1,0,1
+2024,2023-12-16,Cleveland Cavaliers,Atlanta Hawks,127,119,/boxscores/202312160CLE.html,1,1,1
+2024,2023-12-16,Miami Heat,Chicago Bulls,118,116,/boxscores/202312160MIA.html,1,1,1
+2024,2023-12-16,Minnesota Timberwolves,Indiana Pacers,127,109,/boxscores/202312160MIN.html,0,1,1
+2024,2023-12-16,Golden State Warriors,Brooklyn Nets,124,120,/boxscores/202312160GSW.html,0,0,1
+2024,2023-12-16,Denver Nuggets,Oklahoma City Thunder,117,118,/boxscores/202312160DEN.html,1,1,1
+2024,2023-12-16,Portland Trail Blazers,Dallas Mavericks,120,131,/boxscores/202312160POR.html,0,0,1
+2024,2023-12-16,Sacramento Kings,Utah Jazz,125,104,/boxscores/202312160SAC.html,1,1,1
+2024,2023-12-16,Los Angeles Clippers,New York Knicks,144,122,/boxscores/202312160LAC.html,1,1,1
+2024,2023-12-17,Boston Celtics,Orlando Magic,114,97,/boxscores/202312170BOS.html,0,0,1
+2024,2023-12-17,San Antonio Spurs,New Orleans Pelicans,110,146,/boxscores/202312170SAS.html,1,1,1
+2024,2023-12-17,Milwaukee Bucks,Houston Rockets,128,119,/boxscores/202312170MIL.html,0,0,1
+2024,2023-12-17,Phoenix Suns,Washington Wizards,112,108,/boxscores/202312170PHO.html,0,0,1
+2024,2023-12-17,Portland Trail Blazers,Golden State Warriors,114,118,/boxscores/202312170POR.html,0,0,1
+2024,2023-12-18,Cleveland Cavaliers,Houston Rockets,135,130,/boxscores/202312180CLE.html,1,1,1
+2024,2023-12-18,Indiana Pacers,Los Angeles Clippers,127,151,/boxscores/202312180IND.html,1,1,1
+2024,2023-12-18,Philadelphia 76ers,Chicago Bulls,104,108,/boxscores/202312180PHI.html,1,1,1
+2024,2023-12-18,Atlanta Hawks,Detroit Pistons,130,124,/boxscores/202312180ATL.html,1,1,1
+2024,2023-12-18,Miami Heat,Minnesota Timberwolves,108,112,/boxscores/202312180MIA.html,1,1,1
+2024,2023-12-18,Toronto Raptors,Charlotte Hornets,114,99,/boxscores/202312180TOR.html,0,1,1
+2024,2023-12-18,Oklahoma City Thunder,Memphis Grizzlies,116,97,/boxscores/202312180OKC.html,0,1,1
+2024,2023-12-18,Denver Nuggets,Dallas Mavericks,130,104,/boxscores/202312180DEN.html,0,0,1
+2024,2023-12-18,Utah Jazz,Brooklyn Nets,125,108,/boxscores/202312180UTA.html,0,0,1
+2024,2023-12-18,Sacramento Kings,Washington Wizards,143,131,/boxscores/202312180SAC.html,0,0,1
+2024,2023-12-18,Los Angeles Lakers,New York Knicks,109,114,/boxscores/202312180LAL.html,0,0,1
+2024,2023-12-19,New Orleans Pelicans,Memphis Grizzlies,113,115,/boxscores/202312190NOP.html,1,1,1
+2024,2023-12-19,Milwaukee Bucks,San Antonio Spurs,132,119,/boxscores/202312190MIL.html,0,1,1
+2024,2023-12-19,Golden State Warriors,Boston Celtics,132,126,/boxscores/202312190GSW.html,0,0,1
+2024,2023-12-19,Portland Trail Blazers,Phoenix Suns,109,104,/boxscores/202312190POR.html,1,1,1
+2024,2023-12-20,Cleveland Cavaliers,Utah Jazz,124,116,/boxscores/202312200CLE.html,1,0,1
+2024,2023-12-20,Indiana Pacers,Charlotte Hornets,144,113,/boxscores/202312200IND.html,0,1,1
+2024,2023-12-20,Orlando Magic,Miami Heat,106,115,/boxscores/202312200ORL.html,0,1,1
+2024,2023-12-20,Philadelphia 76ers,Minnesota Timberwolves,127,113,/boxscores/202312200PHI.html,0,0,1
+2024,2023-12-20,Brooklyn Nets,New York Knicks,102,121,/boxscores/202312200BRK.html,0,0,1
+2024,2023-12-20,Toronto Raptors,Denver Nuggets,104,113,/boxscores/202312200TOR.html,1,1,1
+2024,2023-12-20,Chicago Bulls,Los Angeles Lakers,124,108,/boxscores/202312200CHI.html,0,0,1
+2024,2023-12-20,Houston Rockets,Atlanta Hawks,127,134,/boxscores/202312200HOU.html,1,1,1
+2024,2023-12-20,Dallas Mavericks,Los Angeles Clippers,111,120,/boxscores/202312200DAL.html,0,0,1
+2024,2023-12-20,Sacramento Kings,Boston Celtics,119,144,/boxscores/202312200SAC.html,1,1,1
+2024,2023-12-21,Detroit Pistons,Utah Jazz,111,119,/boxscores/202312210DET.html,0,1,1
+2024,2023-12-21,Cleveland Cavaliers,New Orleans Pelicans,104,123,/boxscores/202312210CLE.html,1,1,1
+2024,2023-12-21,Chicago Bulls,San Antonio Spurs,114,95,/boxscores/202312210CHI.html,1,1,1
+2024,2023-12-21,Memphis Grizzlies,Indiana Pacers,116,103,/boxscores/202312210MEM.html,1,1,1
+2024,2023-12-21,Milwaukee Bucks,Orlando Magic,118,114,/boxscores/202312210MIL.html,1,1,1
+2024,2023-12-21,Oklahoma City Thunder,Los Angeles Clippers,134,115,/boxscores/202312210OKC.html,1,1,1
+2024,2023-12-21,Minnesota Timberwolves,Los Angeles Lakers,118,111,/boxscores/202312210MIN.html,1,1,1
+2024,2023-12-21,Portland Trail Blazers,Washington Wizards,117,118,/boxscores/202312210POR.html,1,1,1
+2024,2023-12-22,Philadelphia 76ers,Toronto Raptors,121,111,/boxscores/202312220PHI.html,0,0,1
+2024,2023-12-22,Brooklyn Nets,Denver Nuggets,117,122,/boxscores/202312220BRK.html,1,1,1
+2024,2023-12-22,Houston Rockets,Dallas Mavericks,122,96,/boxscores/202312220HOU.html,0,1,1
+2024,2023-12-22,Miami Heat,Atlanta Hawks,122,113,/boxscores/202312220MIA.html,1,1,1
+2024,2023-12-22,Golden State Warriors,Washington Wizards,129,118,/boxscores/202312220GSW.html,0,0,1
+2024,2023-12-22,Sacramento Kings,Phoenix Suns,120,105,/boxscores/202312220SAC.html,1,1,1
+2024,2023-12-23,New York Knicks,Milwaukee Bucks,111,130,/boxscores/202312230NYK.html,1,1,1
+2024,2023-12-23,Los Angeles Clippers,Boston Celtics,108,145,/boxscores/202312230LAC.html,1,0,1
+2024,2023-12-23,Charlotte Hornets,Denver Nuggets,95,102,/boxscores/202312230CHO.html,1,0,1
+2024,2023-12-23,Indiana Pacers,Orlando Magic,110,117,/boxscores/202312230IND.html,1,1,1
+2024,2023-12-23,New Orleans Pelicans,Houston Rockets,104,106,/boxscores/202312230NOP.html,0,0,1
+2024,2023-12-23,Atlanta Hawks,Memphis Grizzlies,119,125,/boxscores/202312230ATL.html,0,0,1
+2024,2023-12-23,Brooklyn Nets,Detroit Pistons,126,115,/boxscores/202312230BRK.html,1,1,1
+2024,2023-12-23,Toronto Raptors,Utah Jazz,119,126,/boxscores/202312230TOR.html,1,1,1
+2024,2023-12-23,Chicago Bulls,Cleveland Cavaliers,95,109,/boxscores/202312230CHI.html,0,1,1
+2024,2023-12-23,Oklahoma City Thunder,Los Angeles Lakers,120,129,/boxscores/202312230OKC.html,0,0,1
+2024,2023-12-23,Dallas Mavericks,San Antonio Spurs,144,119,/boxscores/202312230DAL.html,0,1,1
+2024,2023-12-23,Golden State Warriors,Portland Trail Blazers,126,106,/boxscores/202312230GSW.html,1,1,1
+2024,2023-12-23,Sacramento Kings,Minnesota Timberwolves,98,110,/boxscores/202312230SAC.html,0,0,1
+2024,2023-12-25,New York Knicks,Milwaukee Bucks,129,122,/boxscores/202312250NYK.html,1,1,1
+2024,2023-12-25,Denver Nuggets,Golden State Warriors,120,114,/boxscores/202312250DEN.html,0,0,1
+2024,2023-12-25,Los Angeles Lakers,Boston Celtics,115,126,/boxscores/202312250LAL.html,0,0,1
+2024,2023-12-25,Miami Heat,Philadelphia 76ers,119,113,/boxscores/202312250MIA.html,1,1,1
+2024,2023-12-25,Phoenix Suns,Dallas Mavericks,114,128,/boxscores/202312250PHO.html,1,1,1
+2024,2023-12-26,Detroit Pistons,Brooklyn Nets,112,118,/boxscores/202312260DET.html,0,0,1
+2024,2023-12-26,Washington Wizards,Orlando Magic,119,127,/boxscores/202312260WAS.html,0,0,1
+2024,2023-12-26,Chicago Bulls,Atlanta Hawks,118,113,/boxscores/202312260CHI.html,1,1,1
+2024,2023-12-26,Houston Rockets,Indiana Pacers,117,123,/boxscores/202312260HOU.html,1,1,1
+2024,2023-12-26,New Orleans Pelicans,Memphis Grizzlies,115,116,/boxscores/202312260NOP.html,1,1,1
+2024,2023-12-26,Oklahoma City Thunder,Minnesota Timberwolves,129,106,/boxscores/202312260OKC.html,0,0,1
+2024,2023-12-26,San Antonio Spurs,Utah Jazz,118,130,/boxscores/202312260SAS.html,1,1,1
+2024,2023-12-26,Portland Trail Blazers,Sacramento Kings,130,113,/boxscores/202312260POR.html,0,0,1
+2024,2023-12-26,Los Angeles Clippers,Charlotte Hornets,113,104,/boxscores/202312260LAC.html,1,1,1
+2024,2023-12-27,Orlando Magic,Philadelphia 76ers,92,112,/boxscores/202312270ORL.html,1,1,1
+2024,2023-12-27,Washington Wizards,Toronto Raptors,102,132,/boxscores/202312270WAS.html,1,1,1
+2024,2023-12-27,Brooklyn Nets,Milwaukee Bucks,122,144,/boxscores/202312270BRK.html,0,0,1
+2024,2023-12-27,Houston Rockets,Phoenix Suns,113,129,/boxscores/202312270HOU.html,1,1,1
+2024,2023-12-27,Oklahoma City Thunder,New York Knicks,129,120,/boxscores/202312270OKC.html,0,0,1
+2024,2023-12-27,Dallas Mavericks,Cleveland Cavaliers,110,113,/boxscores/202312270DAL.html,1,1,1
+2024,2023-12-28,Boston Celtics,Detroit Pistons,128,122,/boxscores/202312280BOS.html,0,0,1
+2024,2023-12-28,Chicago Bulls,Indiana Pacers,104,120,/boxscores/202312280CHI.html,0,0,1
+2024,2023-12-28,Minnesota Timberwolves,Dallas Mavericks,118,110,/boxscores/202312280MIN.html,1,1,1
+2024,2023-12-28,New Orleans Pelicans,Utah Jazz,112,105,/boxscores/202312280NOP.html,0,0,1
+2024,2023-12-28,Denver Nuggets,Memphis Grizzlies,142,105,/boxscores/202312280DEN.html,1,1,1
+2024,2023-12-28,Golden State Warriors,Miami Heat,102,114,/boxscores/202312280GSW.html,0,1,1
+2024,2023-12-28,Portland Trail Blazers,San Antonio Spurs,105,118,/boxscores/202312280POR.html,1,0,1
+2024,2023-12-28,Los Angeles Lakers,Charlotte Hornets,133,112,/boxscores/202312280LAL.html,0,1,1
+2024,2023-12-29,Orlando Magic,New York Knicks,117,108,/boxscores/202312290ORL.html,0,0,1
+2024,2023-12-29,Washington Wizards,Brooklyn Nets,110,104,/boxscores/202312290WAS.html,1,1,1
+2024,2023-12-29,Atlanta Hawks,Sacramento Kings,110,117,/boxscores/202312290ATL.html,1,1,1
+2024,2023-12-29,Boston Celtics,Toronto Raptors,120,118,/boxscores/202312290BOS.html,1,0,1
+2024,2023-12-29,Cleveland Cavaliers,Milwaukee Bucks,111,119,/boxscores/202312290CLE.html,0,0,1
+2024,2023-12-29,Houston Rockets,Philadelphia 76ers,127,131,/boxscores/202312290HOU.html,0,1,1
+2024,2023-12-29,Denver Nuggets,Oklahoma City Thunder,93,119,/boxscores/202312290DEN.html,1,1,1
+2024,2023-12-29,Phoenix Suns,Charlotte Hornets,133,119,/boxscores/202312290PHO.html,0,1,1
+2024,2023-12-29,Portland Trail Blazers,San Antonio Spurs,134,128,/boxscores/202312290POR.html,1,1,1
+2024,2023-12-29,Los Angeles Clippers,Memphis Grizzlies,117,106,/boxscores/202312290LAC.html,1,1,1
+2024,2023-12-30,Utah Jazz,Miami Heat,117,109,/boxscores/202312300UTA.html,1,1,1
+2024,2023-12-30,Detroit Pistons,Toronto Raptors,129,127,/boxscores/202312300DET.html,0,0,1
+2024,2023-12-30,Indiana Pacers,New York Knicks,140,126,/boxscores/202312300IND.html,0,0,1
+2024,2023-12-30,Chicago Bulls,Philadelphia 76ers,105,92,/boxscores/202312300CHI.html,0,1,1
+2024,2023-12-30,Minnesota Timberwolves,Los Angeles Lakers,108,106,/boxscores/202312300MIN.html,0,0,1
+2024,2023-12-30,Golden State Warriors,Dallas Mavericks,122,132,/boxscores/202312300GSW.html,0,0,1
+2024,2023-12-31,Washington Wizards,Atlanta Hawks,126,130,/boxscores/202312310WAS.html,0,0,1
+2024,2023-12-31,New Orleans Pelicans,Los Angeles Lakers,129,109,/boxscores/202312310NOP.html,1,1,1
+2024,2023-12-31,Oklahoma City Thunder,Brooklyn Nets,124,108,/boxscores/202312310OKC.html,1,1,1
+2024,2023-12-31,San Antonio Spurs,Boston Celtics,101,134,/boxscores/202312310SAS.html,0,0,1
+2024,2023-12-31,Memphis Grizzlies,Sacramento Kings,92,123,/boxscores/202312310MEM.html,0,0,1
+2024,2023-12-31,Phoenix Suns,Orlando Magic,112,107,/boxscores/202312310PHO.html,0,0,1
+2024,2024-01-01,New York Knicks,Minnesota Timberwolves,112,106,/boxscores/202401010NYK.html,0,0,1
+2024,2024-01-01,Toronto Raptors,Cleveland Cavaliers,124,121,/boxscores/202401010TOR.html,0,0,1
+2024,2024-01-01,Houston Rockets,Detroit Pistons,136,113,/boxscores/202401010HOU.html,0,0,1
+2024,2024-01-01,Milwaukee Bucks,Indiana Pacers,113,122,/boxscores/202401010MIL.html,0,0,1
+2024,2024-01-01,Denver Nuggets,Charlotte Hornets,111,93,/boxscores/202401010DEN.html,1,1,1
+2024,2024-01-01,Phoenix Suns,Portland Trail Blazers,109,88,/boxscores/202401010PHO.html,1,1,1
+2024,2024-01-01,Utah Jazz,Dallas Mavericks,127,90,/boxscores/202401010UTA.html,1,1,1
+2024,2024-01-01,Los Angeles Clippers,Miami Heat,121,104,/boxscores/202401010LAC.html,0,1,1
+2024,2024-01-02,Philadelphia 76ers,Chicago Bulls,110,97,/boxscores/202401020PHI.html,1,1,1
+2024,2024-01-02,Memphis Grizzlies,San Antonio Spurs,106,98,/boxscores/202401020MEM.html,1,1,1
+2024,2024-01-02,New Orleans Pelicans,Brooklyn Nets,112,85,/boxscores/202401020NOP.html,0,0,1
+2024,2024-01-02,Oklahoma City Thunder,Boston Celtics,127,123,/boxscores/202401020OKC.html,0,0,1
+2024,2024-01-02,Golden State Warriors,Orlando Magic,121,115,/boxscores/202401020GSW.html,1,1,1
+2024,2024-01-02,Sacramento Kings,Charlotte Hornets,104,111,/boxscores/202401020SAC.html,0,1,1
+2024,2024-01-03,Cleveland Cavaliers,Washington Wizards,140,101,/boxscores/202401030CLE.html,1,1,1
+2024,2024-01-03,Indiana Pacers,Milwaukee Bucks,142,130,/boxscores/202401030IND.html,1,1,1
+2024,2024-01-03,Atlanta Hawks,Oklahoma City Thunder,141,138,/boxscores/202401030ATL.html,0,0,1
+2024,2024-01-03,Houston Rockets,Brooklyn Nets,112,101,/boxscores/202401030HOU.html,0,0,1
+2024,2024-01-03,Memphis Grizzlies,Toronto Raptors,111,116,/boxscores/202401030MEM.html,0,0,1
+2024,2024-01-03,Minnesota Timberwolves,New Orleans Pelicans,106,117,/boxscores/202401030MIN.html,0,0,1
+2024,2024-01-03,Dallas Mavericks,Portland Trail Blazers,126,97,/boxscores/202401030DAL.html,0,0,1
+2024,2024-01-03,New York Knicks,Chicago Bulls,116,100,/boxscores/202401030NYK.html,0,0,1
+2024,2024-01-03,Phoenix Suns,Los Angeles Clippers,122,131,/boxscores/202401030PHO.html,0,0,1
+2024,2024-01-03,Utah Jazz,Detroit Pistons,154,148,/boxscores/202401030UTA.html,0,0,1
+2024,2024-01-03,Los Angeles Lakers,Miami Heat,96,110,/boxscores/202401030LAL.html,0,1,1
+2024,2024-01-03,Sacramento Kings,Orlando Magic,138,135,/boxscores/202401030SAC.html,0,0,1
+2024,2024-01-04,San Antonio Spurs,Milwaukee Bucks,121,125,/boxscores/202401040SAS.html,1,1,1
+2024,2024-01-04,Golden State Warriors,Denver Nuggets,127,130,/boxscores/202401040GSW.html,0,0,1
+2024,2024-01-05,Boston Celtics,Utah Jazz,126,97,/boxscores/202401050BOS.html,0,0,1
+2024,2024-01-05,Indiana Pacers,Atlanta Hawks,150,116,/boxscores/202401050IND.html,0,0,1
+2024,2024-01-05,Brooklyn Nets,Oklahoma City Thunder,124,115,/boxscores/202401050BRK.html,0,0,1
+2024,2024-01-05,Cleveland Cavaliers,Washington Wizards,114,90,/boxscores/202401050CLE.html,0,0,1
+2024,2024-01-05,Philadelphia 76ers,New York Knicks,92,128,/boxscores/202401050PHI.html,0,0,1
+2024,2024-01-05,Chicago Bulls,Charlotte Hornets,104,91,/boxscores/202401050CHI.html,0,1,1
+2024,2024-01-05,Houston Rockets,Minnesota Timberwolves,95,122,/boxscores/202401050HOU.html,1,1,1
+2024,2024-01-05,New Orleans Pelicans,Los Angeles Clippers,95,111,/boxscores/202401050NOP.html,0,0,1
+2024,2024-01-05,Dallas Mavericks,Portland Trail Blazers,139,103,/boxscores/202401050DAL.html,1,0,1
+2024,2024-01-05,Denver Nuggets,Orlando Magic,120,122,/boxscores/202401050DEN.html,1,1,1
+2024,2024-01-05,Phoenix Suns,Miami Heat,113,97,/boxscores/202401050PHO.html,0,1,1
+2024,2024-01-05,Golden State Warriors,Detroit Pistons,113,109,/boxscores/202401050GSW.html,1,1,1
+2024,2024-01-05,Los Angeles Lakers,Memphis Grizzlies,113,127,/boxscores/202401050LAL.html,0,0,1
+2024,2024-01-05,Sacramento Kings,Toronto Raptors,135,130,/boxscores/202401050SAC.html,1,1,1
+2024,2024-01-06,Indiana Pacers,Boston Celtics,101,118,/boxscores/202401060IND.html,1,1,1
+2024,2024-01-06,Washington Wizards,New York Knicks,105,121,/boxscores/202401060WAS.html,0,0,1
+2024,2024-01-06,Philadelphia 76ers,Utah Jazz,109,120,/boxscores/202401060PHI.html,1,0,1
+2024,2024-01-06,Houston Rockets,Milwaukee Bucks,112,108,/boxscores/202401060HOU.html,1,1,1
+2024,2024-01-07,Cleveland Cavaliers,San Antonio Spurs,117,115,/boxscores/202401070CLE.html,0,0,1
+2024,2024-01-07,Brooklyn Nets,Portland Trail Blazers,127,134,/boxscores/202401070BRK.html,0,0,1
+2024,2024-01-07,Orlando Magic,Atlanta Hawks,117,110,/boxscores/202401070ORL.html,0,0,1
+2024,2024-01-07,Sacramento Kings,New Orleans Pelicans,100,133,/boxscores/202401070SAC.html,0,1,1
+2024,2024-01-07,Dallas Mavericks,Minnesota Timberwolves,115,108,/boxscores/202401070DAL.html,0,0,1
+2024,2024-01-07,Denver Nuggets,Detroit Pistons,131,114,/boxscores/202401070DEN.html,0,0,1
+2024,2024-01-07,Phoenix Suns,Memphis Grizzlies,115,121,/boxscores/202401070PHO.html,1,1,1
+2024,2024-01-07,Golden State Warriors,Toronto Raptors,118,133,/boxscores/202401070GSW.html,0,0,1
+2024,2024-01-07,Los Angeles Lakers,Los Angeles Clippers,106,103,/boxscores/202401070LAL.html,0,0,1
+2024,2024-01-08,Charlotte Hornets,Chicago Bulls,112,119,/boxscores/202401080CHO.html,1,0,1
+2024,2024-01-08,Indiana Pacers,Boston Celtics,133,131,/boxscores/202401080IND.html,1,1,1
+2024,2024-01-08,Washington Wizards,Oklahoma City Thunder,128,136,/boxscores/202401080WAS.html,0,0,1
+2024,2024-01-08,Miami Heat,Houston Rockets,120,113,/boxscores/202401080MIA.html,1,1,1
+2024,2024-01-08,Milwaukee Bucks,Utah Jazz,116,132,/boxscores/202401080MIL.html,0,0,1
+2024,2024-01-08,Los Angeles Clippers,Phoenix Suns,138,111,/boxscores/202401080LAC.html,0,0,1
+2024,2024-01-09,Detroit Pistons,Sacramento Kings,110,131,/boxscores/202401090DET.html,1,1,1
+2024,2024-01-09,Orlando Magic,Minnesota Timberwolves,92,113,/boxscores/202401090ORL.html,1,1,1
+2024,2024-01-09,New York Knicks,Portland Trail Blazers,112,84,/boxscores/202401090NYK.html,0,0,1
+2024,2024-01-09,Dallas Mavericks,Memphis Grizzlies,103,120,/boxscores/202401090DAL.html,0,1,1
+2024,2024-01-09,Los Angeles Lakers,Toronto Raptors,132,131,/boxscores/202401090LAL.html,0,0,1
+2024,2024-01-10,Boston Celtics,Minnesota Timberwolves,127,120,/boxscores/202401100BOS.html,0,0,1
+2024,2024-01-10,Charlotte Hornets,Sacramento Kings,98,123,/boxscores/202401100CHO.html,1,1,1
+2024,2024-01-10,Detroit Pistons,San Antonio Spurs,108,130,/boxscores/202401100DET.html,1,1,1
+2024,2024-01-10,Indiana Pacers,Washington Wizards,112,104,/boxscores/202401100IND.html,1,0,1
+2024,2024-01-10,Atlanta Hawks,Philadelphia 76ers,139,132,/boxscores/202401100ATL.html,0,1,1
+2024,2024-01-10,Miami Heat,Oklahoma City Thunder,120,128,/boxscores/202401100MIA.html,1,0,1
+2024,2024-01-10,Chicago Bulls,Houston Rockets,124,119,/boxscores/202401100CHI.html,0,0,1
+2024,2024-01-10,Golden State Warriors,New Orleans Pelicans,105,141,/boxscores/202401100GSW.html,1,1,1
+2024,2024-01-10,Utah Jazz,Denver Nuggets,124,111,/boxscores/202401100UTA.html,0,0,1
+2024,2024-01-10,Los Angeles Clippers,Toronto Raptors,126,120,/boxscores/202401100LAC.html,1,1,1
+2024,2024-01-11,Cleveland Cavaliers,Brooklyn Nets,111,102,/boxscores/202401110CLE.html,1,1,1
+2024,2024-01-11,Milwaukee Bucks,Boston Celtics,135,102,/boxscores/202401110MIL.html,1,1,1
+2024,2024-01-11,Oklahoma City Thunder,Portland Trail Blazers,139,77,/boxscores/202401110OKC.html,1,1,1
+2024,2024-01-11,Dallas Mavericks,New York Knicks,128,124,/boxscores/202401110DAL.html,1,0,1
+2024,2024-01-11,Los Angeles Lakers,Phoenix Suns,109,127,/boxscores/202401110LAL.html,0,0,1
+2024,2024-01-12,Atlanta Hawks,Indiana Pacers,108,126,/boxscores/202401120ATL.html,0,1,1
+2024,2024-01-12,Detroit Pistons,Houston Rockets,110,112,/boxscores/202401120DET.html,1,0,1
+2024,2024-01-12,Philadelphia 76ers,Sacramento Kings,112,93,/boxscores/202401120PHI.html,1,0,1
+2024,2024-01-12,Chicago Bulls,Golden State Warriors,131,140,/boxscores/202401120CHI.html,0,0,1
+2024,2024-01-12,Memphis Grizzlies,Los Angeles Clippers,119,128,/boxscores/202401120MEM.html,1,0,1
+2024,2024-01-12,Miami Heat,Orlando Magic,99,96,/boxscores/202401120MIA.html,1,1,1
+2024,2024-01-12,Minnesota Timberwolves,Portland Trail Blazers,116,93,/boxscores/202401120MIN.html,0,0,1
+2024,2024-01-12,San Antonio Spurs,Charlotte Hornets,135,99,/boxscores/202401120SAS.html,1,1,1
+2024,2024-01-12,Utah Jazz,Toronto Raptors,145,113,/boxscores/202401120UTA.html,1,1,1
+2024,2024-01-12,Denver Nuggets,New Orleans Pelicans,125,113,/boxscores/202401120DEN.html,0,0,1
+2024,2024-01-13,Boston Celtics,Houston Rockets,145,113,/boxscores/202401130BOS.html,0,0,1
+2024,2024-01-13,Atlanta Hawks,Washington Wizards,99,127,/boxscores/202401130ATL.html,0,0,1
+2024,2024-01-13,Memphis Grizzlies,New York Knicks,94,106,/boxscores/202401130MEM.html,1,1,1
+2024,2024-01-13,Milwaukee Bucks,Golden State Warriors,129,118,/boxscores/202401130MIL.html,0,1,1
+2024,2024-01-13,Oklahoma City Thunder,Orlando Magic,112,100,/boxscores/202401130OKC.html,0,0,1
+2024,2024-01-13,Dallas Mavericks,New Orleans Pelicans,108,118,/boxscores/202401130DAL.html,1,1,1
+2024,2024-01-13,San Antonio Spurs,Chicago Bulls,116,122,/boxscores/202401130SAS.html,1,1,1
+2024,2024-01-13,Utah Jazz,Los Angeles Lakers,132,125,/boxscores/202401130UTA.html,1,1,1
+2024,2024-01-14,Denver Nuggets,Indiana Pacers,117,109,/boxscores/202401140DEN.html,0,1,1
+2024,2024-01-14,Miami Heat,Charlotte Hornets,104,87,/boxscores/202401140MIA.html,1,0,1
+2024,2024-01-14,Milwaukee Bucks,Sacramento Kings,143,142,/boxscores/202401140MIL.html,1,1,1
+2024,2024-01-14,Minnesota Timberwolves,Los Angeles Clippers,109,105,/boxscores/202401140MIN.html,0,0,1
+2024,2024-01-14,Portland Trail Blazers,Phoenix Suns,116,127,/boxscores/202401140POR.html,1,1,1
+2024,2024-01-15,Philadelphia 76ers,Houston Rockets,124,115,/boxscores/202401150PHI.html,0,0,1
+2024,2024-01-15,Dallas Mavericks,New Orleans Pelicans,125,120,/boxscores/202401150DAL.html,1,0,1
+2024,2024-01-15,New York Knicks,Orlando Magic,94,98,/boxscores/202401150NYK.html,1,1,1
+2024,2024-01-15,Washington Wizards,Detroit Pistons,117,129,/boxscores/202401150WAS.html,1,1,1
+2024,2024-01-15,Atlanta Hawks,San Antonio Spurs,109,99,/boxscores/202401150ATL.html,0,0,1
+2024,2024-01-15,Memphis Grizzlies,Golden State Warriors,116,107,/boxscores/202401150MEM.html,1,1,1
+2024,2024-01-15,Cleveland Cavaliers,Chicago Bulls,109,91,/boxscores/202401150CLE.html,1,1,1
+2024,2024-01-15,Brooklyn Nets,Miami Heat,95,96,/boxscores/202401150BRK.html,1,1,1
+2024,2024-01-15,Toronto Raptors,Boston Celtics,96,105,/boxscores/202401150TOR.html,0,0,1
+2024,2024-01-15,Utah Jazz,Indiana Pacers,132,105,/boxscores/202401150UTA.html,1,1,1
+2024,2024-01-15,Los Angeles Lakers,Oklahoma City Thunder,112,105,/boxscores/202401150LAL.html,1,1,1
+2024,2024-01-16,Philadelphia 76ers,Denver Nuggets,126,121,/boxscores/202401160PHI.html,1,1,1
+2024,2024-01-16,Phoenix Suns,Sacramento Kings,119,117,/boxscores/202401160PHO.html,0,0,1
+2024,2024-01-16,Los Angeles Clippers,Oklahoma City Thunder,128,117,/boxscores/202401160LAC.html,0,0,1
+2024,2024-01-17,Detroit Pistons,Minnesota Timberwolves,117,124,/boxscores/202401170DET.html,1,0,1
+2024,2024-01-17,Atlanta Hawks,Orlando Magic,106,104,/boxscores/202401170ATL.html,1,1,1
+2024,2024-01-17,Boston Celtics,San Antonio Spurs,117,98,/boxscores/202401170BOS.html,1,1,1
+2024,2024-01-17,Cleveland Cavaliers,Milwaukee Bucks,135,95,/boxscores/202401170CLE.html,0,1,1
+2024,2024-01-17,New York Knicks,Houston Rockets,109,94,/boxscores/202401170NYK.html,0,0,1
+2024,2024-01-17,Toronto Raptors,Miami Heat,121,97,/boxscores/202401170TOR.html,0,0,1
+2024,2024-01-17,New Orleans Pelicans,Charlotte Hornets,132,112,/boxscores/202401170NOP.html,1,1,1
+2024,2024-01-17,Los Angeles Lakers,Dallas Mavericks,127,110,/boxscores/202401170LAL.html,0,0,1
+2024,2024-01-17,Portland Trail Blazers,Brooklyn Nets,105,103,/boxscores/202401170POR.html,1,1,1
+2024,2024-01-18,New York Knicks,Washington Wizards,113,109,/boxscores/202401180NYK.html,0,0,1
+2024,2024-01-18,Toronto Raptors,Chicago Bulls,110,116,/boxscores/202401180TOR.html,0,0,1
+2024,2024-01-18,Utah Jazz,Oklahoma City Thunder,129,134,/boxscores/202401180UTA.html,1,1,1
+2024,2024-01-18,Minnesota Timberwolves,Memphis Grizzlies,118,103,/boxscores/202401180MIN.html,0,1,1
+2024,2024-01-18,Sacramento Kings,Indiana Pacers,121,126,/boxscores/202401180SAC.html,0,1,1
+2024,2024-01-19,Charlotte Hornets,San Antonio Spurs,124,120,/boxscores/202401190CHO.html,1,1,1
+2024,2024-01-19,Orlando Magic,Philadelphia 76ers,109,124,/boxscores/202401190ORL.html,0,0,1
+2024,2024-01-19,Boston Celtics,Denver Nuggets,100,102,/boxscores/202401190BOS.html,1,1,1
+2024,2024-01-19,Miami Heat,Atlanta Hawks,108,109,/boxscores/202401190MIA.html,0,1,1
+2024,2024-01-19,New Orleans Pelicans,Phoenix Suns,109,123,/boxscores/202401190NOP.html,1,1,1
+2024,2024-01-19,Portland Trail Blazers,Indiana Pacers,118,115,/boxscores/202401190POR.html,1,0,1
+2024,2024-01-19,Los Angeles Lakers,Brooklyn Nets,112,130,/boxscores/202401190LAL.html,1,1,1
+2024,2024-01-20,Detroit Pistons,Milwaukee Bucks,135,141,/boxscores/202401200DET.html,1,0,1
+2024,2024-01-20,Charlotte Hornets,Philadelphia 76ers,89,97,/boxscores/202401200CHO.html,1,1,1
+2024,2024-01-20,Washington Wizards,San Antonio Spurs,127,131,/boxscores/202401200WAS.html,0,0,1
+2024,2024-01-20,Atlanta Hawks,Cleveland Cavaliers,95,116,/boxscores/202401200ATL.html,0,0,1
+2024,2024-01-20,New York Knicks,Toronto Raptors,126,100,/boxscores/202401200NYK.html,0,0,1
+2024,2024-01-20,Chicago Bulls,Memphis Grizzlies,125,96,/boxscores/202401200CHI.html,1,1,1
+2024,2024-01-20,Houston Rockets,Utah Jazz,127,126,/boxscores/202401200HOU.html,0,0,1
+2024,2024-01-20,Minnesota Timberwolves,Oklahoma City Thunder,97,102,/boxscores/202401200MIN.html,1,1,1
+2024,2024-01-21,Los Angeles Clippers,Brooklyn Nets,125,114,/boxscores/202401210LAC.html,0,0,1
+2024,2024-01-21,Orlando Magic,Miami Heat,105,87,/boxscores/202401210ORL.html,1,1,1
+2024,2024-01-21,Washington Wizards,Denver Nuggets,104,113,/boxscores/202401210WAS.html,0,0,1
+2024,2024-01-21,Houston Rockets,Boston Celtics,107,116,/boxscores/202401210HOU.html,1,1,1
+2024,2024-01-21,Phoenix Suns,Indiana Pacers,117,110,/boxscores/202401210PHO.html,0,1,1
+2024,2024-01-21,Los Angeles Lakers,Portland Trail Blazers,134,110,/boxscores/202401210LAL.html,0,0,1
+2024,2024-01-22,Detroit Pistons,Milwaukee Bucks,113,122,/boxscores/202401220DET.html,1,1,1
+2024,2024-01-22,Orlando Magic,Cleveland Cavaliers,99,126,/boxscores/202401220ORL.html,1,1,1
+2024,2024-01-22,Philadelphia 76ers,San Antonio Spurs,133,123,/boxscores/202401220PHI.html,1,1,1
+2024,2024-01-22,Toronto Raptors,Memphis Grizzlies,100,108,/boxscores/202401220TOR.html,1,1,1
+2024,2024-01-22,Minnesota Timberwolves,Charlotte Hornets,125,128,/boxscores/202401220MIN.html,0,0,1
+2024,2024-01-22,Dallas Mavericks,Boston Celtics,110,119,/boxscores/202401220DAL.html,0,0,1
+2024,2024-01-22,Phoenix Suns,Chicago Bulls,115,113,/boxscores/202401220PHO.html,1,1,1
+2024,2024-01-22,Sacramento Kings,Atlanta Hawks,122,107,/boxscores/202401220SAC.html,0,1,1
+2024,2024-01-23,Indiana Pacers,Denver Nuggets,109,114,/boxscores/202401230IND.html,1,1,1
+2024,2024-01-23,Brooklyn Nets,New York Knicks,103,108,/boxscores/202401230BRK.html,0,0,1
+2024,2024-01-23,New Orleans Pelicans,Utah Jazz,153,124,/boxscores/202401230NOP.html,1,1,1
+2024,2024-01-23,Oklahoma City Thunder,Portland Trail Blazers,111,109,/boxscores/202401230OKC.html,0,0,1
+2024,2024-01-23,Los Angeles Clippers,Los Angeles Lakers,127,116,/boxscores/202401230LAC.html,0,1,1
+2024,2024-01-24,Detroit Pistons,Charlotte Hornets,113,106,/boxscores/202401240DET.html,1,1,1
+2024,2024-01-24,Washington Wizards,Minnesota Timberwolves,107,118,/boxscores/202401240WAS.html,0,0,1
+2024,2024-01-24,Miami Heat,Memphis Grizzlies,96,105,/boxscores/202401240MIA.html,0,1,1
+2024,2024-01-24,Houston Rockets,Portland Trail Blazers,131,137,/boxscores/202401240HOU.html,0,0,1
+2024,2024-01-24,Milwaukee Bucks,Cleveland Cavaliers,126,116,/boxscores/202401240MIL.html,0,0,1
+2024,2024-01-24,Dallas Mavericks,Phoenix Suns,109,132,/boxscores/202401240DAL.html,1,1,1
+2024,2024-01-24,San Antonio Spurs,Oklahoma City Thunder,114,140,/boxscores/202401240SAS.html,0,0,1
+2024,2024-01-24,Golden State Warriors,Atlanta Hawks,134,112,/boxscores/202401240GSW.html,0,1,1
+2024,2024-01-25,Indiana Pacers,Philadelphia 76ers,134,122,/boxscores/202401250IND.html,1,0,1
+2024,2024-01-25,Washington Wizards,Utah Jazz,108,123,/boxscores/202401250WAS.html,1,1,1
+2024,2024-01-25,Brooklyn Nets,Minnesota Timberwolves,94,96,/boxscores/202401250BRK.html,0,0,1
+2024,2024-01-25,Miami Heat,Boston Celtics,110,143,/boxscores/202401250MIA.html,0,0,1
+2024,2024-01-25,New York Knicks,Denver Nuggets,122,84,/boxscores/202401250NYK.html,1,1,1
+2024,2024-01-25,Golden State Warriors,Sacramento Kings,133,134,/boxscores/202401250GSW.html,1,1,1
+2024,2024-01-25,Los Angeles Lakers,Chicago Bulls,141,132,/boxscores/202401250LAL.html,1,1,1
+2024,2024-01-26,Atlanta Hawks,Dallas Mavericks,143,148,/boxscores/202401260ATL.html,1,1,1
+2024,2024-01-26,Charlotte Hornets,Houston Rockets,104,138,/boxscores/202401260CHO.html,0,0,1
+2024,2024-01-26,Indiana Pacers,Phoenix Suns,133,131,/boxscores/202401260IND.html,1,0,1
+2024,2024-01-26,Toronto Raptors,Los Angeles Clippers,107,127,/boxscores/202401260TOR.html,1,1,1
+2024,2024-01-26,Memphis Grizzlies,Orlando Magic,107,106,/boxscores/202401260MEM.html,1,1,1
+2024,2024-01-26,Milwaukee Bucks,Cleveland Cavaliers,100,112,/boxscores/202401260MIL.html,0,0,1
+2024,2024-01-26,New Orleans Pelicans,Oklahoma City Thunder,83,107,/boxscores/202401260NOP.html,1,1,1
+2024,2024-01-26,San Antonio Spurs,Portland Trail Blazers,116,100,/boxscores/202401260SAS.html,0,0,1
+2024,2024-01-27,Detroit Pistons,Washington Wizards,104,118,/boxscores/202401270DET.html,0,0,1
+2024,2024-01-27,New York Knicks,Miami Heat,125,109,/boxscores/202401270NYK.html,1,1,1
+2024,2024-01-27,Denver Nuggets,Philadelphia 76ers,111,105,/boxscores/202401270DEN.html,1,1,1
+2024,2024-01-27,Brooklyn Nets,Houston Rockets,106,104,/boxscores/202401270BRK.html,1,1,1
+2024,2024-01-27,Boston Celtics,Los Angeles Clippers,96,115,/boxscores/202401270BOS.html,0,0,1
+2024,2024-01-27,Charlotte Hornets,Utah Jazz,122,134,/boxscores/202401270CHO.html,1,1,1
+2024,2024-01-27,Milwaukee Bucks,New Orleans Pelicans,141,117,/boxscores/202401270MIL.html,0,0,1
+2024,2024-01-27,Golden State Warriors,Los Angeles Lakers,144,145,/boxscores/202401270GSW.html,1,1,1
+2024,2024-01-27,San Antonio Spurs,Minnesota Timberwolves,113,112,/boxscores/202401270SAS.html,1,1,1
+2024,2024-01-27,Dallas Mavericks,Sacramento Kings,115,120,/boxscores/202401270DAL.html,1,1,1
+2024,2024-01-28,Detroit Pistons,Oklahoma City Thunder,120,104,/boxscores/202401280DET.html,1,1,1
+2024,2024-01-28,Indiana Pacers,Memphis Grizzlies,116,110,/boxscores/202401280IND.html,1,1,1
+2024,2024-01-28,Atlanta Hawks,Toronto Raptors,126,125,/boxscores/202401280ATL.html,0,0,1
+2024,2024-01-28,Orlando Magic,Phoenix Suns,113,98,/boxscores/202401280ORL.html,0,0,1
+2024,2024-01-28,Portland Trail Blazers,Chicago Bulls,96,104,/boxscores/202401280POR.html,1,1,1
+2024,2024-01-29,Charlotte Hornets,New York Knicks,92,113,/boxscores/202401290CHO.html,1,0,1
+2024,2024-01-29,Cleveland Cavaliers,Los Angeles Clippers,118,108,/boxscores/202401290CLE.html,0,0,1
+2024,2024-01-29,Boston Celtics,New Orleans Pelicans,118,112,/boxscores/202401290BOS.html,0,0,1
+2024,2024-01-29,Brooklyn Nets,Utah Jazz,147,114,/boxscores/202401290BRK.html,1,1,1
+2024,2024-01-29,Miami Heat,Phoenix Suns,105,118,/boxscores/202401290MIA.html,1,1,1
+2024,2024-01-29,Houston Rockets,Los Angeles Lakers,135,119,/boxscores/202401290HOU.html,0,0,1
+2024,2024-01-29,Memphis Grizzlies,Sacramento Kings,94,103,/boxscores/202401290MEM.html,1,1,1
+2024,2024-01-29,Oklahoma City Thunder,Minnesota Timberwolves,101,107,/boxscores/202401290OKC.html,0,0,1
+2024,2024-01-29,San Antonio Spurs,Washington Wizards,113,118,/boxscores/202401290SAS.html,1,1,1
+2024,2024-01-29,Dallas Mavericks,Orlando Magic,131,129,/boxscores/202401290DAL.html,0,0,1
+2024,2024-01-29,Denver Nuggets,Milwaukee Bucks,113,107,/boxscores/202401290DEN.html,0,0,1
+2024,2024-01-29,Portland Trail Blazers,Philadelphia 76ers,130,104,/boxscores/202401290POR.html,1,1,1
+2024,2024-01-30,Atlanta Hawks,Los Angeles Lakers,138,122,/boxscores/202401300ATL.html,1,1,1
+2024,2024-01-30,Boston Celtics,Indiana Pacers,129,124,/boxscores/202401300BOS.html,0,0,1
+2024,2024-01-30,New York Knicks,Utah Jazz,118,103,/boxscores/202401300NYK.html,1,1,1
+2024,2024-01-30,Chicago Bulls,Toronto Raptors,107,118,/boxscores/202401300CHI.html,0,0,1
+2024,2024-01-30,Golden State Warriors,Philadelphia 76ers,119,107,/boxscores/202401300GSW.html,1,1,1
+2024,2024-01-31,Charlotte Hornets,Chicago Bulls,110,117,/boxscores/202401310CHO.html,1,0,1
+2024,2024-01-31,Cleveland Cavaliers,Detroit Pistons,128,121,/boxscores/202401310CLE.html,1,1,1
+2024,2024-01-31,Washington Wizards,Los Angeles Clippers,109,125,/boxscores/202401310WAS.html,0,0,1
+2024,2024-01-31,Miami Heat,Sacramento Kings,115,106,/boxscores/202401310MIA.html,1,1,1
+2024,2024-01-31,Houston Rockets,New Orleans Pelicans,99,110,/boxscores/202401310HOU.html,0,1,1
+2024,2024-01-31,Minnesota Timberwolves,Dallas Mavericks,121,87,/boxscores/202401310MIN.html,1,1,1
+2024,2024-01-31,Oklahoma City Thunder,Denver Nuggets,105,100,/boxscores/202401310OKC.html,1,1,1
+2024,2024-01-31,San Antonio Spurs,Orlando Magic,98,108,/boxscores/202401310SAS.html,0,0,1
+2024,2024-01-31,Brooklyn Nets,Phoenix Suns,120,136,/boxscores/202401310BRK.html,0,0,1
+2024,2024-01-31,Portland Trail Blazers,Milwaukee Bucks,119,116,/boxscores/202401310POR.html,1,1,1
+2024,2024-02-01,Boston Celtics,Los Angeles Lakers,105,114,/boxscores/202402010BOS.html,1,1,1
+2024,2024-02-01,New York Knicks,Indiana Pacers,109,105,/boxscores/202402010NYK.html,1,1,1
+2024,2024-02-01,Memphis Grizzlies,Cleveland Cavaliers,101,108,/boxscores/202402010MEM.html,1,1,1
+2024,2024-02-01,Utah Jazz,Philadelphia 76ers,124,127,/boxscores/202402010UTA.html,1,1,1
+2024,2024-02-02,Detroit Pistons,Los Angeles Clippers,125,136,/boxscores/202402020DET.html,1,1,1
+2024,2024-02-02,Washington Wizards,Miami Heat,102,110,/boxscores/202402020WAS.html,1,1,1
+2024,2024-02-02,Atlanta Hawks,Phoenix Suns,129,120,/boxscores/202402020ATL.html,0,0,1
+2024,2024-02-02,Indiana Pacers,Sacramento Kings,122,133,/boxscores/202402020IND.html,0,0,1
+2024,2024-02-02,Houston Rockets,Toronto Raptors,135,106,/boxscores/202402020HOU.html,0,0,1
+2024,2024-02-02,Memphis Grizzlies,Golden State Warriors,101,121,/boxscores/202402020MEM.html,1,0,1
+2024,2024-02-02,Minnesota Timberwolves,Orlando Magic,106,108,/boxscores/202402020MIN.html,0,0,1
+2024,2024-02-02,Oklahoma City Thunder,Charlotte Hornets,126,106,/boxscores/202402020OKC.html,1,1,1
+2024,2024-02-02,San Antonio Spurs,New Orleans Pelicans,113,114,/boxscores/202402020SAS.html,1,1,1
+2024,2024-02-02,Denver Nuggets,Portland Trail Blazers,120,108,/boxscores/202402020DEN.html,1,1,1
+2024,2024-02-03,Philadelphia 76ers,Brooklyn Nets,121,136,/boxscores/202402030PHI.html,1,0,1
+2024,2024-02-03,Atlanta Hawks,Golden State Warriors,141,134,/boxscores/202402030ATL.html,0,0,1
+2024,2024-02-03,Chicago Bulls,Sacramento Kings,115,123,/boxscores/202402030CHI.html,0,0,1
+2024,2024-02-03,Dallas Mavericks,Milwaukee Bucks,117,129,/boxscores/202402030DAL.html,1,1,1
+2024,2024-02-03,New York Knicks,Los Angeles Lakers,105,113,/boxscores/202402030NYK.html,0,0,1
+2024,2024-02-03,San Antonio Spurs,Cleveland Cavaliers,101,117,/boxscores/202402030SAS.html,0,0,1
+2024,2024-02-04,Detroit Pistons,Orlando Magic,99,111,/boxscores/202402040DET.html,1,1,1
+2024,2024-02-04,Washington Wizards,Phoenix Suns,112,140,/boxscores/202402040WAS.html,1,0,1
+2024,2024-02-04,Boston Celtics,Memphis Grizzlies,131,91,/boxscores/202402040BOS.html,0,1,1
+2024,2024-02-04,Charlotte Hornets,Indiana Pacers,99,115,/boxscores/202402040CHO.html,1,1,1
+2024,2024-02-04,Miami Heat,Los Angeles Clippers,95,103,/boxscores/202402040MIA.html,0,0,1
+2024,2024-02-04,Minnesota Timberwolves,Houston Rockets,111,90,/boxscores/202402040MIN.html,0,0,1
+2024,2024-02-04,Oklahoma City Thunder,Toronto Raptors,135,127,/boxscores/202402040OKC.html,0,0,1
+2024,2024-02-04,Utah Jazz,Milwaukee Bucks,123,108,/boxscores/202402040UTA.html,1,1,1
+2024,2024-02-04,Denver Nuggets,Portland Trail Blazers,112,103,/boxscores/202402040DEN.html,0,0,1
+2024,2024-02-05,Charlotte Hornets,Los Angeles Lakers,118,124,/boxscores/202402050CHO.html,1,0,1
+2024,2024-02-05,Cleveland Cavaliers,Sacramento Kings,136,110,/boxscores/202402050CLE.html,1,1,1
+2024,2024-02-05,Philadelphia 76ers,Dallas Mavericks,102,118,/boxscores/202402050PHI.html,1,0,1
+2024,2024-02-05,Atlanta Hawks,Los Angeles Clippers,144,149,/boxscores/202402050ATL.html,0,0,1
+2024,2024-02-05,Brooklyn Nets,Golden State Warriors,98,109,/boxscores/202402050BRK.html,1,1,1
+2024,2024-02-05,New Orleans Pelicans,Toronto Raptors,138,100,/boxscores/202402050NOP.html,0,0,1
+2024,2024-02-06,Indiana Pacers,Houston Rockets,132,129,/boxscores/202402060IND.html,0,0,1
+2024,2024-02-06,Brooklyn Nets,Dallas Mavericks,107,119,/boxscores/202402060BRK.html,0,0,1
+2024,2024-02-06,Miami Heat,Orlando Magic,121,95,/boxscores/202402060MIA.html,1,1,1
+2024,2024-02-06,New York Knicks,Memphis Grizzlies,123,113,/boxscores/202402060NYK.html,0,1,1
+2024,2024-02-06,Chicago Bulls,Minnesota Timberwolves,129,123,/boxscores/202402060CHI.html,0,0,1
+2024,2024-02-06,Utah Jazz,Oklahoma City Thunder,124,117,/boxscores/202402060UTA.html,1,1,1
+2024,2024-02-06,Phoenix Suns,Milwaukee Bucks,114,106,/boxscores/202402060PHO.html,0,0,1
+2024,2024-02-07,Charlotte Hornets,Toronto Raptors,117,123,/boxscores/202402070CHO.html,1,0,1
+2024,2024-02-07,Washington Wizards,Cleveland Cavaliers,106,114,/boxscores/202402070WAS.html,0,0,1
+2024,2024-02-07,Boston Celtics,Atlanta Hawks,125,117,/boxscores/202402070BOS.html,1,1,1
+2024,2024-02-07,Miami Heat,San Antonio Spurs,116,104,/boxscores/202402070MIA.html,0,0,1
+2024,2024-02-07,Philadelphia 76ers,Golden State Warriors,104,127,/boxscores/202402070PHI.html,1,0,1
+2024,2024-02-07,Los Angeles Clippers,New Orleans Pelicans,106,117,/boxscores/202402070LAC.html,1,1,1
+2024,2024-02-07,Sacramento Kings,Detroit Pistons,120,133,/boxscores/202402070SAC.html,0,1,1
+2024,2024-02-08,Indiana Pacers,Golden State Warriors,109,131,/boxscores/202402080IND.html,1,1,1
+2024,2024-02-08,Orlando Magic,San Antonio Spurs,127,111,/boxscores/202402080ORL.html,0,0,1
+2024,2024-02-08,Brooklyn Nets,Cleveland Cavaliers,95,118,/boxscores/202402080BRK.html,0,0,1
+2024,2024-02-08,New York Knicks,Dallas Mavericks,108,122,/boxscores/202402080NYK.html,1,0,1
+2024,2024-02-08,Memphis Grizzlies,Chicago Bulls,110,118,/boxscores/202402080MEM.html,1,1,1
+2024,2024-02-08,Milwaukee Bucks,Minnesota Timberwolves,105,129,/boxscores/202402080MIL.html,1,1,1
+2024,2024-02-08,Phoenix Suns,Utah Jazz,129,115,/boxscores/202402080PHO.html,1,1,1
+2024,2024-02-08,Los Angeles Lakers,Denver Nuggets,106,114,/boxscores/202402080LAL.html,1,1,1
+2024,2024-02-08,Portland Trail Blazers,Detroit Pistons,122,128,/boxscores/202402080POR.html,1,1,1
+2024,2024-02-09,Philadelphia 76ers,Atlanta Hawks,121,127,/boxscores/202402090PHI.html,1,0,1
+2024,2024-02-09,Boston Celtics,Washington Wizards,133,129,/boxscores/202402090BOS.html,0,0,1
+2024,2024-02-09,Toronto Raptors,Houston Rockets,107,104,/boxscores/202402090TOR.html,0,0,1
+2024,2024-02-09,Milwaukee Bucks,Charlotte Hornets,120,84,/boxscores/202402090MIL.html,0,1,1
+2024,2024-02-09,Sacramento Kings,Denver Nuggets,135,106,/boxscores/202402090SAC.html,0,0,1
+2024,2024-02-09,Los Angeles Lakers,New Orleans Pelicans,139,122,/boxscores/202402090LAL.html,1,1,1
+2024,2024-02-10,Dallas Mavericks,Oklahoma City Thunder,146,111,/boxscores/202402100DAL.html,0,0,1
+2024,2024-02-10,Los Angeles Clippers,Detroit Pistons,112,106,/boxscores/202402100LAC.html,1,1,1
+2024,2024-02-10,Brooklyn Nets,San Antonio Spurs,123,103,/boxscores/202402100BRK.html,0,0,1
+2024,2024-02-10,Charlotte Hornets,Memphis Grizzlies,115,106,/boxscores/202402100CHO.html,1,1,1
+2024,2024-02-10,Orlando Magic,Chicago Bulls,114,108,/boxscores/202402100ORL.html,1,1,1
+2024,2024-02-10,Washington Wizards,Philadelphia 76ers,113,119,/boxscores/202402100WAS.html,1,1,1
+2024,2024-02-10,Atlanta Hawks,Houston Rockets,122,113,/boxscores/202402100ATL.html,1,1,1
+2024,2024-02-10,New York Knicks,Indiana Pacers,111,125,/boxscores/202402100NYK.html,0,0,1
+2024,2024-02-10,Toronto Raptors,Cleveland Cavaliers,95,119,/boxscores/202402100TOR.html,0,0,1
+2024,2024-02-10,Golden State Warriors,Phoenix Suns,113,112,/boxscores/202402100GSW.html,1,1,1
+2024,2024-02-10,Portland Trail Blazers,New Orleans Pelicans,84,93,/boxscores/202402100POR.html,1,1,1
+2024,2024-02-11,Miami Heat,Boston Celtics,106,110,/boxscores/202402110MIA.html,1,0,1
+2024,2024-02-11,Oklahoma City Thunder,Sacramento Kings,127,113,/boxscores/202402110OKC.html,0,0,1
+2024,2024-02-12,Charlotte Hornets,Indiana Pacers,111,102,/boxscores/202402120CHO.html,1,1,1
+2024,2024-02-12,Cleveland Cavaliers,Philadelphia 76ers,121,123,/boxscores/202402120CLE.html,0,1,1
+2024,2024-02-12,Atlanta Hawks,Chicago Bulls,126,136,/boxscores/202402120ATL.html,1,1,1
+2024,2024-02-12,Toronto Raptors,San Antonio Spurs,99,122,/boxscores/202402120TOR.html,1,1,1
+2024,2024-02-12,Houston Rockets,New York Knicks,105,103,/boxscores/202402120HOU.html,1,1,1
+2024,2024-02-12,Memphis Grizzlies,New Orleans Pelicans,87,96,/boxscores/202402120MEM.html,1,0,1
+2024,2024-02-12,Milwaukee Bucks,Denver Nuggets,112,95,/boxscores/202402120MIL.html,0,0,1
+2024,2024-02-12,Dallas Mavericks,Washington Wizards,112,104,/boxscores/202402120DAL.html,1,1,1
+2024,2024-02-12,Utah Jazz,Golden State Warriors,107,129,/boxscores/202402120UTA.html,0,0,1
+2024,2024-02-12,Los Angeles Clippers,Minnesota Timberwolves,100,121,/boxscores/202402120LAC.html,0,0,1
+2024,2024-02-13,Brooklyn Nets,Boston Celtics,110,118,/boxscores/202402130BRK.html,0,0,1
+2024,2024-02-13,Orlando Magic,Oklahoma City Thunder,113,127,/boxscores/202402130ORL.html,1,1,1
+2024,2024-02-13,Milwaukee Bucks,Miami Heat,97,123,/boxscores/202402130MIL.html,1,1,1
+2024,2024-02-13,Phoenix Suns,Sacramento Kings,130,125,/boxscores/202402130PHO.html,0,0,1
+2024,2024-02-13,Portland Trail Blazers,Minnesota Timberwolves,109,121,/boxscores/202402130POR.html,0,0,1
+2024,2024-02-13,Los Angeles Lakers,Detroit Pistons,125,111,/boxscores/202402130LAL.html,0,0,1
+2024,2024-02-14,Charlotte Hornets,Atlanta Hawks,122,99,/boxscores/202402140CHO.html,1,1,1
+2024,2024-02-14,Orlando Magic,New York Knicks,118,100,/boxscores/202402140ORL.html,0,0,1
+2024,2024-02-14,Philadelphia 76ers,Miami Heat,104,109,/boxscores/202402140PHI.html,1,1,1
+2024,2024-02-14,Boston Celtics,Brooklyn Nets,136,86,/boxscores/202402140BOS.html,0,0,1
+2024,2024-02-14,Cleveland Cavaliers,Chicago Bulls,108,105,/boxscores/202402140CLE.html,1,1,1
+2024,2024-02-14,Toronto Raptors,Indiana Pacers,125,127,/boxscores/202402140TOR.html,0,0,1
+2024,2024-02-14,Memphis Grizzlies,Houston Rockets,121,113,/boxscores/202402140MEM.html,1,0,1
+2024,2024-02-14,New Orleans Pelicans,Washington Wizards,133,126,/boxscores/202402140NOP.html,1,1,1
+2024,2024-02-14,Dallas Mavericks,San Antonio Spurs,116,93,/boxscores/202402140DAL.html,1,1,1
+2024,2024-02-14,Denver Nuggets,Sacramento Kings,98,102,/boxscores/202402140DEN.html,0,0,1
+2024,2024-02-14,Phoenix Suns,Detroit Pistons,116,100,/boxscores/202402140PHO.html,1,1,1
+2024,2024-02-14,Utah Jazz,Los Angeles Lakers,122,138,/boxscores/202402140UTA.html,1,1,1
+2024,2024-02-14,Golden State Warriors,Los Angeles Clippers,125,130,/boxscores/202402140GSW.html,0,1,1
+2024,2024-02-15,Memphis Grizzlies,Milwaukee Bucks,113,110,/boxscores/202402150MEM.html,1,0,1
+2024,2024-02-15,Utah Jazz,Golden State Warriors,137,140,/boxscores/202402150UTA.html,1,1,1
+2024,2024-02-15,Portland Trail Blazers,Minnesota Timberwolves,91,128,/boxscores/202402150POR.html,0,0,1
+2024,2024-02-22,Cleveland Cavaliers,Orlando Magic,109,116,/boxscores/202402220CLE.html,1,0,1
+2024,2024-02-22,Indiana Pacers,Detroit Pistons,129,115,/boxscores/202402220IND.html,1,1,1
+2024,2024-02-22,Philadelphia 76ers,New York Knicks,96,110,/boxscores/202402220PHI.html,1,0,1
+2024,2024-02-22,Toronto Raptors,Brooklyn Nets,121,93,/boxscores/202402220TOR.html,0,0,1
+2024,2024-02-22,Dallas Mavericks,Phoenix Suns,123,113,/boxscores/202402220DAL.html,0,0,1
+2024,2024-02-22,Chicago Bulls,Boston Celtics,112,129,/boxscores/202402220CHI.html,0,0,1
+2024,2024-02-22,New Orleans Pelicans,Houston Rockets,127,105,/boxscores/202402220NOP.html,1,1,1
+2024,2024-02-22,Oklahoma City Thunder,Los Angeles Clippers,129,107,/boxscores/202402220OKC.html,0,0,1
+2024,2024-02-22,Denver Nuggets,Washington Wizards,130,110,/boxscores/202402220DEN.html,0,0,1
+2024,2024-02-22,Utah Jazz,Charlotte Hornets,107,115,/boxscores/202402220UTA.html,1,1,1
+2024,2024-02-22,Golden State Warriors,Los Angeles Lakers,128,110,/boxscores/202402220GSW.html,0,1,1
+2024,2024-02-22,Sacramento Kings,San Antonio Spurs,127,122,/boxscores/202402220SAC.html,0,0,1
+2024,2024-02-23,Atlanta Hawks,Toronto Raptors,121,123,/boxscores/202402230ATL.html,0,0,1
+2024,2024-02-23,Philadelphia 76ers,Cleveland Cavaliers,104,97,/boxscores/202402230PHI.html,1,1,1
+2024,2024-02-23,Houston Rockets,Phoenix Suns,114,110,/boxscores/202402230HOU.html,0,0,1
+2024,2024-02-23,Memphis Grizzlies,Los Angeles Clippers,95,101,/boxscores/202402230MEM.html,1,1,1
+2024,2024-02-23,New Orleans Pelicans,Miami Heat,95,106,/boxscores/202402230NOP.html,0,0,1
+2024,2024-02-23,Oklahoma City Thunder,Washington Wizards,147,106,/boxscores/202402230OKC.html,0,0,1
+2024,2024-02-23,Golden State Warriors,Charlotte Hornets,97,84,/boxscores/202402230GSW.html,1,1,1
+2024,2024-02-23,Minnesota Timberwolves,Milwaukee Bucks,107,112,/boxscores/202402230MIN.html,1,1,1
+2024,2024-02-23,Portland Trail Blazers,Denver Nuggets,112,127,/boxscores/202402230POR.html,0,0,1
+2024,2024-02-23,Los Angeles Lakers,San Antonio Spurs,123,118,/boxscores/202402230LAL.html,0,0,1
+2024,2024-02-24,Detroit Pistons,Orlando Magic,109,112,/boxscores/202402240DET.html,1,1,1
+2024,2024-02-24,New York Knicks,Boston Celtics,102,116,/boxscores/202402240NYK.html,0,0,1
+2024,2024-02-24,Minnesota Timberwolves,Brooklyn Nets,101,86,/boxscores/202402240MIN.html,0,0,1
+2024,2024-02-25,Philadelphia 76ers,Milwaukee Bucks,98,119,/boxscores/202402250PHI.html,1,1,1
+2024,2024-02-25,Phoenix Suns,Los Angeles Lakers,123,113,/boxscores/202402250PHO.html,0,0,1
+2024,2024-02-25,Indiana Pacers,Dallas Mavericks,133,111,/boxscores/202402250IND.html,1,1,1
+2024,2024-02-25,Washington Wizards,Cleveland Cavaliers,105,114,/boxscores/202402250WAS.html,0,0,1
+2024,2024-02-25,Atlanta Hawks,Orlando Magic,109,92,/boxscores/202402250ATL.html,1,1,1
+2024,2024-02-25,Golden State Warriors,Denver Nuggets,103,119,/boxscores/202402250GSW.html,1,1,1
+2024,2024-02-25,Houston Rockets,Oklahoma City Thunder,110,123,/boxscores/202402250HOU.html,0,0,1
+2024,2024-02-25,New Orleans Pelicans,Chicago Bulls,106,114,/boxscores/202402250NOP.html,1,1,1
+2024,2024-02-25,Utah Jazz,San Antonio Spurs,128,109,/boxscores/202402250UTA.html,1,1,1
+2024,2024-02-25,Portland Trail Blazers,Charlotte Hornets,80,93,/boxscores/202402250POR.html,0,1,1
+2024,2024-02-25,Los Angeles Clippers,Sacramento Kings,107,123,/boxscores/202402250LAC.html,1,1,1
+2024,2024-02-26,Indiana Pacers,Toronto Raptors,122,130,/boxscores/202402260IND.html,1,1,1
+2024,2024-02-26,New York Knicks,Detroit Pistons,113,111,/boxscores/202402260NYK.html,0,0,1
+2024,2024-02-26,Memphis Grizzlies,Brooklyn Nets,86,111,/boxscores/202402260MEM.html,1,0,1
+2024,2024-02-26,Sacramento Kings,Miami Heat,110,121,/boxscores/202402260SAC.html,0,1,1
+2024,2024-02-27,Cleveland Cavaliers,Dallas Mavericks,121,119,/boxscores/202402270CLE.html,0,0,1
+2024,2024-02-27,Orlando Magic,Brooklyn Nets,108,81,/boxscores/202402270ORL.html,1,1,1
+2024,2024-02-27,Washington Wizards,Golden State Warriors,112,123,/boxscores/202402270WAS.html,0,0,1
+2024,2024-02-27,Atlanta Hawks,Utah Jazz,124,97,/boxscores/202402270ATL.html,1,0,1
+2024,2024-02-27,Boston Celtics,Philadelphia 76ers,117,99,/boxscores/202402270BOS.html,0,1,1
+2024,2024-02-27,New York Knicks,New Orleans Pelicans,92,115,/boxscores/202402270NYK.html,1,0,1
+2024,2024-02-27,Chicago Bulls,Detroit Pistons,95,105,/boxscores/202402270CHI.html,0,0,1
+2024,2024-02-27,Milwaukee Bucks,Charlotte Hornets,123,85,/boxscores/202402270MIL.html,1,1,1
+2024,2024-02-27,Minnesota Timberwolves,San Antonio Spurs,114,105,/boxscores/202402270MIN.html,1,1,1
+2024,2024-02-27,Oklahoma City Thunder,Houston Rockets,112,95,/boxscores/202402270OKC.html,0,0,1
+2024,2024-02-27,Portland Trail Blazers,Miami Heat,96,106,/boxscores/202402270POR.html,0,0,1
+2024,2024-02-28,Indiana Pacers,New Orleans Pelicans,123,114,/boxscores/202402280IND.html,1,1,1
+2024,2024-02-28,Toronto Raptors,Dallas Mavericks,125,136,/boxscores/202402280TOR.html,0,0,1
+2024,2024-02-28,Chicago Bulls,Cleveland Cavaliers,132,123,/boxscores/202402280CHI.html,1,1,1
+2024,2024-02-28,Minnesota Timberwolves,Memphis Grizzlies,110,101,/boxscores/202402280MIN.html,0,1,1
+2024,2024-02-28,Denver Nuggets,Sacramento Kings,117,96,/boxscores/202402280DEN.html,0,1,1
+2024,2024-02-28,Los Angeles Clippers,Los Angeles Lakers,112,116,/boxscores/202402280LAC.html,1,1,1
+2024,2024-02-29,Charlotte Hornets,Milwaukee Bucks,99,111,/boxscores/202402290CHO.html,1,1,1
+2024,2024-02-29,Orlando Magic,Utah Jazz,115,107,/boxscores/202402290ORL.html,0,0,1
+2024,2024-02-29,Brooklyn Nets,Atlanta Hawks,124,97,/boxscores/202402290BRK.html,0,1,1
+2024,2024-02-29,New York Knicks,Golden State Warriors,99,110,/boxscores/202402290NYK.html,0,0,1
+2024,2024-02-29,San Antonio Spurs,Oklahoma City Thunder,132,118,/boxscores/202402290SAS.html,0,0,1
+2024,2024-02-29,Phoenix Suns,Houston Rockets,110,105,/boxscores/202402290PHO.html,1,1,1
+2024,2024-02-29,Denver Nuggets,Miami Heat,103,97,/boxscores/202402290DEN.html,0,0,1
+2024,2024-02-29,Los Angeles Lakers,Washington Wizards,134,131,/boxscores/202402290LAL.html,1,1,1
+2024,2024-03-01,Detroit Pistons,Cleveland Cavaliers,100,110,/boxscores/202403010DET.html,0,1,1
+2024,2024-03-01,Philadelphia 76ers,Charlotte Hornets,121,114,/boxscores/202403010PHI.html,1,1,1
+2024,2024-03-01,Boston Celtics,Dallas Mavericks,138,110,/boxscores/202403010BOS.html,0,0,1
+2024,2024-03-01,Toronto Raptors,Golden State Warriors,105,120,/boxscores/202403010TOR.html,1,1,1
+2024,2024-03-01,Memphis Grizzlies,Portland Trail Blazers,92,122,/boxscores/202403010MEM.html,1,0,1
+2024,2024-03-01,Minnesota Timberwolves,Sacramento Kings,120,124,/boxscores/202403010MIN.html,0,1,1
+2024,2024-03-01,New Orleans Pelicans,Indiana Pacers,129,102,/boxscores/202403010NOP.html,0,0,1
+2024,2024-03-01,Chicago Bulls,Milwaukee Bucks,97,113,/boxscores/202403010CHI.html,0,0,1
+2024,2024-03-01,Los Angeles Clippers,Washington Wizards,140,115,/boxscores/202403010LAC.html,0,0,1
+2024,2024-03-02,Brooklyn Nets,Atlanta Hawks,114,102,/boxscores/202403020BRK.html,0,1,1
+2024,2024-03-02,Miami Heat,Utah Jazz,126,120,/boxscores/202403020MIA.html,1,1,1
+2024,2024-03-02,Memphis Grizzlies,Portland Trail Blazers,100,107,/boxscores/202403020MEM.html,1,1,1
+2024,2024-03-02,Los Angeles Lakers,Denver Nuggets,114,124,/boxscores/202403020LAL.html,1,1,1
+2024,2024-03-02,Phoenix Suns,Houston Rockets,109,118,/boxscores/202403020PHO.html,0,0,1
+2024,2024-03-03,Dallas Mavericks,Philadelphia 76ers,116,120,/boxscores/202403030DAL.html,1,1,1
+2024,2024-03-03,Boston Celtics,Golden State Warriors,140,88,/boxscores/202403030BOS.html,0,0,1
+2024,2024-03-03,Minnesota Timberwolves,Los Angeles Clippers,88,89,/boxscores/202403030MIN.html,0,0,1
+2024,2024-03-03,Orlando Magic,Detroit Pistons,113,91,/boxscores/202403030ORL.html,1,1,1
+2024,2024-03-03,Toronto Raptors,Charlotte Hornets,111,106,/boxscores/202403030TOR.html,1,1,1
+2024,2024-03-03,Cleveland Cavaliers,New York Knicks,98,107,/boxscores/202403030CLE.html,1,0,1
+2024,2024-03-03,San Antonio Spurs,Indiana Pacers,117,105,/boxscores/202403030SAS.html,0,0,1
+2024,2024-03-03,Phoenix Suns,Oklahoma City Thunder,110,118,/boxscores/202403030PHO.html,1,0,1
+2024,2024-03-04,Brooklyn Nets,Memphis Grizzlies,102,106,/boxscores/202403040BRK.html,1,1,1
+2024,2024-03-04,Milwaukee Bucks,Los Angeles Clippers,113,106,/boxscores/202403040MIL.html,1,0,1
+2024,2024-03-04,Minnesota Timberwolves,Portland Trail Blazers,119,114,/boxscores/202403040MIN.html,1,1,1
+2024,2024-03-04,Utah Jazz,Washington Wizards,127,115,/boxscores/202403040UTA.html,1,0,1
+2024,2024-03-04,Sacramento Kings,Chicago Bulls,109,113,/boxscores/202403040SAC.html,1,1,1
+2024,2024-03-04,Los Angeles Lakers,Oklahoma City Thunder,116,104,/boxscores/202403040LAL.html,0,0,1
+2024,2024-03-05,Charlotte Hornets,Orlando Magic,89,101,/boxscores/202403050CHO.html,1,0,1
+2024,2024-03-05,Brooklyn Nets,Philadelphia 76ers,112,107,/boxscores/202403050BRK.html,1,1,1
+2024,2024-03-05,Cleveland Cavaliers,Boston Celtics,105,104,/boxscores/202403050CLE.html,1,1,1
+2024,2024-03-05,Miami Heat,Detroit Pistons,118,110,/boxscores/202403050MIA.html,0,0,1
+2024,2024-03-05,New York Knicks,Atlanta Hawks,100,116,/boxscores/202403050NYK.html,1,1,1
+2024,2024-03-05,Toronto Raptors,New Orleans Pelicans,98,139,/boxscores/202403050TOR.html,1,1,1
+2024,2024-03-05,Houston Rockets,San Antonio Spurs,114,101,/boxscores/202403050HOU.html,0,0,1
+2024,2024-03-05,Dallas Mavericks,Indiana Pacers,120,137,/boxscores/202403050DAL.html,0,0,1
+2024,2024-03-05,Denver Nuggets,Phoenix Suns,107,117,/boxscores/202403050DEN.html,0,1,1
+2024,2024-03-06,Washington Wizards,Orlando Magic,109,119,/boxscores/202403060WAS.html,0,0,1
+2024,2024-03-06,Atlanta Hawks,Cleveland Cavaliers,112,101,/boxscores/202403060ATL.html,1,1,1
+2024,2024-03-06,Houston Rockets,Los Angeles Clippers,116,122,/boxscores/202403060HOU.html,1,1,1
+2024,2024-03-06,Philadelphia 76ers,Memphis Grizzlies,109,115,/boxscores/202403060PHI.html,1,1,1
+2024,2024-03-06,Utah Jazz,Chicago Bulls,117,119,/boxscores/202403060UTA.html,1,0,1
+2024,2024-03-06,Golden State Warriors,Milwaukee Bucks,125,90,/boxscores/202403060GSW.html,0,0,1
+2024,2024-03-06,Portland Trail Blazers,Oklahoma City Thunder,120,128,/boxscores/202403060POR.html,0,0,1
+2024,2024-03-06,Los Angeles Lakers,Sacramento Kings,120,130,/boxscores/202403060LAL.html,1,1,1
+2024,2024-03-07,Detroit Pistons,Brooklyn Nets,118,112,/boxscores/202403070DET.html,1,1,1
+2024,2024-03-07,Indiana Pacers,Minnesota Timberwolves,111,113,/boxscores/202403070IND.html,1,1,1
+2024,2024-03-07,Dallas Mavericks,Miami Heat,114,108,/boxscores/202403070DAL.html,0,0,1
+2024,2024-03-07,Phoenix Suns,Toronto Raptors,120,113,/boxscores/202403070PHO.html,1,1,1
+2024,2024-03-07,Denver Nuggets,Boston Celtics,115,109,/boxscores/202403070DEN.html,0,0,1
+2024,2024-03-07,Golden State Warriors,Chicago Bulls,122,125,/boxscores/202403070GSW.html,0,0,1
+2024,2024-03-07,Sacramento Kings,San Antonio Spurs,131,129,/boxscores/202403070SAC.html,1,1,1
+2024,2024-03-08,Philadelphia 76ers,New Orleans Pelicans,95,103,/boxscores/202403080PHI.html,1,1,1
+2024,2024-03-08,Washington Wizards,Charlotte Hornets,112,100,/boxscores/202403080WAS.html,1,1,1
+2024,2024-03-08,Cleveland Cavaliers,Minnesota Timberwolves,113,104,/boxscores/202403080CLE.html,1,0,1
+2024,2024-03-08,New York Knicks,Orlando Magic,98,74,/boxscores/202403080NYK.html,0,0,1
+2024,2024-03-08,Memphis Grizzlies,Atlanta Hawks,92,99,/boxscores/202403080MEM.html,1,1,1
+2024,2024-03-08,Oklahoma City Thunder,Miami Heat,107,100,/boxscores/202403080OKC.html,0,0,1
+2024,2024-03-08,Los Angeles Lakers,Milwaukee Bucks,123,122,/boxscores/202403080LAL.html,1,0,1
+2024,2024-03-08,Portland Trail Blazers,Houston Rockets,107,123,/boxscores/202403080POR.html,1,1,1
+2024,2024-03-09,Los Angeles Clippers,Chicago Bulls,112,102,/boxscores/202403090LAC.html,0,0,1
+2024,2024-03-09,Charlotte Hornets,Brooklyn Nets,110,99,/boxscores/202403090CHO.html,1,1,1
+2024,2024-03-09,Detroit Pistons,Dallas Mavericks,124,142,/boxscores/202403090DET.html,0,0,1
+2024,2024-03-09,Golden State Warriors,San Antonio Spurs,113,126,/boxscores/202403090GSW.html,1,1,1
+2024,2024-03-09,Phoenix Suns,Boston Celtics,107,117,/boxscores/202403090PHO.html,1,0,1
+2024,2024-03-09,Denver Nuggets,Utah Jazz,142,121,/boxscores/202403090DEN.html,0,1,1
+2024,2024-03-09,Portland Trail Blazers,Toronto Raptors,128,118,/boxscores/202403090POR.html,1,1,1
+2024,2024-03-10,Los Angeles Clippers,Milwaukee Bucks,117,124,/boxscores/202403100LAC.html,1,0,1
+2024,2024-03-10,Atlanta Hawks,New Orleans Pelicans,103,116,/boxscores/202403100ATL.html,1,0,1
+2024,2024-03-10,Miami Heat,Washington Wizards,108,110,/boxscores/202403100MIA.html,0,0,1
+2024,2024-03-10,Orlando Magic,Indiana Pacers,97,111,/boxscores/202403100ORL.html,0,0,1
+2024,2024-03-10,Sacramento Kings,Houston Rockets,104,112,/boxscores/202403100SAC.html,0,0,1
+2024,2024-03-10,Cleveland Cavaliers,Brooklyn Nets,101,120,/boxscores/202403100CLE.html,1,0,1
+2024,2024-03-10,New York Knicks,Philadelphia 76ers,73,79,/boxscores/202403100NYK.html,1,1,1
+2024,2024-03-10,Oklahoma City Thunder,Memphis Grizzlies,124,93,/boxscores/202403100OKC.html,0,1,1
+2024,2024-03-10,Los Angeles Lakers,Minnesota Timberwolves,120,109,/boxscores/202403100LAL.html,1,1,1
+2024,2024-03-11,Detroit Pistons,Charlotte Hornets,114,97,/boxscores/202403110DET.html,1,1,1
+2024,2024-03-11,Cleveland Cavaliers,Phoenix Suns,111,117,/boxscores/202403110CLE.html,1,1,1
+2024,2024-03-11,Chicago Bulls,Dallas Mavericks,92,127,/boxscores/202403110CHI.html,0,0,1
+2024,2024-03-11,San Antonio Spurs,Golden State Warriors,102,112,/boxscores/202403110SAS.html,1,1,1
+2024,2024-03-11,Denver Nuggets,Toronto Raptors,125,119,/boxscores/202403110DEN.html,0,1,1
+2024,2024-03-11,Portland Trail Blazers,Boston Celtics,99,121,/boxscores/202403110POR.html,0,0,1
+2024,2024-03-12,New York Knicks,Philadelphia 76ers,106,79,/boxscores/202403120NYK.html,1,1,1
+2024,2024-03-12,Memphis Grizzlies,Washington Wizards,109,97,/boxscores/202403120MEM.html,1,1,1
+2024,2024-03-12,Oklahoma City Thunder,Indiana Pacers,111,121,/boxscores/202403120OKC.html,0,0,1
+2024,2024-03-12,San Antonio Spurs,Houston Rockets,101,103,/boxscores/202403120SAS.html,0,1,1
+2024,2024-03-12,Utah Jazz,Boston Celtics,107,123,/boxscores/202403120UTA.html,1,1,1
+2024,2024-03-12,Los Angeles Clippers,Minnesota Timberwolves,100,118,/boxscores/202403120LAC.html,1,1,1
+2024,2024-03-12,Sacramento Kings,Milwaukee Bucks,129,94,/boxscores/202403120SAC.html,0,0,1
+2024,2024-03-13,Detroit Pistons,Toronto Raptors,113,104,/boxscores/202403130DET.html,0,1,1
+2024,2024-03-13,Orlando Magic,Brooklyn Nets,114,106,/boxscores/202403130ORL.html,0,0,1
+2024,2024-03-13,Indiana Pacers,Chicago Bulls,129,132,/boxscores/202403130IND.html,0,0,1
+2024,2024-03-13,Miami Heat,Denver Nuggets,88,100,/boxscores/202403130MIA.html,1,1,1
+2024,2024-03-13,Memphis Grizzlies,Charlotte Hornets,98,110,/boxscores/202403130MEM.html,1,1,1
+2024,2024-03-13,New Orleans Pelicans,Cleveland Cavaliers,95,116,/boxscores/202403130NOP.html,0,0,1
+2024,2024-03-13,Dallas Mavericks,Golden State Warriors,109,99,/boxscores/202403130DAL.html,0,1,1
+2024,2024-03-13,Portland Trail Blazers,Atlanta Hawks,106,102,/boxscores/202403130POR.html,0,1,1
+2024,2024-03-13,Sacramento Kings,Los Angeles Lakers,120,107,/boxscores/202403130SAC.html,1,1,1
+2024,2024-03-14,Boston Celtics,Phoenix Suns,127,112,/boxscores/202403140BOS.html,1,1,1
+2024,2024-03-14,Chicago Bulls,Los Angeles Clippers,111,126,/boxscores/202403140CHI.html,1,1,1
+2024,2024-03-14,Houston Rockets,Washington Wizards,135,119,/boxscores/202403140HOU.html,1,0,1
+2024,2024-03-14,Milwaukee Bucks,Philadelphia 76ers,114,105,/boxscores/202403140MIL.html,1,1,1
+2024,2024-03-14,Oklahoma City Thunder,Dallas Mavericks,126,119,/boxscores/202403140OKC.html,0,1,1
+2024,2024-03-14,Portland Trail Blazers,New York Knicks,93,105,/boxscores/202403140POR.html,1,0,1
+2024,2024-03-15,Charlotte Hornets,Phoenix Suns,96,107,/boxscores/202403150CHO.html,1,1,1
+2024,2024-03-15,Detroit Pistons,Miami Heat,95,108,/boxscores/202403150DET.html,0,0,1
+2024,2024-03-15,Toronto Raptors,Orlando Magic,103,113,/boxscores/202403150TOR.html,1,0,1
+2024,2024-03-15,New Orleans Pelicans,Los Angeles Clippers,112,104,/boxscores/202403150NOP.html,1,1,1
+2024,2024-03-15,San Antonio Spurs,Denver Nuggets,106,117,/boxscores/202403150SAS.html,0,0,1
+2024,2024-03-15,Utah Jazz,Atlanta Hawks,124,122,/boxscores/202403150UTA.html,1,1,1
+2024,2024-03-16,Houston Rockets,Cleveland Cavaliers,117,103,/boxscores/202403160HOU.html,1,0,1
+2024,2024-03-16,Indiana Pacers,Brooklyn Nets,121,100,/boxscores/202403160IND.html,0,0,1
+2024,2024-03-16,New Orleans Pelicans,Portland Trail Blazers,126,107,/boxscores/202403160NOP.html,1,1,1
+2024,2024-03-16,Philadelphia 76ers,Charlotte Hornets,109,98,/boxscores/202403160PHI.html,1,1,1
+2024,2024-03-16,Chicago Bulls,Washington Wizards,127,98,/boxscores/202403160CHI.html,0,0,1
+2024,2024-03-16,Memphis Grizzlies,Oklahoma City Thunder,112,118,/boxscores/202403160MEM.html,1,1,1
+2024,2024-03-16,Los Angeles Lakers,Golden State Warriors,121,128,/boxscores/202403160LAL.html,1,1,1
+2024,2024-03-16,Utah Jazz,Minnesota Timberwolves,100,119,/boxscores/202403160UTA.html,1,0,1
+2024,2024-03-16,Sacramento Kings,New York Knicks,91,98,/boxscores/202403160SAC.html,0,0,1
+2024,2024-03-17,Milwaukee Bucks,Phoenix Suns,140,129,/boxscores/202403170MIL.html,1,0,1
+2024,2024-03-17,Detroit Pistons,Miami Heat,101,104,/boxscores/202403170DET.html,1,1,1
+2024,2024-03-17,Dallas Mavericks,Denver Nuggets,107,105,/boxscores/202403170DAL.html,1,1,1
+2024,2024-03-17,Orlando Magic,Toronto Raptors,111,96,/boxscores/202403170ORL.html,1,1,1
+2024,2024-03-17,Washington Wizards,Boston Celtics,104,130,/boxscores/202403170WAS.html,1,0,1
+2024,2024-03-17,San Antonio Spurs,Brooklyn Nets,122,115,/boxscores/202403170SAS.html,0,0,1
+2024,2024-03-17,Los Angeles Clippers,Atlanta Hawks,93,110,/boxscores/202403170LAC.html,0,1,1
+2024,2024-03-18,Indiana Pacers,Cleveland Cavaliers,103,108,/boxscores/202403180IND.html,0,1,1
+2024,2024-03-18,Boston Celtics,Detroit Pistons,119,94,/boxscores/202403180BOS.html,1,1,1
+2024,2024-03-18,Philadelphia 76ers,Miami Heat,98,91,/boxscores/202403180PHI.html,1,1,1
+2024,2024-03-18,Chicago Bulls,Portland Trail Blazers,110,107,/boxscores/202403180CHI.html,0,0,1
+2024,2024-03-18,Utah Jazz,Minnesota Timberwolves,104,114,/boxscores/202403180UTA.html,0,0,1
+2024,2024-03-18,Golden State Warriors,New York Knicks,112,119,/boxscores/202403180GSW.html,1,1,1
+2024,2024-03-18,Sacramento Kings,Memphis Grizzlies,121,111,/boxscores/202403180SAC.html,0,1,1
+2024,2024-03-18,Los Angeles Lakers,Atlanta Hawks,136,105,/boxscores/202403180LAL.html,1,1,1
+2024,2024-03-19,Orlando Magic,Charlotte Hornets,112,92,/boxscores/202403190ORL.html,0,1,1
+2024,2024-03-19,Washington Wizards,Houston Rockets,114,137,/boxscores/202403190WAS.html,1,1,1
+2024,2024-03-19,Brooklyn Nets,New Orleans Pelicans,91,104,/boxscores/202403190BRK.html,0,0,1
+2024,2024-03-19,San Antonio Spurs,Dallas Mavericks,107,113,/boxscores/202403190SAS.html,1,1,1
+2024,2024-03-19,Minnesota Timberwolves,Denver Nuggets,112,115,/boxscores/202403190MIN.html,0,0,1
+2024,2024-03-20,Cleveland Cavaliers,Miami Heat,104,107,/boxscores/202403200CLE.html,1,0,1
+2024,2024-03-20,Detroit Pistons,Indiana Pacers,103,122,/boxscores/202403200DET.html,1,1,1
+2024,2024-03-20,Boston Celtics,Milwaukee Bucks,122,119,/boxscores/202403200BOS.html,0,1,1
+2024,2024-03-20,Toronto Raptors,Sacramento Kings,89,123,/boxscores/202403200TOR.html,1,0,1
+2024,2024-03-20,Oklahoma City Thunder,Utah Jazz,119,107,/boxscores/202403200OKC.html,0,1,1
+2024,2024-03-20,Golden State Warriors,Memphis Grizzlies,137,116,/boxscores/202403200GSW.html,0,1,1
+2024,2024-03-20,Phoenix Suns,Philadelphia 76ers,115,102,/boxscores/202403200PHO.html,1,1,1
+2024,2024-03-20,Portland Trail Blazers,Los Angeles Clippers,103,116,/boxscores/202403200POR.html,1,1,1
+2024,2024-03-21,Orlando Magic,New Orleans Pelicans,121,106,/boxscores/202403210ORL.html,1,1,1
+2024,2024-03-21,Washington Wizards,Sacramento Kings,109,102,/boxscores/202403210WAS.html,1,1,1
+2024,2024-03-21,Houston Rockets,Chicago Bulls,127,117,/boxscores/202403210HOU.html,1,1,1
+2024,2024-03-21,Milwaukee Bucks,Brooklyn Nets,115,108,/boxscores/202403210MIL.html,1,1,1
+2024,2024-03-21,Dallas Mavericks,Utah Jazz,113,97,/boxscores/202403210DAL.html,0,0,1
+2024,2024-03-21,Denver Nuggets,New York Knicks,113,100,/boxscores/202403210DEN.html,0,0,1
+2024,2024-03-21,Phoenix Suns,Atlanta Hawks,128,115,/boxscores/202403210PHO.html,1,1,1
+2024,2024-03-22,Detroit Pistons,Boston Celtics,102,129,/boxscores/202403220DET.html,1,1,1
+2024,2024-03-22,Toronto Raptors,Oklahoma City Thunder,103,123,/boxscores/202403220TOR.html,1,0,1
+2024,2024-03-22,Miami Heat,New Orleans Pelicans,88,111,/boxscores/202403220MIA.html,1,1,1
+2024,2024-03-22,Minnesota Timberwolves,Cleveland Cavaliers,104,91,/boxscores/202403220MIN.html,0,1,1
+2024,2024-03-22,San Antonio Spurs,Memphis Grizzlies,97,99,/boxscores/202403220SAS.html,0,1,1
+2024,2024-03-22,Golden State Warriors,Indiana Pacers,111,123,/boxscores/202403220GSW.html,1,1,1
+2024,2024-03-22,Portland Trail Blazers,Los Angeles Clippers,117,125,/boxscores/202403220POR.html,1,1,1
+2024,2024-03-22,Los Angeles Lakers,Philadelphia 76ers,101,94,/boxscores/202403220LAL.html,1,1,1
+2024,2024-03-23,New York Knicks,Brooklyn Nets,105,93,/boxscores/202403230NYK.html,1,1,1
+2024,2024-03-23,Orlando Magic,Sacramento Kings,107,109,/boxscores/202403230ORL.html,0,0,1
+2024,2024-03-23,Atlanta Hawks,Charlotte Hornets,132,91,/boxscores/202403230ATL.html,1,1,1
+2024,2024-03-23,Chicago Bulls,Boston Celtics,113,124,/boxscores/202403230CHI.html,0,0,1
+2024,2024-03-23,Houston Rockets,Utah Jazz,147,119,/boxscores/202403230HOU.html,1,1,1
+2024,2024-03-23,San Antonio Spurs,Phoenix Suns,106,131,/boxscores/202403230SAS.html,0,0,1
+2024,2024-03-23,Washington Wizards,Toronto Raptors,112,109,/boxscores/202403230WAS.html,0,1,1
+2024,2024-03-23,Portland Trail Blazers,Denver Nuggets,111,114,/boxscores/202403230POR.html,1,1,1
+2024,2024-03-24,Detroit Pistons,New Orleans Pelicans,101,114,/boxscores/202403240DET.html,1,1,1
+2024,2024-03-24,Los Angeles Clippers,Philadelphia 76ers,107,121,/boxscores/202403240LAC.html,1,1,1
+2024,2024-03-24,Miami Heat,Cleveland Cavaliers,121,84,/boxscores/202403240MIA.html,0,1,1
+2024,2024-03-24,Milwaukee Bucks,Oklahoma City Thunder,118,93,/boxscores/202403240MIL.html,1,1,1
+2024,2024-03-24,Minnesota Timberwolves,Golden State Warriors,114,110,/boxscores/202403240MIN.html,0,0,1
+2024,2024-03-24,Los Angeles Lakers,Indiana Pacers,150,145,/boxscores/202403240LAL.html,0,0,1
+2024,2024-03-25,Cleveland Cavaliers,Charlotte Hornets,115,92,/boxscores/202403250CLE.html,1,1,1
+2024,2024-03-25,Atlanta Hawks,Boston Celtics,120,118,/boxscores/202403250ATL.html,1,1,1
+2024,2024-03-25,New York Knicks,Detroit Pistons,124,99,/boxscores/202403250NYK.html,1,1,1
+2024,2024-03-25,Toronto Raptors,Brooklyn Nets,88,96,/boxscores/202403250TOR.html,1,1,1
+2024,2024-03-25,Chicago Bulls,Washington Wizards,105,107,/boxscores/202403250CHI.html,0,1,1
+2024,2024-03-25,Houston Rockets,Portland Trail Blazers,110,92,/boxscores/202403250HOU.html,1,1,1
+2024,2024-03-25,San Antonio Spurs,Phoenix Suns,104,102,/boxscores/202403250SAS.html,1,0,1
+2024,2024-03-25,Denver Nuggets,Memphis Grizzlies,128,103,/boxscores/202403250DEN.html,1,1,1
+2024,2024-03-25,Utah Jazz,Dallas Mavericks,105,115,/boxscores/202403250UTA.html,1,1,1
+2024,2024-03-25,Sacramento Kings,Philadelphia 76ers,108,96,/boxscores/202403250SAC.html,0,1,1
+2024,2024-03-25,Los Angeles Clippers,Indiana Pacers,116,133,/boxscores/202403250LAC.html,0,0,1
+2024,2024-03-26,Miami Heat,Golden State Warriors,92,113,/boxscores/202403260MIA.html,1,0,1
+2024,2024-03-26,Milwaukee Bucks,Los Angeles Lakers,124,128,/boxscores/202403260MIL.html,0,1,1
+2024,2024-03-26,New Orleans Pelicans,Oklahoma City Thunder,112,119,/boxscores/202403260NOP.html,1,1,1
+2024,2024-03-26,Sacramento Kings,Dallas Mavericks,96,132,/boxscores/202403260SAC.html,0,0,1
+2024,2024-03-27,Charlotte Hornets,Cleveland Cavaliers,118,111,/boxscores/202403270CHO.html,1,1,1
+2024,2024-03-27,Orlando Magic,Golden State Warriors,93,101,/boxscores/202403270ORL.html,0,0,1
+2024,2024-03-27,Washington Wizards,Brooklyn Nets,119,122,/boxscores/202403270WAS.html,1,1,1
+2024,2024-03-27,Atlanta Hawks,Portland Trail Blazers,120,106,/boxscores/202403270ATL.html,1,1,1
+2024,2024-03-27,Philadelphia 76ers,Los Angeles Clippers,107,108,/boxscores/202403270PHI.html,1,0,1
+2024,2024-03-27,Toronto Raptors,New York Knicks,101,145,/boxscores/202403270TOR.html,1,1,1
+2024,2024-03-27,Chicago Bulls,Indiana Pacers,125,99,/boxscores/202403270CHI.html,0,0,1
+2024,2024-03-27,Memphis Grizzlies,Los Angeles Lakers,124,136,/boxscores/202403270MEM.html,1,1,1
+2024,2024-03-27,Minnesota Timberwolves,Detroit Pistons,106,91,/boxscores/202403270MIN.html,0,0,1
+2024,2024-03-27,Oklahoma City Thunder,Houston Rockets,126,132,/boxscores/202403270OKC.html,1,1,1
+2024,2024-03-27,Utah Jazz,San Antonio Spurs,111,118,/boxscores/202403270UTA.html,0,0,1
+2024,2024-03-27,Denver Nuggets,Phoenix Suns,97,104,/boxscores/202403270DEN.html,0,0,1
+2024,2024-03-28,Atlanta Hawks,Boston Celtics,123,122,/boxscores/202403280ATL.html,1,1,1
+2024,2024-03-28,New Orleans Pelicans,Milwaukee Bucks,107,100,/boxscores/202403280NOP.html,1,1,1
+2024,2024-03-29,Charlotte Hornets,Golden State Warriors,97,115,/boxscores/202403290CHO.html,1,0,1
+2024,2024-03-29,Indiana Pacers,Los Angeles Lakers,109,90,/boxscores/202403290IND.html,0,0,1
+2024,2024-03-29,Orlando Magic,Los Angeles Clippers,97,100,/boxscores/202403290ORL.html,1,1,1
+2024,2024-03-29,Washington Wizards,Detroit Pistons,87,96,/boxscores/202403290WAS.html,0,0,1
+2024,2024-03-29,Brooklyn Nets,Chicago Bulls,125,108,/boxscores/202403290BRK.html,0,0,1
+2024,2024-03-29,Cleveland Cavaliers,Philadelphia 76ers,117,114,/boxscores/202403290CLE.html,1,1,1
+2024,2024-03-29,Miami Heat,Portland Trail Blazers,142,82,/boxscores/202403290MIA.html,0,1,1
+2024,2024-03-29,Oklahoma City Thunder,Phoenix Suns,128,103,/boxscores/202403290OKC.html,1,0,1
+2024,2024-03-29,San Antonio Spurs,New York Knicks,130,126,/boxscores/202403290SAS.html,0,0,1
+2024,2024-03-29,Denver Nuggets,Minnesota Timberwolves,98,111,/boxscores/202403290DEN.html,1,1,1
+2024,2024-03-29,Utah Jazz,Houston Rockets,100,101,/boxscores/202403290UTA.html,1,1,1
+2024,2024-03-29,Sacramento Kings,Dallas Mavericks,103,107,/boxscores/202403290SAC.html,0,0,1
+2024,2024-03-30,New Orleans Pelicans,Boston Celtics,92,104,/boxscores/202403300NOP.html,1,1,1
+2024,2024-03-30,Orlando Magic,Memphis Grizzlies,118,88,/boxscores/202403300ORL.html,1,1,1
+2024,2024-03-30,Atlanta Hawks,Milwaukee Bucks,113,122,/boxscores/202403300ATL.html,1,1,1
+2024,2024-03-31,Denver Nuggets,Cleveland Cavaliers,130,101,/boxscores/202403310DEN.html,0,0,1
+2024,2024-03-31,Brooklyn Nets,Los Angeles Lakers,104,116,/boxscores/202403310BRK.html,1,1,1
+2024,2024-03-31,Charlotte Hornets,Los Angeles Clippers,118,130,/boxscores/202403310CHO.html,1,1,1
+2024,2024-03-31,Toronto Raptors,Philadelphia 76ers,120,135,/boxscores/202403310TOR.html,1,1,1
+2024,2024-03-31,Washington Wizards,Miami Heat,107,119,/boxscores/202403310WAS.html,1,1,1
+2024,2024-03-31,Houston Rockets,Dallas Mavericks,107,125,/boxscores/202403310HOU.html,1,1,1
+2024,2024-03-31,Minnesota Timberwolves,Chicago Bulls,101,109,/boxscores/202403310MIN.html,0,0,1
+2024,2024-03-31,New York Knicks,Oklahoma City Thunder,112,113,/boxscores/202403310NYK.html,0,0,1
+2024,2024-03-31,San Antonio Spurs,Golden State Warriors,113,117,/boxscores/202403310SAS.html,0,0,1
+2024,2024-03-31,Sacramento Kings,Utah Jazz,127,106,/boxscores/202403310SAC.html,0,1,1
+2024,2024-04-01,Charlotte Hornets,Boston Celtics,104,118,/boxscores/202404010CHO.html,1,0,1
+2024,2024-04-01,Detroit Pistons,Memphis Grizzlies,108,110,/boxscores/202404010DET.html,0,1,1
+2024,2024-04-01,Indiana Pacers,Brooklyn Nets,133,111,/boxscores/202404010IND.html,1,1,1
+2024,2024-04-01,Orlando Magic,Portland Trail Blazers,104,103,/boxscores/202404010ORL.html,0,1,1
+2024,2024-04-01,Chicago Bulls,Atlanta Hawks,101,113,/boxscores/202404010CHI.html,0,1,1
+2024,2024-04-01,New Orleans Pelicans,Phoenix Suns,111,124,/boxscores/202404010NOP.html,0,0,1
+2024,2024-04-02,Toronto Raptors,Los Angeles Lakers,111,128,/boxscores/202404020TOR.html,1,1,1
+2024,2024-04-02,Washington Wizards,Milwaukee Bucks,117,113,/boxscores/202404020WAS.html,1,0,1
+2024,2024-04-02,Miami Heat,New York Knicks,109,99,/boxscores/202404020MIA.html,0,0,1
+2024,2024-04-02,Philadelphia 76ers,Oklahoma City Thunder,109,105,/boxscores/202404020PHI.html,1,1,1
+2024,2024-04-02,Minnesota Timberwolves,Houston Rockets,113,106,/boxscores/202404020MIN.html,0,1,1
+2024,2024-04-02,Denver Nuggets,San Antonio Spurs,110,105,/boxscores/202404020DEN.html,0,0,1
+2024,2024-04-02,Utah Jazz,Cleveland Cavaliers,113,129,/boxscores/202404020UTA.html,1,1,1
+2024,2024-04-02,Golden State Warriors,Dallas Mavericks,104,100,/boxscores/202404020GSW.html,1,1,1
+2024,2024-04-02,Sacramento Kings,Los Angeles Clippers,109,95,/boxscores/202404020SAC.html,0,1,1
+2024,2024-04-03,Charlotte Hornets,Portland Trail Blazers,86,89,/boxscores/202404030CHO.html,1,1,1
+2024,2024-04-03,Washington Wizards,Los Angeles Lakers,120,125,/boxscores/202404030WAS.html,1,1,1
+2024,2024-04-03,Atlanta Hawks,Detroit Pistons,121,113,/boxscores/202404030ATL.html,1,1,1
+2024,2024-04-03,Boston Celtics,Oklahoma City Thunder,135,100,/boxscores/202404030BOS.html,0,1,1
+2024,2024-04-03,Brooklyn Nets,Indiana Pacers,115,111,/boxscores/202404030BRK.html,0,0,1
+2024,2024-04-03,Milwaukee Bucks,Memphis Grizzlies,101,111,/boxscores/202404030MIL.html,1,1,1
+2024,2024-04-03,Minnesota Timberwolves,Toronto Raptors,133,85,/boxscores/202404030MIN.html,0,1,1
+2024,2024-04-03,New Orleans Pelicans,Orlando Magic,108,117,/boxscores/202404030NOP.html,0,0,1
+2024,2024-04-03,Phoenix Suns,Cleveland Cavaliers,122,101,/boxscores/202404030PHO.html,0,0,1
+2024,2024-04-04,Dallas Mavericks,Atlanta Hawks,109,95,/boxscores/202404040DAL.html,0,1,1
+2024,2024-04-04,Miami Heat,Philadelphia 76ers,105,109,/boxscores/202404040MIA.html,1,1,1
+2024,2024-04-04,New York Knicks,Sacramento Kings,120,109,/boxscores/202404040NYK.html,0,0,1
+2024,2024-04-04,Houston Rockets,Golden State Warriors,110,133,/boxscores/202404040HOU.html,1,1,1
+2024,2024-04-04,Los Angeles Clippers,Denver Nuggets,102,100,/boxscores/202404040LAC.html,1,1,1
+2024,2024-04-05,Charlotte Hornets,Orlando Magic,124,115,/boxscores/202404050CHO.html,1,0,1
+2024,2024-04-05,Indiana Pacers,Oklahoma City Thunder,126,112,/boxscores/202404050IND.html,0,1,1
+2024,2024-04-05,Washington Wizards,Portland Trail Blazers,102,108,/boxscores/202404050WAS.html,1,1,1
+2024,2024-04-05,Boston Celtics,Sacramento Kings,101,100,/boxscores/202404050BOS.html,0,0,1
+2024,2024-04-05,Chicago Bulls,New York Knicks,108,100,/boxscores/202404050CHI.html,0,0,1
+2024,2024-04-05,Houston Rockets,Miami Heat,104,119,/boxscores/202404050HOU.html,1,1,1
+2024,2024-04-05,Memphis Grizzlies,Detroit Pistons,108,90,/boxscores/202404050MEM.html,1,1,1
+2024,2024-04-05,Milwaukee Bucks,Toronto Raptors,111,117,/boxscores/202404050MIL.html,1,1,1
+2024,2024-04-05,New Orleans Pelicans,San Antonio Spurs,109,111,/boxscores/202404050NOP.html,1,0,1
+2024,2024-04-05,Dallas Mavericks,Golden State Warriors,108,106,/boxscores/202404050DAL.html,1,1,1
+2024,2024-04-05,Phoenix Suns,Minnesota Timberwolves,97,87,/boxscores/202404050PHO.html,1,1,1
+2024,2024-04-05,Los Angeles Clippers,Utah Jazz,131,102,/boxscores/202404050LAC.html,1,1,1
+2024,2024-04-06,Los Angeles Lakers,Cleveland Cavaliers,116,97,/boxscores/202404060LAL.html,0,0,1
+2024,2024-04-06,Brooklyn Nets,Detroit Pistons,113,103,/boxscores/202404060BRK.html,1,1,1
+2024,2024-04-06,Memphis Grizzlies,Philadelphia 76ers,96,116,/boxscores/202404060MEM.html,1,1,1
+2024,2024-04-06,Denver Nuggets,Atlanta Hawks,142,110,/boxscores/202404060DEN.html,1,1,1
+2024,2024-04-07,Dallas Mavericks,Houston Rockets,147,136,/boxscores/202404070DAL.html,0,1,1
+2024,2024-04-07,Los Angeles Clippers,Cleveland Cavaliers,120,118,/boxscores/202404070LAC.html,1,1,1
+2024,2024-04-07,Indiana Pacers,Miami Heat,117,115,/boxscores/202404070IND.html,1,1,1
+2024,2024-04-07,Boston Celtics,Portland Trail Blazers,124,107,/boxscores/202404070BOS.html,1,1,1
+2024,2024-04-07,Charlotte Hornets,Oklahoma City Thunder,118,121,/boxscores/202404070CHO.html,1,1,1
+2024,2024-04-07,Orlando Magic,Chicago Bulls,113,98,/boxscores/202404070ORL.html,0,0,1
+2024,2024-04-07,Phoenix Suns,New Orleans Pelicans,105,113,/boxscores/202404070PHO.html,1,1,1
+2024,2024-04-07,Toronto Raptors,Washington Wizards,130,122,/boxscores/202404070TOR.html,1,1,1
+2024,2024-04-07,Milwaukee Bucks,New York Knicks,109,122,/boxscores/202404070MIL.html,0,0,1
+2024,2024-04-07,San Antonio Spurs,Philadelphia 76ers,126,133,/boxscores/202404070SAS.html,0,1,1
+2024,2024-04-07,Brooklyn Nets,Sacramento Kings,77,107,/boxscores/202404070BRK.html,1,1,1
+2024,2024-04-07,Golden State Warriors,Utah Jazz,118,110,/boxscores/202404070GSW.html,1,1,1
+2024,2024-04-07,Los Angeles Lakers,Minnesota Timberwolves,117,127,/boxscores/202404070LAL.html,1,1,1
+2024,2024-04-09,Charlotte Hornets,Dallas Mavericks,104,130,/boxscores/202404090CHO.html,1,0,1
+2024,2024-04-09,Philadelphia 76ers,Detroit Pistons,120,102,/boxscores/202404090PHI.html,1,1,1
+2024,2024-04-09,Toronto Raptors,Indiana Pacers,123,140,/boxscores/202404090TOR.html,1,1,1
+2024,2024-04-09,Atlanta Hawks,Miami Heat,111,117,/boxscores/202404090ATL.html,1,1,1
+2024,2024-04-09,Milwaukee Bucks,Boston Celtics,104,91,/boxscores/202404090MIL.html,1,1,1
+2024,2024-04-09,Chicago Bulls,New York Knicks,117,128,/boxscores/202404090CHI.html,0,0,1
+2024,2024-04-09,Houston Rockets,Orlando Magic,118,106,/boxscores/202404090HOU.html,1,1,1
+2024,2024-04-09,Memphis Grizzlies,San Antonio Spurs,87,102,/boxscores/202404090MEM.html,1,1,1
+2024,2024-04-09,Minnesota Timberwolves,Washington Wizards,130,121,/boxscores/202404090MIN.html,0,1,1
+2024,2024-04-09,Oklahoma City Thunder,Sacramento Kings,112,105,/boxscores/202404090OKC.html,0,0,1
+2024,2024-04-09,Utah Jazz,Denver Nuggets,95,111,/boxscores/202404090UTA.html,1,0,1
+2024,2024-04-09,Los Angeles Lakers,Golden State Warriors,120,134,/boxscores/202404090LAL.html,1,1,1
+2024,2024-04-09,Phoenix Suns,Los Angeles Clippers,92,105,/boxscores/202404090PHO.html,1,1,1
+2024,2024-04-09,Portland Trail Blazers,New Orleans Pelicans,100,110,/boxscores/202404090POR.html,1,0,1
+2024,2024-04-10,Cleveland Cavaliers,Memphis Grizzlies,110,98,/boxscores/202404100CLE.html,1,1,1
+2024,2024-04-10,Atlanta Hawks,Charlotte Hornets,114,115,/boxscores/202404100ATL.html,1,1,1
+2024,2024-04-10,Brooklyn Nets,Toronto Raptors,106,102,/boxscores/202404100BRK.html,1,1,1
+2024,2024-04-10,Miami Heat,Dallas Mavericks,92,111,/boxscores/202404100MIA.html,1,1,1
+2024,2024-04-10,Milwaukee Bucks,Orlando Magic,117,99,/boxscores/202404100MIL.html,1,0,1
+2024,2024-04-10,Oklahoma City Thunder,San Antonio Spurs,127,89,/boxscores/202404100OKC.html,1,1,1
+2024,2024-04-10,Denver Nuggets,Minnesota Timberwolves,116,107,/boxscores/202404100DEN.html,0,0,1
+2024,2024-04-10,Los Angeles Clippers,Phoenix Suns,108,124,/boxscores/202404100LAC.html,1,0,1
+2024,2024-04-11,Detroit Pistons,Chicago Bulls,105,127,/boxscores/202404110DET.html,1,0,1
+2024,2024-04-11,Boston Celtics,New York Knicks,109,118,/boxscores/202404110BOS.html,0,0,1
+2024,2024-04-11,Utah Jazz,Houston Rockets,124,121,/boxscores/202404110UTA.html,1,1,1
+2024,2024-04-11,Portland Trail Blazers,Golden State Warriors,92,100,/boxscores/202404110POR.html,1,1,1
+2024,2024-04-11,Sacramento Kings,New Orleans Pelicans,123,135,/boxscores/202404110SAC.html,1,1,1
+2024,2024-04-12,Philadelphia 76ers,Orlando Magic,125,113,/boxscores/202404120PHI.html,0,0,1
+2024,2024-04-12,Washington Wizards,Chicago Bulls,127,129,/boxscores/202404120WAS.html,1,1,1
+2024,2024-04-12,Boston Celtics,Charlotte Hornets,131,98,/boxscores/202404120BOS.html,1,1,1
+2024,2024-04-12,Cleveland Cavaliers,Indiana Pacers,129,120,/boxscores/202404120CLE.html,0,0,1
+2024,2024-04-12,New York Knicks,Brooklyn Nets,111,107,/boxscores/202404120NYK.html,1,1,1
+2024,2024-04-12,Memphis Grizzlies,Los Angeles Lakers,120,123,/boxscores/202404120MEM.html,1,1,1
+2024,2024-04-12,Miami Heat,Toronto Raptors,125,103,/boxscores/202404120MIA.html,0,1,1
+2024,2024-04-12,Minnesota Timberwolves,Atlanta Hawks,109,106,/boxscores/202404120MIN.html,0,0,1
+2024,2024-04-12,Oklahoma City Thunder,Milwaukee Bucks,125,107,/boxscores/202404120OKC.html,0,1,1
+2024,2024-04-12,San Antonio Spurs,Denver Nuggets,121,120,/boxscores/202404120SAS.html,1,1,1
+2024,2024-04-12,Dallas Mavericks,Detroit Pistons,89,107,/boxscores/202404120DAL.html,1,1,1
+2024,2024-04-12,Golden State Warriors,New Orleans Pelicans,109,114,/boxscores/202404120GSW.html,0,0,1
+2024,2024-04-12,Portland Trail Blazers,Houston Rockets,107,116,/boxscores/202404120POR.html,1,1,1
+2024,2024-04-12,Los Angeles Clippers,Utah Jazz,109,110,/boxscores/202404120LAC.html,1,1,1
+2024,2024-04-12,Sacramento Kings,Phoenix Suns,107,108,/boxscores/202404120SAC.html,0,0,1
+2024,2024-04-14,Boston Celtics,Washington Wizards,132,122,/boxscores/202404140BOS.html,1,1,1
+2024,2024-04-14,Cleveland Cavaliers,Charlotte Hornets,110,120,/boxscores/202404140CLE.html,1,1,1
+2024,2024-04-14,Indiana Pacers,Atlanta Hawks,157,115,/boxscores/202404140IND.html,1,1,1
+2024,2024-04-14,Miami Heat,Toronto Raptors,118,103,/boxscores/202404140MIA.html,1,1,1
+2024,2024-04-14,New York Knicks,Chicago Bulls,120,119,/boxscores/202404140NYK.html,1,1,1
+2024,2024-04-14,Orlando Magic,Milwaukee Bucks,113,88,/boxscores/202404140ORL.html,0,1,1
+2024,2024-04-14,Philadelphia 76ers,Brooklyn Nets,107,86,/boxscores/202404140PHI.html,1,1,1
+2024,2024-04-14,Golden State Warriors,Utah Jazz,123,116,/boxscores/202404140GSW.html,1,1,1
+2024,2024-04-14,Los Angeles Clippers,Houston Rockets,105,116,/boxscores/202404140LAC.html,1,1,1
+2024,2024-04-14,Memphis Grizzlies,Denver Nuggets,111,126,/boxscores/202404140MEM.html,1,0,1
+2024,2024-04-14,Minnesota Timberwolves,Phoenix Suns,106,125,/boxscores/202404140MIN.html,0,0,1
+2024,2024-04-14,New Orleans Pelicans,Los Angeles Lakers,108,124,/boxscores/202404140NOP.html,1,1,1
+2024,2024-04-14,Oklahoma City Thunder,Dallas Mavericks,135,86,/boxscores/202404140OKC.html,0,1,1
+2024,2024-04-14,Sacramento Kings,Portland Trail Blazers,121,82,/boxscores/202404140SAC.html,0,1,1
+2024,2024-04-14,San Antonio Spurs,Detroit Pistons,123,95,/boxscores/202404140SAS.html,1,1,1
+2024,2024-04-16,New Orleans Pelicans,Los Angeles Lakers,106,110,/boxscores/202404160NOP.html,0,0,1
+2024,2024-04-16,Sacramento Kings,Golden State Warriors,118,94,/boxscores/202404160SAC.html,0,0,1
+2024,2024-04-17,Philadelphia 76ers,Miami Heat,105,104,/boxscores/202404170PHI.html,0,0,1
+2024,2024-04-17,Chicago Bulls,Atlanta Hawks,131,116,/boxscores/202404170CHI.html,0,0,1
+2024,2024-04-19,Miami Heat,Chicago Bulls,112,91,/boxscores/202404190MIA.html,1,1,1
+2024,2024-04-19,New Orleans Pelicans,Sacramento Kings,105,98,/boxscores/202404190NOP.html,1,0,1
+2024,2024-04-20,Cleveland Cavaliers,Orlando Magic,97,83,/boxscores/202404200CLE.html,1,1,1
+2024,2024-04-20,Minnesota Timberwolves,Phoenix Suns,120,95,/boxscores/202404200MIN.html,0,0,1
+2024,2024-04-20,New York Knicks,Philadelphia 76ers,111,104,/boxscores/202404200NYK.html,1,1,1
+2024,2024-04-20,Denver Nuggets,Los Angeles Lakers,114,103,/boxscores/202404200DEN.html,0,0,1
+2024,2024-04-21,Boston Celtics,Miami Heat,114,94,/boxscores/202404210BOS.html,0,1,1
+2024,2024-04-21,Los Angeles Clippers,Dallas Mavericks,109,97,/boxscores/202404210LAC.html,1,0,1
+2024,2024-04-21,Milwaukee Bucks,Indiana Pacers,109,94,/boxscores/202404210MIL.html,1,0,1
+2024,2024-04-21,Oklahoma City Thunder,New Orleans Pelicans,94,92,/boxscores/202404210OKC.html,0,1,1
+2024,2024-04-22,Cleveland Cavaliers,Orlando Magic,96,86,/boxscores/202404220CLE.html,0,0,1
+2024,2024-04-22,New York Knicks,Philadelphia 76ers,104,101,/boxscores/202404220NYK.html,1,1,1
+2024,2024-04-22,Denver Nuggets,Los Angeles Lakers,101,99,/boxscores/202404220DEN.html,0,0,1
+2024,2024-04-23,Minnesota Timberwolves,Phoenix Suns,105,93,/boxscores/202404230MIN.html,0,0,1
+2024,2024-04-23,Milwaukee Bucks,Indiana Pacers,108,125,/boxscores/202404230MIL.html,1,1,1
+2024,2024-04-23,Los Angeles Clippers,Dallas Mavericks,93,96,/boxscores/202404230LAC.html,1,1,1
+2024,2024-04-24,Boston Celtics,Miami Heat,101,111,/boxscores/202404240BOS.html,0,1,1
+2024,2024-04-24,Oklahoma City Thunder,New Orleans Pelicans,124,92,/boxscores/202404240OKC.html,1,1,1
+2024,2024-04-25,Orlando Magic,Cleveland Cavaliers,121,83,/boxscores/202404250ORL.html,1,1,1
+2024,2024-04-25,Philadelphia 76ers,New York Knicks,125,114,/boxscores/202404250PHI.html,0,0,1
+2024,2024-04-25,Los Angeles Lakers,Denver Nuggets,105,112,/boxscores/202404250LAL.html,0,0,1
+2024,2024-04-26,Indiana Pacers,Milwaukee Bucks,121,118,/boxscores/202404260IND.html,1,1,1
+2024,2024-04-26,Dallas Mavericks,Los Angeles Clippers,101,90,/boxscores/202404260DAL.html,1,1,1
+2024,2024-04-26,Phoenix Suns,Minnesota Timberwolves,109,126,/boxscores/202404260PHO.html,0,0,1
+2024,2024-04-27,Orlando Magic,Cleveland Cavaliers,112,89,/boxscores/202404270ORL.html,0,0,1
+2024,2024-04-27,New Orleans Pelicans,Oklahoma City Thunder,85,106,/boxscores/202404270NOP.html,1,0,1
+2024,2024-04-27,Miami Heat,Boston Celtics,84,104,/boxscores/202404270MIA.html,1,1,1
+2024,2024-04-27,Los Angeles Lakers,Denver Nuggets,119,108,/boxscores/202404270LAL.html,0,0,1
+2024,2024-04-28,Philadelphia 76ers,New York Knicks,92,97,/boxscores/202404280PHI.html,0,0,1
+2024,2024-04-28,Dallas Mavericks,Los Angeles Clippers,111,116,/boxscores/202404280DAL.html,0,1,1
+2024,2024-04-28,Indiana Pacers,Milwaukee Bucks,126,113,/boxscores/202404280IND.html,0,1,1
+2024,2024-04-28,Phoenix Suns,Minnesota Timberwolves,116,122,/boxscores/202404280PHO.html,1,1,1
+2024,2024-04-29,Miami Heat,Boston Celtics,88,102,/boxscores/202404290MIA.html,1,1,1
+2024,2024-04-29,New Orleans Pelicans,Oklahoma City Thunder,89,97,/boxscores/202404290NOP.html,1,0,1
+2024,2024-04-29,Denver Nuggets,Los Angeles Lakers,108,106,/boxscores/202404290DEN.html,0,0,1
+2024,2024-04-30,New York Knicks,Philadelphia 76ers,106,112,/boxscores/202404300NYK.html,0,0,1
+2024,2024-04-30,Cleveland Cavaliers,Orlando Magic,104,103,/boxscores/202404300CLE.html,1,1,1
+2024,2024-04-30,Milwaukee Bucks,Indiana Pacers,115,92,/boxscores/202404300MIL.html,1,0,1
