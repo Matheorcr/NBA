@@ -131,7 +131,6 @@ if "scaler" not in st.session_state:
 if "df" not in st.session_state:
     st.session_state.df = None
 
-# Chargement une seule fois
 with st.spinner("⏳ Chargement du système..."):
     try:
         if st.session_state.model is None:
@@ -185,7 +184,6 @@ game_date = st.date_input("Sélectionne la date", datetime.now() + timedelta(day
 
 st.markdown("---")
 
-# === SOLUTION 3: Debug + Prédiction avec logs ===
 if st.button("🔮 Prédire", type="primary", use_container_width=True):
     if home_team == away_team:
         st.error("❌ Équipes différentes requises!")
@@ -282,7 +280,7 @@ if st.button("🔮 Prédire", type="primary", use_container_width=True):
             
             scaled_data = scaler.transform(raw_data)
             
-            # === SOLUTION 4: Prédiction avec appel tenseur direct ===
+            # Étape 5: Prédiction
             status_text.info("🧠 Prédiction avec le modèle...")
             progress_bar.progress(90)
             
@@ -353,7 +351,7 @@ if st.button("🔮 Prédire", type="primary", use_container_width=True):
                 st.metric(f"{away_team}", f"{1-prob_home_win:.1%}")
                 st.progress(1 - prob_home_win)
 
-            # --- Infos supplémentaires ---
+            # Infos supplémentaires
             st.markdown("---")
             st.markdown("## 🥊 Head-to-Head (avant cette date)")
 
