@@ -5,11 +5,13 @@ from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
 from webdriver_manager.chrome import ChromeDriverManager
+import random
 
 # --- CONFIGURATION ---
 
-# On prend large : de la saison 2019-2020 à 2024-2025
-SEASONS = [2020, 2021, 2022, 2023, 2024, 2025]
+# SCRAPING INCRÉMENTAL : Seulement les saisons manquantes
+[2020, 2021, 2022, 2023, 2024, 2025, 2026]
+SEASONS = [2020, 2021, 2022, 2023, 2024, 2025, 2026]
 
 # Tous les mois possibles (BBRef gère les mois vides sans erreur)
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june", "july", "august"]
@@ -21,6 +23,7 @@ BASE_URL = "https://www.basketball-reference.com"
 def setup_driver():
     chrome_options = Options()
     chrome_options.add_argument("--disable-blink-features=AutomationControlled")
+    chrome_options.add_argument("--user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36")
     # Tu peux décommenter la ligne suivante pour ne pas voir la fenêtre (Headless)
     # chrome_options.add_argument("--headless") 
     
@@ -35,7 +38,7 @@ def scrape_full_schedule():
     all_matches = []
     
     try:
-        print("🚀 Démarrage du scraping massif (Historique 2020-2025)...")
+        print(f"🚀 Démarrage du scraping pour les saisons : {SEASONS}...")
         
         for season in SEASONS:
             print(f"\n📚 Traitement de la Saison {season}...")
@@ -44,31 +47,40 @@ def scrape_full_schedule():
                 url = BASE_URL + f"/leagues/NBA_{season}_games-{month}.html"
                 
                 try:
-                    driver.get(url)
-                    # Petite pause pour ne pas brusquer le serveur
-                    # time.sleep(1) 
-                    
-                    soup = BeautifulSoup(driver.page_source, 'html.parser')
-                    table = soup.find("table", id="schedule")
-                    
-                    if not table:
-                        # Ce n'est pas grave, ça veut dire qu'il n'y a pas de matchs ce mois-là (ex: Août)
+                    success = False
+                    for attempt in range(4):
+                        time.sleep(random.uniform(1.5, 3.5))
+                        driver.get(url)
+                        time.sleep(2)
+                        soup = BeautifulSoup(driver.page_source, 'html.parser')
+                        if "too many requests" in soup.get_text(strip=True).lower():
+                            wait = 5 * (attempt + 1)
+                            print(f"   🔄 429 sur {month} {season}, retry dans {wait}s...")
+                            time.sleep(wait)
+                            continue
+
+                        table = soup.find("table", id="schedule")
+                        if not table:
+                            print(f"   ⚪ {month.capitalize()} : Aucune table trouvée")
+                            break
+
+                        success = True
+                        break
+
+                    if not success:
+                        print(f"   ❌ Abandon sur {month} {season} (trop de 429)")
                         continue
                     
                     rows = table.find("tbody").find_all("tr")
                     print(f"   📅 {month.capitalize()} : {len(rows)} lignes trouvées.", end="\r")
                     
                     for row in rows:
-                        # Ignorer les headers répétés
                         if row.get("class") and "thead" in row.get("class"): continue
                         
                         cols = row.find_all(["th", "td"])
                         
-                        # Vérif structure
                         if len(cols) < 7: continue
-                        
-                        # Vérif match joué (Scores présents)
-                        # Indices BBRef : Date(0), Time(1), Vis(2), VisPts(3), Home(4), HomePts(5), Box(6)
+
                         if not cols[3].text or not cols[5].text: 
                             continue 
                         
@@ -78,7 +90,6 @@ def scrape_full_schedule():
                         home_team = cols[4].text
                         home_pts = cols[5].text
                         
-                        # Récup lien Box Score
                         box_col = cols[6]
                         link_tag = box_col.find("a")
                         box_link = link_tag['href'] if link_tag else None
@@ -91,7 +102,6 @@ def scrape_full_schedule():
                             "home_pts": home_pts,
                             "away_pts": visitor_pts,
                             "box_link": box_link,
-                            # On met 0 par défaut pour l'instant, on remplira avec le script de correction
                             "home_star_missing": 0,
                             "away_star_missing": 0
                         })
@@ -106,16 +116,31 @@ def scrape_full_schedule():
     return pd.DataFrame(all_matches)
 
 if __name__ == "__main__":
-    df = scrape_full_schedule()
+    df_new = scrape_full_schedule()
     
-    if not df.empty:
-        # Nettoyage basique
-        df["date"] = pd.to_datetime(df["date"])
+    if not df_new.empty:
+        df_new["date"] = pd.to_datetime(df_new["date"])
         
         filename = "nba_games_selenium.csv"
-        df.to_csv(filename, index=False)
         
-        print(f"\n\n🎉 TERMINE ! {len(df)} matchs récupérés.")
+        try:
+            df_old = pd.read_csv(filename)
+            df_old["date"] = pd.to_datetime(df_old["date"])
+            
+            df_combined = pd.concat([df_old, df_new], ignore_index=True)
+            df_combined = df_combined.drop_duplicates(subset=["date", "home_team", "away_team"], keep="last")
+            df_combined = df_combined.sort_values("date").reset_index(drop=True)
+            
+            print(f"\n📊 Ancien fichier : {len(df_old)} matchs")
+            print(f"📊 Nouvellement scrappés : {len(df_new)} matchs")
+            print(f"📊 Total après fusion : {len(df_combined)} matchs")
+            
+            df_combined.to_csv(filename, index=False)
+            
+        except FileNotFoundError:
+            df_new.to_csv(filename, index=False)
+            print(f"\n\n🎉 TERMINE ! {len(df_new)} matchs récupérés.")
+        
         print(f"Fichier sauvegardé : {filename}")
         print("➡️  PROCHAINE ÉTAPE : Lance 'fix_stars_final.py' pour détecter les blessures.")
     else:

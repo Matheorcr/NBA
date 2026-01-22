@@ -2,17 +2,11 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import joblib
-from tensorflow.keras.models import load_model
 from datetime import datetime, timedelta
 import warnings
 import os
 import base64
 from pathlib import Path
-
-
-# FORCER CPU (évite les problèmes GPU/TensorFlow)
-os.environ['CUDA_VISIBLE_DEVICES'] = ''
-os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'  
 
 warnings.filterwarnings('ignore')
 
@@ -118,26 +112,18 @@ def display_logo_html(logo_path: str, size: int = 120):
 
 # --- PATHS ---
 DATASET_PATH = "nba_complete_dataset.csv"
-MODEL_PATH = "nba_deep_model.keras"
-SCALER_PATH = "nba_scaler.pkl"
-
-st.title("🏀 NBA Predictions")
+MODEL_PATH = "nba_model_xgboost.pkl"
 
 
 if "model" not in st.session_state:
     st.session_state.model = None
-if "scaler" not in st.session_state:
-    st.session_state.scaler = None
 if "df" not in st.session_state:
     st.session_state.df = None
 
 with st.spinner("⏳ Chargement du système..."):
     try:
         if st.session_state.model is None:
-            st.session_state.model = load_model(MODEL_PATH)
-        
-        if st.session_state.scaler is None:
-            st.session_state.scaler = joblib.load(SCALER_PATH)
+            st.session_state.model = joblib.load(MODEL_PATH)
         
         if st.session_state.df is None:
             df = pd.read_csv(DATASET_PATH)
@@ -146,7 +132,6 @@ with st.spinner("⏳ Chargement du système..."):
             st.session_state.df = df
         
         model = st.session_state.model
-        scaler = st.session_state.scaler
         df = st.session_state.df
         teams = sorted(list(set(df["home_team"].unique()).union(set(df["away_team"].unique()))))
         
@@ -274,21 +259,11 @@ if st.button("🔮 Prédire", type="primary", use_container_width=True):
                 "away_star_missing": int(away_star)
             }])
             
-            # Étape 4: Normaliser
-            status_text.info("📈 Normalisation...")
-            progress_bar.progress(75)
-            
-            scaled_data = scaler.transform(raw_data)
-            
-            # Étape 5: Prédiction
-            status_text.info("🧠 Prédiction avec le modèle...")
+            # Étape 4: Prédiction avec XGBoost
+            status_text.info("🧠 Prédiction avec XGBoost...")
             progress_bar.progress(90)
             
-            import tensorflow as tf
-            
-            # Au lieu de model.predict(), utiliser l'appel tenseur direct qui est plus rapide
-            scaled_tensor = tf.convert_to_tensor(scaled_data, dtype=tf.float32)
-            prob_home_win = float(model(scaled_tensor, training=False).numpy()[0][0])
+            prob_home_win = float(model.predict_proba(raw_data)[0][1])
             
             # Résultats
             progress_bar.progress(100)

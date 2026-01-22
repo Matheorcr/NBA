@@ -3,8 +3,8 @@ import numpy as np
 from collections import defaultdict, deque
 
 # --- CONFIGURATION ---
-INPUT_PATH = "nba_games_progress.csv"       # Ton fichier corrigé
-OUTPUT_PATH = "nba_final_dataset.csv"       # Le fichier prêt pour le ML
+INPUT_PATH = "nba_games_progress.csv"       
+OUTPUT_PATH = "nba_final_dataset.csv"       
 
 def calculate_elo(rating_a, rating_b, score_a, score_b, k_factor=20):
     """Calcule le nouveau score Elo après un match."""
@@ -33,7 +33,7 @@ def build_features(df):
 
     features_list = []
 
-    # 3. Boucle Temporelle (On ne regarde que le PASSÉ)
+    # 3. Boucle Temporelle
     for idx, row in df.iterrows():
         home = row["home_team"]
         away = row["away_team"]
@@ -125,8 +125,6 @@ if __name__ == "__main__":
         df_raw = pd.read_csv(INPUT_PATH)
         df_final = build_features(df_raw)
         
-        # On supprime les 100 premiers matchs de la saison (Elo pas encore stabilisé)
-        # df_final = df_final.iloc[100:] 
         
         df_final.to_csv(OUTPUT_PATH, index=False)
         print(f"\n✅ Terminé ! Fichier final : {OUTPUT_PATH}")

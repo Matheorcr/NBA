@@ -1,9 +1,12 @@
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
+from sklearn.model_selection import RandomizedSearchCV
+from sklearn.metrics import (
+    accuracy_score, confusion_matrix, classification_report,
+    log_loss, brier_score_loss, roc_auc_score, roc_curve
+)
+import matplotlib.pyplot as plt
 
 # --- CONFIGURATION ---
 INPUT_FILE = "nba_complete_dataset.csv"
@@ -31,13 +34,10 @@ def train_final_model():
     target = "target_home_win"
 
     # --- STRATÉGIE DE TEST ---
-    # On garde la dernière saison complète (2024) et 2025 pour le test
-    # Entraînement : 2020, 2021, 2022, 2023
-    # Test : 2024, 2025
     
-    # Masque pour séparer
-    train_mask = df["season"] < 2024
-    test_mask = df["season"] >= 2024
+    test_start_season = 2025  
+    train_mask = df["season"] < test_start_season
+    test_mask = df["season"] >= test_start_season
     
     X_train = df[train_mask][features]
     y_train = df[train_mask][target]
@@ -45,39 +45,122 @@ def train_final_model():
     X_test = df[test_mask][features]
     y_test = df[test_mask][target]
     
-    print(f"📉 Train set (2020-2023) : {len(X_train)} matchs")
-    print(f"📈 Test set (2024-2025)  : {len(X_test)} matchs")
+    print(f"📉 Train set (2020-2024) : {len(X_train)} matchs")
+    print(f"📈 Test set (2025)  : {len(X_test)} matchs")
+    
+    # Baseline pour comparaison
+    baseline_acc = y_test.value_counts(normalize=True).max()
+    print(f"📊 Baseline (classe majoritaire) : {baseline_acc:.2%}")
 
-    # --- ENTRAÎNEMENT ---
-    print("\n🌲 Entraînement du Random Forest...")
-    # On augmente un peu la profondeur car on a plus de données
-    model = RandomForestClassifier(n_estimators=200, max_depth=7, random_state=42)
-    model.fit(X_train, y_train)
+    # --- HYPERPARAMETER SEARCH ---
+    print("\n🔍 Recherche d'hyperparamètres (RandomizedSearchCV)...")
+    
+    param_distributions = {
+        'n_estimators': [100, 150, 200, 250],
+        'max_depth': [5, 7, 9, 11, None],
+        'min_samples_split': [2, 5, 10],
+        'min_samples_leaf': [1, 2, 4],
+        'max_features': ['sqrt', 'log2', None],
+        'class_weight': [None, 'balanced']
+    }
+    
+    rf_base = RandomForestClassifier(random_state=42)
+    
+    random_search = RandomizedSearchCV(
+        rf_base,
+        param_distributions,
+        n_iter=30,  # 30 combinaisons testées
+        cv=3,       # Validation croisée 3-fold sur le train
+        scoring='neg_log_loss',  # Optimise le log loss
+        random_state=42,
+        n_jobs=-1,
+        verbose=1
+    )
+    
+    random_search.fit(X_train, y_train)
+    
+    print(f"\n✅ Meilleurs hyperparamètres trouvés :")
+    for param, value in random_search.best_params_.items():
+        print(f"   {param}: {value}")
+    
+    model = random_search.best_estimator_
     
     # --- ÉVALUATION ---
     y_pred = model.predict(X_test)
+    y_pred_proba = model.predict_proba(X_test)[:, 1]  # Probabilités pour la classe 1
+    
     acc = accuracy_score(y_test, y_pred)
     
-    print(f"\n🏆 ACCURACY FINALE : {acc:.2%}")
-    print("-" * 30)
+    print(f"\n{'='*50}")
+    print(f"🏆 RÉSULTATS FINAUX")
+    print(f"{'='*50}")
+    print(f"✓ Accuracy            : {acc:.2%}")
+    print(f"✓ Baseline            : {baseline_acc:.2%}")
+    print(f"✓ Gain vs baseline    : +{(acc - baseline_acc)*100:.1f} points")
+    
+    # Métriques probabilistes
+    try:
+        logloss = log_loss(y_test, y_pred_proba)
+        brier = brier_score_loss(y_test, y_pred_proba)
+        roc_auc = roc_auc_score(y_test, y_pred_proba)
+        
+        print(f"\n📈 Métriques probabilistes :")
+        print(f"   Log Loss          : {logloss:.4f} (plus faible = mieux)")
+        print(f"   Brier Score       : {brier:.4f} (plus faible = mieux)")
+        print(f"   ROC-AUC           : {roc_auc:.4f} (plus haut = mieux)")
+    except Exception as e:
+        print(f"⚠️  Erreur calcul métriques : {e}")
+    
+    print(f"\n{'-'*50}")
     
     # --- ANALYSE DES ERREURS ---
     cm = confusion_matrix(y_test, y_pred)
-    print("Matrice de Confusion :")
-    print(cm)
+    print("\n📊 Matrice de Confusion :")
+    print("                Prédit: Away Win  |  Prédit: Home Win")
+    print(f"Réel: Away Win     {cm[0,0]:>6}         |     {cm[0,1]:>6}")
+    print(f"Réel: Home Win     {cm[1,0]:>6}         |     {cm[1,1]:>6}")
+    
+    print("\n📋 Rapport de classification :")
+    print(classification_report(y_test, y_pred, target_names=['Away Win', 'Home Win']))
     
     # Feature Importance
     importances = model.feature_importances_
     indices = np.argsort(importances)[::-1]
     
-    print("\n🔑 Top 5 Facteurs Décisifs :")
-    for f in range(5):
-        print(f"  {f+1}. {features[indices[f]]} ({importances[indices[f]]:.4f})")
-
-    # --- SAUVEGARDE DU MODÈLE (Optionnel) ---
-    # import joblib
-    # joblib.dump(model, "nba_model_v1.pkl")
-    # print("\n💾 Modèle sauvegardé sous 'nba_model_v1.pkl'")
+    print("\n🔑 Top Features par Importance :")
+    for f in range(len(features)):
+        print(f"  {f+1:2d}. {features[indices[f]]:25s} ({importances[indices[f]]:.4f})")
+    
+    # --- VISUALISATIONS ---
+    fig, axes = plt.subplots(1, 2, figsize=(14, 5))
+    
+    # 1. Feature Importance
+    axes[0].barh(range(len(features)), importances[indices][::-1])
+    axes[0].set_yticks(range(len(features)))
+    axes[0].set_yticklabels([features[i] for i in indices[::-1]])
+    axes[0].set_xlabel('Importance')
+    axes[0].set_title('Feature Importance')
+    axes[0].grid(axis='x', alpha=0.3)
+    
+    # 2. Courbe ROC
+    fpr, tpr, _ = roc_curve(y_test, y_pred_proba)
+    axes[1].plot(fpr, tpr, linewidth=2, label=f'ROC (AUC = {roc_auc:.3f})')
+    axes[1].plot([0, 1], [0, 1], 'k--', linewidth=1, label='Hasard')
+    axes[1].set_xlabel('Taux de Faux Positifs')
+    axes[1].set_ylabel('Taux de Vrais Positifs')
+    axes[1].set_title('Courbe ROC')
+    axes[1].legend()
+    axes[1].grid(alpha=0.3)
+    
+    plt.tight_layout()
+    plt.savefig('model_evaluation.png', dpi=150, bbox_inches='tight')
+    print("\n💾 Graphiques sauvegardés dans 'model_evaluation.png'")
+    
+    # --- SAUVEGARDE DU MODÈLE ---
+    import joblib
+    joblib.dump(model, "nba_model_optimized.pkl")
+    print("💾 Modèle optimisé sauvegardé sous 'nba_model_optimized.pkl'")
+    print(f"\n{'='*50}\n")
 
 if __name__ == "__main__":
     train_final_model()

@@ -27,9 +27,9 @@ def train_neural_network():
     ]
     target = "target_home_win"
 
-    # 2. Séparation Train (2020-2023) / Test (2024-2025)
-    train_mask = df["season"] < 2024
-    test_mask = df["season"] >= 2024
+    test_start_season = 2025  
+    train_mask = df["season"] < test_start_season
+    test_mask = df["season"] >= test_start_season
     
     X_train = df[train_mask][features]
     y_train = df[train_mask][target]

@@ -1,0 +1,11 @@
+🚀 Démarrage du scraping pour les saisons : [2025, 2026]...
+
+📚 Traitement de la Saison 2025...
+   📅 December : 201 lignes trouvées.   📅 January : 238 lignes trouvées.   📅 February : 184 lignes trouvées.   📅 March : 249 lignes trouvées.   📅 April : 156 lignes trouvées.   📅 May : 40 lignes trouvées.   📅 June : 7 lignes trouvées.
+📚 Traitement de la Saison 2026...
+   📅 October : 83 lignes trouvées.
+📊 Ancien fichier : 4388 matchs
+📊 Nouvellement scrappés : 1108 matchs
+📊 Total après fusion : 4475 matchs
+Fichier sauvegardé : nba_games_selenium.csv
+➡️  PROCHAINE ÉTAPE : Lance 'fix_stars_final.py' pour détecter les blessures.

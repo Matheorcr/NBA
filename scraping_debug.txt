@@ -1,0 +1,32 @@
+🚀 Démarrage du scraping pour les saisons : [2025, 2026]...
+
+📚 Traitement de la Saison 2025...
+   ⚪ October : Aucune table trouvée
+   ⚪ November : Aucune table trouvée
+   📅 December : 201 lignes trouvées.   ⚪ January : Aucune table trouvée
+   ⚪ February : Aucune table trouvée
+   ⚪ March : Aucune table trouvée
+   ⚪ April : Aucune table trouvée
+   ⚪ May : Aucune table trouvée
+   ⚪ June : Aucune table trouvée
+   ⚪ July : Aucune table trouvée
+   ⚪ August : Aucune table trouvée
+
+📚 Traitement de la Saison 2026...
+   ⚪ October : Aucune table trouvée
+   ⚪ November : Aucune table trouvée
+   ⚪ December : Aucune table trouvée
+   ⚪ January : Aucune table trouvée
+   ⚪ February : Aucune table trouvée
+   ⚪ March : Aucune table trouvée
+   ⚪ April : Aucune table trouvée
+   ⚪ May : Aucune table trouvée
+   ⚪ June : Aucune table trouvée
+   ⚪ July : Aucune table trouvée
+   ⚪ August : Aucune table trouvée
+
+📊 Ancien fichier : 4475 matchs
+📊 Nouvellement scrappés : 192 matchs
+📊 Total après fusion : 4475 matchs
+Fichier sauvegardé : nba_games_selenium.csv
+➡️  PROCHAINE ÉTAPE : Lance 'fix_stars_final.py' pour détecter les blessures.

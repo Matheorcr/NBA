@@ -1,0 +1,7 @@
+/Users/matheoricher/Desktop/M2 S1/ws/projet/.venv/lib/python3.12/site-packages/keras/src/export/tf2onnx_lib.py:8: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "object"):
+🧠 Initialisation du Réseau de Neurones Profond (Deep Learning)...
+📉 Train set : 6235 | 📈 Test set : 1963
+
+🏋️ Entraînement en cours...
+Epoch 1/50
