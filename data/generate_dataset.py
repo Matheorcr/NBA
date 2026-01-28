@@ -1,10 +1,13 @@
 import pandas as pd
 import numpy as np
 from collections import defaultdict, deque
+from pathlib import Path
 
 # --- CONFIGURATION ---
-INPUT_PATH = "nba_games_progress.csv"       
-OUTPUT_PATH = "nba_final_dataset.csv"       
+# Chemins relatifs au répertoire du projet (racine)
+PROJECT_ROOT = Path(__file__).parent.parent
+INPUT_PATH = PROJECT_ROOT / "nba_games_final_progress.csv"
+OUTPUT_PATH = PROJECT_ROOT / "nba_complete_dataset.csv"
 
 def calculate_elo(rating_a, rating_b, score_a, score_b, k_factor=20):
     """Calcule le nouveau score Elo après un match."""
@@ -13,7 +16,7 @@ def calculate_elo(rating_a, rating_b, score_a, score_b, k_factor=20):
     return rating_a + k_factor * (actual_a - expected_a)
 
 def build_features(df):
-    print("🚀 Transformation des données pour le Machine Learning...")
+    print("🚀 Transformation des données (Elo, Rest, Streaks)...")
     
     # 1. Préparation
     df["date"] = pd.to_datetime(df["date"])
@@ -21,20 +24,24 @@ def build_features(df):
     df["home_win"] = (df["home_pts"] > df["away_pts"]).astype(int)
 
     # 2. Initialisation des historiques
+    # On garde l'état en mémoire d'une saison à l'autre (l'Elo se conserve !)
     team_stats = defaultdict(lambda: {
         "games_played": 0,
         "wins": 0,
         "last_game_date": None,
         "streak": 0,
-        "elo": 1500,
+        "elo": 1500, # Chaque équipe commence à 1500 en 2020
         "recent_pts_scored": deque(maxlen=5),
         "recent_pts_allowed": deque(maxlen=5)
     })
 
     features_list = []
 
-    # 3. Boucle Temporelle
+    # 3. Boucle Temporelle (2020 -> 2025)
+    total = len(df)
     for idx, row in df.iterrows():
+        if idx % 1000 == 0: print(f"   Traitement match {idx}/{total}...", end="\r")
+
         home = row["home_team"]
         away = row["away_team"]
         date = row["date"]
@@ -44,8 +51,9 @@ def build_features(df):
 
         # Calcul du repos (jours)
         def get_days_rest(last_date):
-            if last_date is None: return 7
-            return (date - last_date).days
+            if last_date is None: return 7 # Repos max si premier match
+            delta = (date - last_date).days
+            return delta if delta > 0 else 7 # Sécurité si données bizarres
 
         home_rest = get_days_rest(stats_home["last_game_date"])
         away_rest = get_days_rest(stats_away["last_game_date"])
@@ -80,7 +88,7 @@ def build_features(df):
             "away_last5_pts": get_avg(stats_away["recent_pts_scored"]),
             "away_last5_allowed": get_avg(stats_away["recent_pts_allowed"]),
             
-            # Effectif (La feature clé que tu viens de récupérer !)
+            # Effectif (Ta feature clé !)
             "home_star_missing": row["home_star_missing"],
             "away_star_missing": row["away_star_missing"],
             
@@ -125,11 +133,9 @@ if __name__ == "__main__":
         df_raw = pd.read_csv(INPUT_PATH)
         df_final = build_features(df_raw)
         
-        
         df_final.to_csv(OUTPUT_PATH, index=False)
         print(f"\n✅ Terminé ! Fichier final : {OUTPUT_PATH}")
         print(f"Dimensions : {df_final.shape}")
-        print(df_final.head())
         
     except Exception as e:
         print(f"Erreur : {e}")

@@ -1,9 +1,12 @@
 import pandas as pd
 from collections import defaultdict, deque
 from datetime import timedelta
+from pathlib import Path
 
-INPUT_PATH = "nba_games_raw.csv"
-OUTPUT_PATH = "nba_games_features.csv"
+# Chemins relatifs au répertoire du projet
+PROJECT_ROOT = Path(__file__).parent.parent
+INPUT_PATH = PROJECT_ROOT / "nba_games_raw.csv"
+OUTPUT_PATH = PROJECT_ROOT / "nba_games_features.csv"
 
 
 def build_features(df):

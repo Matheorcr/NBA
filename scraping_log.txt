@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/matheoricher/Desktop/M2 S1/ws/projet/data_nbav2.py", line 10, in <module>
-    t
-NameError: name 't' is not defined

@@ -18,8 +18,7 @@ def train_final_model():
     except FileNotFoundError:
         print(f"❌ Erreur : Fichier {INPUT_FILE} introuvable. Lance generate_dataset.py d'abord !")
         return
-
-    # Tri temporel strict
+    
     df["date"] = pd.to_datetime(df["date"])
     df = df.sort_values("date")
 
@@ -47,8 +46,6 @@ def train_final_model():
     
     print(f"📉 Train set (2020-2024) : {len(X_train)} matchs")
     print(f"📈 Test set (2025)  : {len(X_test)} matchs")
-    
-    # Baseline pour comparaison
     baseline_acc = y_test.value_counts(normalize=True).max()
     print(f"📊 Baseline (classe majoritaire) : {baseline_acc:.2%}")
 
@@ -87,7 +84,7 @@ def train_final_model():
     
     # --- ÉVALUATION ---
     y_pred = model.predict(X_test)
-    y_pred_proba = model.predict_proba(X_test)[:, 1]  # Probabilités pour la classe 1
+    y_pred_proba = model.predict_proba(X_test)[:, 1]
     
     acc = accuracy_score(y_test, y_pred)
     

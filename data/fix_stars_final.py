@@ -2,14 +2,16 @@ import pandas as pd
 import time
 import random
 import os
+from pathlib import Path
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from bs4 import BeautifulSoup
 from config_stars import get_star_player 
 
 # --- CONFIGURATION ---
-SOURCE_FILE = "nba_games_selenium.csv"       
-WORK_FILE = "nba_games_final_progress.csv"   
+PROJECT_ROOT = Path(__file__).parent.parent
+SOURCE_FILE = PROJECT_ROOT / "nba_games_selenium.csv"       
+WORK_FILE = PROJECT_ROOT / "nba_games_final_progress.csv"   
 BASE_URL = "https://www.basketball-reference.com"
 
 def setup_driver():

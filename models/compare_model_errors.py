@@ -1,13 +1,15 @@
 import pandas as pd
 import numpy as np
 import joblib
+from pathlib import Path
 from sklearn.metrics import accuracy_score
 
 # --- CONFIGURATION ---
-INPUT_FILE = "nba_complete_dataset.csv"
-MODEL_LINEAR = "nba_model_linear.pkl"
-MODEL_RF = "nba_model_optimized.pkl"
-MODEL_XGB = "nba_model_xgboost.pkl"
+PROJECT_ROOT = Path(__file__).parent.parent
+INPUT_FILE = PROJECT_ROOT / "nba_complete_dataset.csv"
+MODEL_LINEAR = PROJECT_ROOT / "nba_model_linear.pkl"
+MODEL_RF = PROJECT_ROOT / "nba_model_optimized.pkl"
+MODEL_XGB = PROJECT_ROOT / "nba_model_xgboost.pkl"
 
 FEATURES = [
     "home_rest", "away_rest", "home_is_b2b", "away_is_b2b",
@@ -165,7 +167,6 @@ def compare_errors():
     if len(models) >= 2:
         print("\n" + "-"*60)
         for name in models.keys():
-            # Seul ce modèle se trompe
             only_this_wrong = (df_test[f'{name}_error'] == 1)
             for other_name in models.keys():
                 if other_name != name:
@@ -182,13 +183,13 @@ def compare_errors():
                     print(f"   Vainqueur réel: {winner} | {name} prédit: {pred_label} (proba: {row[f'{name}_proba']:.2%})")
                     print()
     
-    # Sauvegarde des résultats
     output_cols = ['date', 'home_team', 'away_team', 'season', 'true_label'] + \
                   [f'{name}_pred' for name in models.keys()] + \
                   [f'{name}_proba' for name in models.keys()] + \
                   [f'{name}_error' for name in models.keys()]
     
-    df_test[output_cols].to_csv('model_errors_comparison.csv', index=False)
+    output_path = PROJECT_ROOT / 'model_errors_comparison.csv'
+    df_test[output_cols].to_csv(output_path, index=False)
     print(f"\n💾 Résultats détaillés sauvegardés dans 'model_errors_comparison.csv'")
     print(f"{'='*60}\n")
 
