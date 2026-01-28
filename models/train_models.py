@@ -19,8 +19,11 @@ from xgboost import XGBClassifier
 
 # --- CONFIGURATION PARTAGÉE ---
 PROJECT_ROOT = Path(__file__).parent.parent
+MODELS_DIR = Path(__file__).parent / "saved_models"
 INPUT_FILE = PROJECT_ROOT / "nba_complete_dataset.csv"
 TEST_START_SEASON = 2025
+
+MODELS_DIR.mkdir(exist_ok=True)
 
 FEATURES = [
     "home_rest", "away_rest", "home_is_b2b", "away_is_b2b",
@@ -149,8 +152,8 @@ def train_random_forest(X_train, y_train, X_test, y_test):
     for f in range(len(FEATURES)):
         print(f"  {f+1:2d}. {FEATURES[indices[f]]:25s} ({importances[indices[f]]:.4f})")
     
-    joblib.dump(model, PROJECT_ROOT / "nba_model_rf.pkl")
-    print("💾 Modèle Random Forest sauvegardé sous 'nba_model_rf.pkl'")
+    joblib.dump(model, MODELS_DIR / "nba_model_rf.pkl")
+    print("💾 Modèle Random Forest sauvegardé sous 'models/saved_models/nba_model_rf.pkl'"))
     print(f"\n{'='*50}\n")
 
 
@@ -206,8 +209,8 @@ def train_xgboost(X_train, y_train, X_test, y_test):
     for f in range(len(FEATURES)):
         print(f"  {f+1:2d}. {FEATURES[indices[f]]:25s} ({importances[indices[f]]:.4f})")
     
-    joblib.dump(model, PROJECT_ROOT / "nba_model_xgb.pkl")
-    print("💾 Modèle XGBoost sauvegardé sous 'nba_model_xgb.pkl'")
+    joblib.dump(model, MODELS_DIR / "nba_model_xgb.pkl")
+    print("💾 Modèle XGBoost sauvegardé sous 'models/saved_models/nba_model_xgb.pkl'"))
     print(f"\n{'='*50}\n")
 
 
@@ -235,8 +238,8 @@ def train_linear_regression(X_train, y_train, X_test, y_test):
         print(f"  {FEATURES[idx]:25s} ({coefs[idx]: .6f})")
     print(f"  intercept                  ({model.intercept_: .6f})")
     
-    joblib.dump(model, PROJECT_ROOT / "nba_model_linear.pkl")
-    print("💾 Modèle linéaire sauvegardé sous 'nba_model_linear.pkl'")
+    joblib.dump(model, MODELS_DIR / "nba_model_linear.pkl")
+    print("💾 Modèle linéaire sauvegardé sous 'models/saved_models/nba_model_linear.pkl'")
     print(f"\n{'='*50}\n")
 
 

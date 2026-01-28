@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Modèles entraînés (peuvent être régénérés avec train_models.py)
+*.pkl
+
+# Données intermédiaires (gardez nba_complete_dataset.csv et nba_games_final_progress.csv)
+model_errors_comparison.csv
+nba_final_dataset.csv
+nba_games_dataset_ready.csv
+nba_games_features_elo.csv
+nba_games_features.csv
+nba_games_progress.csv
+nba_games_raw.csv
+nba_games_selenium.csv
+
+# Graphiques générés
+*.png
+!logos/*.png
+
+# Logs et fichiers temporaires
+*.log
+*.txt
+scraping_*.txt
+training_*.txt
+*.tmp
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Deep Learning models
+*.keras
+*.h5
+*.hdf5
+
+# Bash scripts temporaires
+*.sh
+!check_progress.sh
+
+# Fichiers de configuration locale
+.env
+config.local.py

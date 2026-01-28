@@ -6,10 +6,11 @@ from sklearn.metrics import accuracy_score
 
 # --- CONFIGURATION ---
 PROJECT_ROOT = Path(__file__).parent.parent
+MODELS_DIR = Path(__file__).parent / "saved_models"
 INPUT_FILE = PROJECT_ROOT / "nba_complete_dataset.csv"
-MODEL_LINEAR = PROJECT_ROOT / "nba_model_linear.pkl"
-MODEL_RF = PROJECT_ROOT / "nba_model_optimized.pkl"
-MODEL_XGB = PROJECT_ROOT / "nba_model_xgboost.pkl"
+MODEL_LINEAR = MODELS_DIR / "nba_model_linear.pkl"
+MODEL_RF = MODELS_DIR / "nba_model_rf.pkl"
+MODEL_XGB = MODELS_DIR / "nba_model_xgb.pkl"
 
 FEATURES = [
     "home_rest", "away_rest", "home_is_b2b", "away_is_b2b",
