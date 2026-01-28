@@ -70,7 +70,7 @@ def train_final_model():
         rf_base,
         param_distributions,
         n_iter=30,  # 30 combinaisons testées
-        cv=3,       # Validation croisée 3-fold sur le train
+        cv=5,       # Validation croisée 3-fold sur le train
         scoring='neg_log_loss',  # Optimise le log loss
         random_state=42,
         n_jobs=-1,

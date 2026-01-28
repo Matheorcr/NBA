@@ -67,15 +67,14 @@ def train_xgboost_model():
     
     xgb_base = XGBClassifier(
         random_state=42,
-        eval_metric='logloss',
-        use_label_encoder=False
+        eval_metric='logloss'
     )
     
     random_search = RandomizedSearchCV(
         xgb_base,
         param_distributions,
         n_iter=40,  # 40 combinaisons testées
-        cv=3,       # Validation croisée 3-fold sur le train
+        cv=5,       # Validation croisée 3-fold sur le train
         scoring='neg_log_loss',  # Optimise le log loss
         random_state=42,
         n_jobs=-1,
