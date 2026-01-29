@@ -153,7 +153,7 @@ def train_random_forest(X_train, y_train, X_test, y_test):
         print(f"  {f+1:2d}. {FEATURES[indices[f]]:25s} ({importances[indices[f]]:.4f})")
     
     joblib.dump(model, MODELS_DIR / "nba_model_rf.pkl")
-    print("💾 Modèle Random Forest sauvegardé sous 'models/saved_models/nba_model_rf.pkl'"))
+    print("💾 Modèle Random Forest sauvegardé sous 'models/saved_models/nba_model_rf.pkl'")
     print(f"\n{'='*50}\n")
 
 
@@ -210,7 +210,7 @@ def train_xgboost(X_train, y_train, X_test, y_test):
         print(f"  {f+1:2d}. {FEATURES[indices[f]]:25s} ({importances[indices[f]]:.4f})")
     
     joblib.dump(model, MODELS_DIR / "nba_model_xgb.pkl")
-    print("💾 Modèle XGBoost sauvegardé sous 'models/saved_models/nba_model_xgb.pkl'"))
+    print("💾 Modèle XGBoost sauvegardé sous 'models/saved_models/nba_model_xgb.pkl'")
     print(f"\n{'='*50}\n")
 
 
@@ -282,7 +282,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-#--- The End --- #

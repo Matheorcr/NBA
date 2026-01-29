@@ -5,7 +5,7 @@ from pathlib import Path
 
 # Chemins relatifs au répertoire du projet
 PROJECT_ROOT = Path(__file__).parent.parent
-INPUT_PATH = PROJECT_ROOT / "nba_games_raw.csv"
+INPUT_PATH = PROJECT_ROOT / "nba_complete_dataset.csv"
 OUTPUT_PATH = PROJECT_ROOT / "nba_games_features.csv"
 
 
@@ -103,10 +103,8 @@ def build_features(df):
 
 
 def main():
-    df = pd.read_csv(INPUT_PATH, parse_dates=["date"])
-    df_features = build_features(df)
-    df_features.to_csv(OUTPUT_PATH, index=False)
-    print("features created")
+    print("✅ Les features sont déjà dans nba_complete_dataset.csv")
+    print("   Cette étape est déjà complétée lors de la génération du dataset.")
 
 
 if __name__ == "__main__":

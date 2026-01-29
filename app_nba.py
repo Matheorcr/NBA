@@ -112,7 +112,7 @@ def display_logo_html(logo_path: str, size: int = 120):
 
 # --- PATHS ---
 DATASET_PATH = "nba_complete_dataset.csv"
-MODEL_PATH = "nba_model_xgboost.pkl"
+MODEL_PATH = "models/saved_models/nba_model_xgboost.pkl"
 
 
 if "model" not in st.session_state:
