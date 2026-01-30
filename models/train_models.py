@@ -154,9 +154,9 @@ def train_random_forest(X_train, y_train, X_test, y_test):
     param_distributions = {
         'n_estimators': [100, 150, 200],
         'max_depth': [5, 7],  # Très limité
-        'min_samples_split': [10, 15, 20],  # Beaucoup augmenté
-        'min_samples_leaf': [8, 12, 16],  # Très augmenté
-        'max_features': ['sqrt'],  # Limité à sqrt
+        'min_samples_split': [10, 15, 20],  
+        'min_samples_leaf': [8, 12, 16],  
+        'max_features': ['sqrt'],  
         'class_weight': [None, 'balanced']
     }
     
@@ -183,16 +183,16 @@ def train_random_forest(X_train, y_train, X_test, y_test):
     y_pred = model.predict(X_test)
     y_pred_proba = model.predict_proba(X_test)[:, 1]
     
-    # Prédictions sur le train set (pour détection surapprentissage)
+    
     y_train_pred = model.predict(X_train)
     y_train_proba = model.predict_proba(X_train)[:, 1]
     
-    # Détection surapprentissage
+    
     check_overfitting(y_train, y_train_pred, y_train_proba, y_test, y_pred, y_pred_proba, "Random Forest")
     
     roc_auc = print_metrics(y_test, y_pred, y_pred_proba, "Random Forest")
     
-    # Feature Importance
+    
     importances = model.feature_importances_
     indices = np.argsort(importances)[::-1]
     
@@ -215,12 +215,12 @@ def train_xgboost(X_train, y_train, X_test, y_test):
     
     param_distributions = {
         'n_estimators': [100, 150, 200, 250],
-        'max_depth': [3, 5, 7, 9],  # Modéré
-        'learning_rate': [0.01, 0.05, 0.1, 0.15],  # Modéré
-        'min_child_weight': [1, 3, 5],  # Augmenté légèrement
+        'max_depth': [3, 5, 7, 9],  
+        'learning_rate': [0.01, 0.05, 0.1, 0.15],  
+        'min_child_weight': [1, 3, 5], 
         'subsample': [0.7, 0.8, 0.9, 1.0],
         'colsample_bytree': [0.7, 0.8, 0.9, 1.0],
-        'gamma': [0, 0.1, 0.2],  # Régularisation légère
+        'gamma': [0, 0.1, 0.2], 
         'scale_pos_weight': [1, 1.2, 1.5]
     }
     
@@ -247,11 +247,11 @@ def train_xgboost(X_train, y_train, X_test, y_test):
     y_pred = model.predict(X_test)
     y_pred_proba = model.predict_proba(X_test)[:, 1]
     
-    # Prédictions sur le train set (pour détection surapprentissage)
+    
     y_train_pred = model.predict(X_train)
     y_train_proba = model.predict_proba(X_train)[:, 1]
     
-    # Détection surapprentissage
+
     check_overfitting(y_train, y_train_pred, y_train_proba, y_test, y_pred, y_pred_proba, "XGBoost")
     
     roc_auc = print_metrics(y_test, y_pred, y_pred_proba, "XGBoost")
@@ -279,22 +279,22 @@ def train_linear_regression(X_train, y_train, X_test, y_test):
     print("📈 ENTRAÎNEMENT RÉGRESSION LINÉAIRE")
     print("="*50)
     
-    # Normalisation des features
+    
     print("\n🔧 Normalisation des features avec StandardScaler...")
     scaler = StandardScaler()
     X_train_scaled = scaler.fit_transform(X_train)
     X_test_scaled = scaler.transform(X_test)
     
-    # Validation croisée 5-fold
+    
     print("\n🔍 Validation croisée (5-fold)...")
     model = LinearRegression()
     
-    # Obtenir les prédictions en cross-validation
+    
     y_cv_proba = cross_val_predict(model, X_train_scaled, y_train, cv=5)
     y_cv_proba = np.clip(y_cv_proba, 0.0, 1.0)
     y_cv_pred = (y_cv_proba >= 0.5).astype(int)
     
-    # Calculer les métriques
+    
     cv_accuracy = accuracy_score(y_train, y_cv_pred)
     cv_logloss = log_loss(y_train, y_cv_proba)
     cv_brier = brier_score_loss(y_train, y_cv_proba)
@@ -308,10 +308,10 @@ def train_linear_regression(X_train, y_train, X_test, y_test):
     print(f"   ROC-AUC (CV)       : {cv_roc_auc:.4f}")
     print(f"   R² Score (CV)      : {cv_r2:.4f}")
     
-    # Réentraîner le modèle complet sur le train set
+    
     model.fit(X_train_scaled, y_train)
     
-    # Prédictions train et test
+    
     y_train_proba = model.predict(X_train_scaled)
     y_train_proba = np.clip(y_train_proba, 0.0, 1.0)
     y_train_pred = (y_train_proba >= 0.5).astype(int)
@@ -320,12 +320,12 @@ def train_linear_regression(X_train, y_train, X_test, y_test):
     y_pred_proba = np.clip(y_pred_proba, 0.0, 1.0)
     y_pred = (y_pred_proba >= 0.5).astype(int)
     
-    # Détection surapprentissage
+    
     check_overfitting(y_train, y_train_pred, y_train_proba, y_test, y_pred, y_pred_proba, "Régression Linéaire")
     
     roc_auc = print_metrics(y_test, y_pred, y_pred_proba, "Régression Linéaire")
     
-    # Coefficients
+    
     coefs = np.array(model.coef_)
     order = np.argsort(np.abs(coefs))[::-1]
     

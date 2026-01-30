@@ -184,7 +184,7 @@ if selected_model != st.session_state.model_type:
     st.session_state.model_type = selected_model
     st.rerun()
 
-# Charger le modèle choisi
+
 if st.session_state.model is None or st.session_state.model_type != st.session_state.get("last_model_type"):
     model, scaler = load_model_and_scaler(st.session_state.model_type)
     st.session_state.model = model

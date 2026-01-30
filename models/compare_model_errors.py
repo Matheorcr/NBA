@@ -4,7 +4,6 @@ import joblib
 from pathlib import Path
 from sklearn.metrics import accuracy_score
 
-# --- CONFIGURATION ---
 PROJECT_ROOT = Path(__file__).parent.parent
 MODELS_DIR = Path(__file__).parent / "saved_models"
 INPUT_FILE = PROJECT_ROOT / "nba_complete_dataset.csv"
@@ -26,7 +25,6 @@ TEST_START_SEASON = 2025
 def compare_errors():
     print("🔍 Comparaison des erreurs entre modèles...\n")
     
-    # Chargement dataset
     df = pd.read_csv(INPUT_FILE)
     df["date"] = pd.to_datetime(df["date"])
     df = df.sort_values("date")
@@ -39,7 +37,7 @@ def compare_errors():
     
     print(f"📈 Test set (2025) : {len(X_test)} matchs\n")
     
-    # Chargement des modèles
+    
     models = {}
     try:
         models['Linear'] = joblib.load(MODEL_LINEAR)
@@ -63,7 +61,6 @@ def compare_errors():
         print("\n❌ Aucun modèle trouvé. Lance d'abord les scripts d'entraînement.")
         return
     
-    # Prédictions
     predictions = {}
     print("\n🎯 Génération des prédictions...\n")
     
@@ -83,7 +80,6 @@ def compare_errors():
         acc = accuracy_score(y_test, y_pred)
         print(f"  {name:15s} Accuracy: {acc:.2%}")
     
-    # Analyse des erreurs
     df_test['true_label'] = y_test.values
     
     for name, pred_dict in predictions.items():
@@ -91,7 +87,6 @@ def compare_errors():
         df_test[f'{name}_proba'] = pred_dict['proba']
         df_test[f'{name}_error'] = (df_test['true_label'] != pred_dict['pred']).astype(int)
     
-    # Statistiques d'erreurs
     print("\n" + "="*60)
     print("📊 ANALYSE DES ERREURS")
     print("="*60)
@@ -103,7 +98,6 @@ def compare_errors():
     for name, n_errors in total_errors.items():
         print(f"  {name:15s} : {n_errors:3d} erreurs ({n_errors/len(df_test)*100:.1f}%)")
     
-    # Erreurs communes
     if len(models) >= 2:
         print("\n🔗 Erreurs communes:")
         model_names = list(models.keys())
@@ -133,12 +127,10 @@ def compare_errors():
             print(f"  Erreurs communes {name1} ∩ {name3}: {pair_13}")
             print(f"  Erreurs communes {name2} ∩ {name3}: {pair_23}")
     
-    # Exemples de matchs avec erreurs
     print("\n" + "="*60)
     print(" EXEMPLES DE MATCHS MAL PRÉDITS")
     print("="*60)
     
-    # Erreurs communes à tous
     if len(models) == 3:
         all_wrong_mask = (df_test[error_cols[0]] == 1)
         for col in error_cols[1:]:
@@ -164,7 +156,6 @@ def compare_errors():
         else:
             print("\n✅ Aucun match où tous les modèles se trompent ensemble!")
     
-    # Matchs où seul un modèle se trompe
     if len(models) >= 2:
         print("\n" + "-"*60)
         for name in models.keys():

@@ -59,7 +59,6 @@ projet/
 ├── models/                          # Modèles et entraînement
 │   ├── train_models.py              # Script consolidé d'entraînement
 │   ├── compare_model_errors.py      # Analyse comparative des erreurs
-│   └── old_scripts/                 # Archive des versions antérieures
 │
 ├── logos/                           # Ressources graphiques
 ├── nba_complete_dataset.csv         # Dataset final pour le ML
