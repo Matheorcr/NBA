@@ -103,7 +103,11 @@ streamlit run app_nba.py
 
 L'application sera accessible à l'adresse : `http://localhost:8501`
 
-**Sélection de modèles** : L'application propose maintenant un menu déroulant pour **choisir le modèle de prédiction** (XGBoost, Random Forest, ou Régression Linéaire). Le scaler est automatiquement chargé pour la régression linéaire.
+**Fonctionnalités de l'application** :
+- **Sélection de modèles** : Menu déroulant pour choisir le modèle de prédiction (XGBoost, Random Forest, ou Régression Linéaire). Le scaler est automatiquement chargé pour la régression linéaire.
+- **Cases à cocher "Star absente"** : Permet d'indiquer si un joueur star est absent pour chaque équipe, ce qui influence la prédiction.
+- **Cote minimale** : La "Cote min" affichée représente la cote équitable calculée à partir de la probabilité prédite (1/probabilité). C'est la cote théorique juste selon le modèle. Pour qu'un pari soit intéressant, la cote proposée par le bookmaker devrait être supérieure à cette valeur.
+- **Historique et statistiques** : Affiche les résultats précédents des confrontations directes (Head-to-Head) et la forme récente des équipes sélectionnées (10 derniers matchs).
 
 ## 📊 Features Utilisées
 
@@ -123,7 +127,7 @@ L'application sera accessible à l'adresse : `http://localhost:8501`
 | `home_star_missing` | Joueur star absent (domicile) |
 | `away_star_missing` | Joueur star absent (extérieur) |
 
-## 🤖 Modèles de Machine Learning
+## Modèles de Machine Learning
 
 ### Résultats globaux 
 
@@ -147,7 +151,7 @@ L'application sera accessible à l'adresse : `http://localhost:8501`
 - **Très bonne généralisation** : Régression Linéaire (gap -1.06%)
 - **Performance stable** : Validation croisée 5-fold
 - **R² bas** : Normal en classification binaire, métriques pertinentes : Accuracy, ROC-AUC, Log Loss
-- **Modèle preconisé** : XGBoost pour son équilibre dans l'importance des features.
+- **Modèle préconisé** : Résultats similaires pour tous, maisXGBoost pour son équilibre dans l'importance des features.
 
 
 ## 📈 Améliorations Futures
@@ -157,7 +161,7 @@ L'application sera accessible à l'adresse : `http://localhost:8501`
 - [ ] Système de paris sportifs simulés
 
 
-## 👤 Auteur
+## 👤 Auteurs
 
 **Matheo Richer**  
 **Ludovic Courtin**

@@ -10,7 +10,7 @@ from pathlib import Path
 
 warnings.filterwarnings('ignore')
 
-st.set_page_config(page_title="NBA Predictions", page_icon="🏀", layout="wide")
+st.set_page_config(page_title="NBA Game Prediction System", page_icon="🏀", layout="wide")
 
 
 LOGO_DIR = Path("logos")
@@ -167,7 +167,7 @@ with header_col1:
     else:
         st.markdown("### 🏀 NBA")
 with header_col2:
-    st.title("NBA Predictions")
+    st.title("NBA Game Prediction System")
 
 # --- Sélection du modèle ---
 st.markdown("### Choix du modèle :")
@@ -207,8 +207,7 @@ with col2:
     away_team = st.selectbox("Équipe", teams, key="a", index=1 if len(teams) > 1 else 0)
     away_star = st.checkbox("Star absente", key="as")
 
-st.subheader("📅 Date")
-game_date = st.date_input("Sélectionne la date", datetime.now() + timedelta(days=1))
+game_date = datetime.now() + timedelta(days=1)
 
 st.markdown("---")
 
