@@ -11,10 +11,10 @@ venv/
 ENV/
 env/
 
-# Modèles entraînés (peuvent être régénérés avec train_models.py)
+# Modèles entraînés 
 *.pkl
 
-# Données intermédiaires (gardez nba_complete_dataset.csv et nba_games_final_progress.csv)
+# Données intermédiaires
 model_errors_comparison.csv
 nba_final_dataset.csv
 nba_games_dataset_ready.csv

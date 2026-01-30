@@ -112,26 +112,43 @@ def display_logo_html(logo_path: str, size: int = 120):
 
 # --- PATHS ---
 DATASET_PATH = "nba_complete_dataset.csv"
-MODEL_PATH = "models/saved_models/nba_model_xgboost.pkl"
+MODELS_DIR = Path("models/saved_models")
+MODEL_XGBOOST = MODELS_DIR / "nba_model_xgboost.pkl"
+MODEL_RF = MODELS_DIR / "nba_model_rf.pkl"
+MODEL_LINEAR = MODELS_DIR / "nba_model_linear.pkl"
+SCALER_LINEAR = MODELS_DIR / "nba_scaler_linear.pkl"
 
 
 if "model" not in st.session_state:
     st.session_state.model = None
+if "scaler" not in st.session_state:
+    st.session_state.scaler = None
+if "model_type" not in st.session_state:
+    st.session_state.model_type = "XGBoost"
 if "df" not in st.session_state:
     st.session_state.df = None
 
+def load_model_and_scaler(model_type):
+    """Charge le modèle et le scaler correspondant."""
+    if model_type == "XGBoost":
+        model = joblib.load(MODEL_XGBOOST)
+        scaler = None
+    elif model_type == "Random Forest":
+        model = joblib.load(MODEL_RF)
+        scaler = None
+    else:  # Linear Regression
+        model = joblib.load(MODEL_LINEAR)
+        scaler = joblib.load(SCALER_LINEAR)
+    return model, scaler
+
 with st.spinner("⏳ Chargement du système..."):
     try:
-        if st.session_state.model is None:
-            st.session_state.model = joblib.load(MODEL_PATH)
-        
         if st.session_state.df is None:
             df = pd.read_csv(DATASET_PATH)
             df["date"] = pd.to_datetime(df["date"])
             df = df.sort_values("date")
             st.session_state.df = df
         
-        model = st.session_state.model
         df = st.session_state.df
         teams = sorted(list(set(df["home_team"].unique()).union(set(df["away_team"].unique()))))
         
@@ -151,6 +168,32 @@ with header_col1:
         st.markdown("### 🏀 NBA")
 with header_col2:
     st.title("NBA Predictions")
+
+# --- Sélection du modèle ---
+st.markdown("### Choix du modèle :")
+col_model, col_spacer = st.columns([1, 1])
+with col_model:
+    selected_model = st.selectbox(
+        "Modèle",
+        options=["XGBoost", "Random Forest", "Régression Linéaire"],
+        index=0 if st.session_state.model_type == "XGBoost" else (1 if st.session_state.model_type == "Random Forest" else 2),
+        label_visibility="collapsed"
+    )
+
+if selected_model != st.session_state.model_type:
+    st.session_state.model_type = selected_model
+    st.rerun()
+
+# Charger le modèle choisi
+if st.session_state.model is None or st.session_state.model_type != st.session_state.get("last_model_type"):
+    model, scaler = load_model_and_scaler(st.session_state.model_type)
+    st.session_state.model = model
+    st.session_state.scaler = scaler
+    st.session_state.last_model_type = st.session_state.model_type
+
+model = st.session_state.model
+scaler = st.session_state.scaler
+st.markdown("---")
 
 col1, col2 = st.columns(2)
 
@@ -259,11 +302,17 @@ if st.button("🔮 Prédire", type="primary", use_container_width=True):
                 "away_star_missing": int(away_star)
             }])
             
-            # Étape 4: Prédiction avec XGBoost
-            status_text.info("🧠 Prédiction avec XGBoost...")
+            # Étape 4: Prédiction
+            status_text.info(f"🧠 Prédiction avec {st.session_state.model_type}...")
             progress_bar.progress(90)
             
-            prob_home_win = float(model.predict_proba(raw_data)[0][1])
+            # Normaliser si régression linéaire
+            if st.session_state.model_type == "Régression Linéaire" and scaler is not None:
+                raw_data_scaled = scaler.transform(raw_data)
+                prob_home_win = float(model.predict(raw_data_scaled)[0])
+                prob_home_win = np.clip(prob_home_win, 0.0, 1.0)
+            else:
+                prob_home_win = float(model.predict_proba(raw_data)[0][1])
             
             # Résultats
             progress_bar.progress(100)
@@ -428,4 +477,4 @@ if st.button("🔮 Prédire", type="primary", use_container_width=True):
             st.write(traceback.format_exc())
 
 st.markdown("---")
-st.caption("*Modèle Deep Learning - Version optimisée pour Streamlit*")
+st.caption(f"*Modèle: {st.session_state.model_type} - Version optimisée pour Streamlit*")

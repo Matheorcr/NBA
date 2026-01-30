@@ -99,7 +99,7 @@ def compare_errors():
     error_cols = [f'{name}_error' for name in models.keys()]
     total_errors = {name: df_test[f'{name}_error'].sum() for name in models.keys()}
     
-    print("\n🔢 Nombre d'erreurs par modèle:")
+    print("\n Nombre d'erreurs par modèle:")
     for name, n_errors in total_errors.items():
         print(f"  {name:15s} : {n_errors:3d} erreurs ({n_errors/len(df_test)*100:.1f}%)")
     
@@ -135,7 +135,7 @@ def compare_errors():
     
     # Exemples de matchs avec erreurs
     print("\n" + "="*60)
-    print("🎮 EXEMPLES DE MATCHS MAL PRÉDITS")
+    print(" EXEMPLES DE MATCHS MAL PRÉDITS")
     print("="*60)
     
     # Erreurs communes à tous

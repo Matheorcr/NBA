@@ -38,41 +38,41 @@ def main_menu():
     data_dir = project_root / "data"
     models_dir = project_root / "models"
     
-    print("\n📊 GESTION DES DONNÉES :")
+    print("\n GESTION DES DONNÉES :")
     print("  1. Générer/mettre à jour le dataset")
     print("  2. Ajouter les features de données")
     
-    print("\n🤖 ENTRAÎNEMENT DES MODÈLES :")
+    print("\n ENTRAÎNEMENT DES MODÈLES :")
     print("  3. Entraîner les modèles (menu interactif)")
     print("  4. Comparer les erreurs des modèles")
     
-    print("\n🎯 PRÉDICTIONS & APPLICATION :")
+    print("\n PRÉDICTIONS & APPLICATION :")
     print("  5. Lancer l'app Streamlit")
     
-    print("\n⚙️  UTILITAIRES :")
+    print("\n  UTILITAIRES :")
     print("  6. Voir l'état du projet")
     print("  0. Quitter")
     
     choice = input("\nVotre choix (0-6) : ").strip()
     
     if choice == "1":
-        print("\n📚 Génération du dataset...")
+        print("\nGénération du dataset...")
         run_command(data_dir / "generate_dataset.py", "Génération du dataset complet")
         
     elif choice == "2":
-        print("\n🔧 Ajout des features...")
+        print("\nAjout des features...")
         run_command(data_dir / "data_features.py", "Extraction et ajout des features")
         
     elif choice == "3":
-        print("\n🤖 Menu d'entraînement des modèles...")
+        print("\nMenu d'entraînement des modèles...")
         run_command(models_dir / "train_models.py", "Entraînement des modèles")
         
     elif choice == "4":
-        print("\n📊 Comparaison des erreurs...")
+        print("\nComparaison des erreurs...")
         run_command(models_dir / "compare_model_errors.py", "Analyse comparative des erreurs")
         
     elif choice == "5":
-        print("\n🎯 Lancement de l'application Streamlit...")
+        print("\nLancement de l'application Streamlit...")
         try:
             venv_python = project_root / ".venv" / "bin" / "python"
             if venv_python.exists():
@@ -84,8 +84,8 @@ def main_menu():
             print("💡 Essayez manuellement : streamlit run app_nba.py")
         
     elif choice == "6":
-        print("\n📋 ÉTAT DU PROJET :")
-        print("\n📂 Structure des dossiers :")
+        print("\nÉTAT DU PROJET :")
+        print("\nStructure des dossiers :")
         print(f"   ├── data/")
         print(f"   │   ├── generate_dataset.py")
         print(f"   │   ├── data_features.py")
