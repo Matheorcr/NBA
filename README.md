@@ -26,7 +26,7 @@ L'application propose une interface web interactive développée avec Streamlit 
 
 1. Cloner le repository
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Matheorcr/NBA.gitl>
 cd projet
 ```
 
